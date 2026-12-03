@@ -1,177 +1,7 @@
 [
   {
-    "id": "d902f03081b822ef635b",
-    "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "外交/制裁",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "high",
-    "priority_score": 82,
-    "confidence_score": 52,
-    "importance_score": 67,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 60,
-    "freshness_score": 85,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T17:51:41+00:00",
-    "last_seen": "2026-12-02T17:51:41+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Hong Kong"
-    ],
-    "entities": [],
-    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "why_now_zh": "外交/制裁信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T17:51:41+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 82,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "42f3fef823e1269da811",
-        "origin_type": "news",
-        "source": "South China Morning Post (SCMP)",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
-        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
-        "published_at": "2026-12-02T17:51:41+00:00",
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "direct",
-        "confidence": 88,
-        "publisher_family": "scmp"
-      }
-    ],
-    "title_original": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
-    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "title_en": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
-    "title_zh": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
-    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
-  },
-  {
-    "id": "7501eade3b70514626ba",
-    "title": "国际列车如何在轨距不同的铁路线路间顺利运行？轮子怎么换？换轮需要多长时间？V3/4次中蒙俄国际旅客列车起往返于北京和俄罗斯伊尔库茨克，途经蒙古国乌兰巴托。",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "海外项目",
-    "risk_category": "overseas_projects",
-    "risk_category_en": "Overseas Projects",
-    "risk_categories": [
-      "overseas_projects"
-    ],
-    "matched_risk_terms": [
-      "铁路"
-    ],
-    "severity": "medium",
-    "priority_score": 80,
-    "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 93,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "China"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "海外项目信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Overseas Projects signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 80,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "8c975ba8bc8fa7d06137",
-        "origin_type": "news",
-        "source": "中国日报中文 China Daily Chinese",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "国际列车如何在轨距不同的铁路线路间顺利运行？轮子怎么换？换轮需要多长时间？V3/4次中蒙俄国际旅客列车起往返于北京和俄罗斯伊尔库茨克，途经蒙古国乌兰巴托。",
-        "url": "https://cn.chinadaily.com.cn/a/202612/02/WS6b0fd7ade4b0e14252fcef61.html",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "chinadaily"
-      }
-    ],
-    "title_original": "国际列车如何在轨距不同的铁路线路间顺利运行？轮子怎么换？换轮需要多长时间？V3/4次中蒙俄国际旅客列车起往返于北京和俄罗斯伊尔库茨克，途经蒙古国乌兰巴托。",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "国际列车如何在轨距不同的铁路线路间顺利运行？轮子怎么换？换轮需要多长时间？V3/4次中蒙俄国际旅客列车起往返于北京和俄罗斯伊尔库茨克，途经蒙古国乌兰巴托。",
-    "title_en": "国际列车如何在轨距不同的铁路线路间顺利运行？轮子怎么换？换轮需要多长时间？V3/4次中蒙俄国际旅客列车起往返于北京和俄罗斯伊尔库茨克，途经蒙古国乌兰巴托。",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "3b07a74a066e30364331",
-    "title": "Justice Department intensifies criminal probe of companies connected to alleged Nvidia chip smuggling Justice Department prosecutors have intensified the push for possible charges against people associated with Megaspeed, the Singapore-based company under scrutiny for the alleged smuggling of Nvidia’s advanced and highly restricted chips to Chinese state-lin",
+    "id": "a7c7ced64e1f075e8e6d",
+    "title": "World 12-hour questioning, fresh summons: Nvidia CEO faces heat in China chip probe",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -185,7 +15,6 @@
     ],
     "matched_risk_terms": [
       "chip",
-      "investigation",
       "probe"
     ],
     "severity": "medium",
@@ -199,8 +28,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -208,7 +37,7 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "United States"
+      "India"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
@@ -224,8 +53,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
         "lifecycle": "emerging",
         "priority_score": 80,
         "confidence_score": 39,
@@ -237,140 +66,57 @@
     ],
     "evidence": [
       {
-        "id": "4c0c6d4e86576d1149f1",
+        "id": "4399401f5ddcefe30422",
         "origin_type": "news",
-        "source": "CNN",
+        "source": "The Times of India",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Justice Department intensifies criminal probe of companies connected to alleged Nvidia chip smuggling Justice Department prosecutors have intensified the push for possible charges against people associated with Megaspeed, the Singapore-based company under scrutiny for the alleged smuggling of Nvidia’s advanced and highly restricted chips to Chinese state-linked companies, people briefed on the investigation say.",
-        "url": "https://edition.cnn.com/2026/12/02/politics/megaspeed-nvidia-chips-justice-department",
+        "title": "World 12-hour questioning, fresh summons: Nvidia CEO faces heat in China chip probe",
+        "url": "https://timesofindia.indiatimes.com/world/us/after-12-hour-grilling-nvidia-ceo-jensen-huang-asked-to-testify-before-us-house-panel/articleshow/136396706.cms",
         "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "edition.cnn.com"
+        "publisher_family": "timesofindia.indiatimes.com"
       }
     ],
-    "title_original": "Justice Department intensifies criminal probe of companies connected to alleged Nvidia chip smuggling Justice Department prosecutors have intensified the push for possible charges against people associated with Megaspeed, the Singapore-based company under scrutiny for the alleged smuggling of Nvidia’s advanced and highly restricted chips to Chinese state-lin",
+    "title_original": "World 12-hour questioning, fresh summons: Nvidia CEO faces heat in China chip probe",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Justice Department intensifies criminal probe of companies connected to alleged Nvidia chip smuggling Justice Department prosecutors have intensified the push for possible charges against people associated with Megaspeed, the Singapore-based company under scrutiny for the alleged smuggling of Nvidia’s advanced and highly restricted chips to Chinese state-lin",
-    "title_zh": "Justice Department intensifies criminal probe of companies connected to alleged Nvidia chip smuggling Justice Department prosecutors have intensified the push for possible charges against people associated with Megaspeed, the Singapore-based company under scrutiny for the alleged smuggling of Nvidia’s advanced and highly restricted chips to Chinese state-lin",
+    "title_en": "World 12-hour questioning, fresh summons: Nvidia CEO faces heat in China chip probe",
+    "title_zh": "World 12-hour questioning, fresh summons: Nvidia CEO faces heat in China chip probe",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "99746451512b44cc150b",
-    "title": "US urges China to end Taiwan coercion BILATERAL TIES: President William Lai late on Tuesday said Taiwan would expand cooperation with the US next year and keep strengthening its defense resilience Taiwanese must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US Department of State said on Tuesday, offering its co",
-    "language": "en",
+    "id": "9be6dd32e9c480660b43",
+    "title": "今天（3日）上午，生态环境部举行媒体吹风会，发布《2026年黄岩岛海域生态环境状况调查评估报告》。",
+    "language": "zh",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
-    "category": "台海/印太",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "medium",
-    "priority_score": 77,
-    "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 60,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Taiwan"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "台海/印太信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 77,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "05357209a136ffde2e64",
-        "origin_type": "news",
-        "source": "Taipei Times",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "US urges China to end Taiwan coercion BILATERAL TIES: President William Lai late on Tuesday said Taiwan would expand cooperation with the US next year and keep strengthening its defense resilience Taiwanese must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US Department of State said on Tuesday, offering its congratulations on last week’s election, while denying US interference.The ruling Democratic Progressive Party (DPP) made gains in Saturday",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "taipeitimes.com"
-      }
-    ],
-    "title_original": "US urges China to end Taiwan coercion BILATERAL TIES: President William Lai late on Tuesday said Taiwan would expand cooperation with the US next year and keep strengthening its defense resilience Taiwanese must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US Department of State said on Tuesday, offering its co",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "US urges China to end Taiwan coercion BILATERAL TIES: President William Lai late on Tuesday said Taiwan would expand cooperation with the US next year and keep strengthening its defense resilience Taiwanese must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US Department of State said on Tuesday, offering its co",
-    "title_zh": "US urges China to end Taiwan coercion BILATERAL TIES: President William Lai late on Tuesday said Taiwan would expand cooperation with the US next year and keep strengthening its defense resilience Taiwanese must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US Department of State said on Tuesday, offering its co",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "b2e44fdf53f08ba0b2b3",
-    "title": "1 Mexico surpassed Taiwan to become the top provider of AI servers to the US , underscoring the country’s growing cloud in the AI supply chain.",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技与青年",
-    "risk_category": "technology_youth",
-    "risk_category_en": "Technology & Youth",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
     "risk_categories": [
-      "technology_youth"
+      "trade_regulatory"
     ],
     "matched_risk_terms": [
-      "AI"
+      "调查"
     ],
     "severity": "medium",
-    "priority_score": 77,
+    "priority_score": 80,
     "confidence_score": 39,
     "importance_score": 52,
     "china_relevance_score": 100,
     "novelty_score": 100,
     "momentum_score": 55,
-    "exposure_score": 67,
+    "exposure_score": 89,
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -378,12 +124,12 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "United States"
+      "China"
     ],
     "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -394,10 +140,10 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
         "lifecycle": "emerging",
-        "priority_score": 77,
+        "priority_score": 80,
         "confidence_score": 39,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -407,31 +153,205 @@
     ],
     "evidence": [
       {
-        "id": "b415719117c11c045441",
+        "id": "576a0c9f601a6d949aa7",
         "origin_type": "news",
-        "source": "Semafor",
+        "source": "中国日报中文 China Daily Chinese",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "1 Mexico surpassed Taiwan to become the top provider of AI servers to the US , underscoring the country’s growing cloud in the AI supply chain.",
-        "url": "https://www.semafor.com/article/12/02/2026/mexicos-role-in-the-ai-supply-chain-grows-as-tech-exports-surge",
+        "title": "今天（3日）上午，生态环境部举行媒体吹风会，发布《2026年黄岩岛海域生态环境状况调查评估报告》。",
+        "url": "https://cn.chinadaily.com.cn/a/202612/03/WS6b10d769e4b0e14252fcf0df.html",
         "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
         "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "semafor.com"
+        "confidence": 88,
+        "publisher_family": "chinadaily"
       }
     ],
-    "title_original": "1 Mexico surpassed Taiwan to become the top provider of AI servers to the US , underscoring the country’s growing cloud in the AI supply chain.",
+    "title_original": "今天（3日）上午，生态环境部举行媒体吹风会，发布《2026年黄岩岛海域生态环境状况调查评估报告》。",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_zh": "今天（3日）上午，生态环境部举行媒体吹风会，发布《2026年黄岩岛海域生态环境状况调查评估报告》。",
+    "title_en": "今天（3日）上午，生态环境部举行媒体吹风会，发布《2026年黄岩岛海域生态环境状况调查评估报告》。",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
+    "id": "d639e0e97d3660a86667",
+    "title": "Hong Kong court rejects activist ‘Long Hair’ Leung Kwok-hung’s appeal bid over 2019 protest sentence",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "劳资社会",
+    "risk_category": "labor_social",
+    "risk_category_en": "Labor & Social Unrest",
+    "risk_categories": [
+      "labor_social"
+    ],
+    "matched_risk_terms": [
+      "protest"
+    ],
+    "severity": "medium",
+    "priority_score": 78,
+    "confidence_score": 52,
+    "importance_score": 57,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 77,
+    "freshness_score": 98,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T03:29:36+00:00",
+    "last_seen": "2026-12-03T03:29:36+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "劳资社会信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Labor & Social Unrest signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:29:36+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 78,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "612b0cb1d26bb541c8d8",
+        "origin_type": "news",
+        "source": "香港自由新闻 HKFP",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Hong Kong court rejects activist ‘Long Hair’ Leung Kwok-hung’s appeal bid over 2019 protest sentence",
+        "url": "https://hongkongfp.com/2026/12/03/hong-kong-court-rejects-activist-long-hair-leung-kwok-hungs-appeal-bid-over-2019-protest-sentence/",
+        "published_at": "2026-12-03T03:29:36+00:00",
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "hongkongfp.com"
+      }
+    ],
+    "title_original": "Hong Kong court rejects activist ‘Long Hair’ Leung Kwok-hung’s appeal bid over 2019 protest sentence",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "1 Mexico surpassed Taiwan to become the top provider of AI servers to the US , underscoring the country’s growing cloud in the AI supply chain.",
-    "title_zh": "1 Mexico surpassed Taiwan to become the top provider of AI servers to the US , underscoring the country’s growing cloud in the AI supply chain.",
+    "title_en": "Hong Kong court rejects activist ‘Long Hair’ Leung Kwok-hung’s appeal bid over 2019 protest sentence",
+    "title_zh": "Hong Kong court rejects activist ‘Long Hair’ Leung Kwok-hung’s appeal bid over 2019 protest sentence",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "c4d68653d3012d0dbc3b",
-    "title": "1983 Coup: How Obasanjo rejected plotters’ offer to return as Head of State",
+    "id": "539b3e81815c21f2042c",
+    "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "军事安全",
+    "risk_category": "military_security",
+    "risk_category_en": "Military & Security",
+    "risk_categories": [
+      "military_security"
+    ],
+    "matched_risk_terms": [
+      "missile"
+    ],
+    "severity": "low",
+    "priority_score": 76,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 100,
+    "freshness_score": 94,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T02:26:10+00:00",
+    "last_seen": "2026-12-03T02:26:10+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "军事安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "Military & Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T02:26:10+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 76,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "9d648034530ced54b88c",
+        "origin_type": "news",
+        "source": "South China Morning Post (SCMP)",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack",
+        "published_at": "2026-12-03T02:26:10+00:00",
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "direct",
+        "confidence": 88,
+        "publisher_family": "scmp"
+      }
+    ],
+    "title_original": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_en": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
+    "title_zh": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
+    "id": "df454b2f00c701a1b9d0",
+    "title": "Rights commission apologizes for recommendation on Yoon's right to defense in martial law trial Members of the National Human Rights Commission of Korea (NHRCK) apologized Thursday for its earlier recommendation that former President Yoon Suk Yeol's right to defense should be guaranteed in his impeachment trial over his martial law declaration. The apology c",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -443,8 +363,8 @@
     "matched_risk_terms": [],
     "severity": "critical",
     "priority_score": 76,
-    "confidence_score": 52,
-    "importance_score": 82,
+    "confidence_score": 39,
+    "importance_score": 77,
     "china_relevance_score": 58,
     "novelty_score": 100,
     "momentum_score": 55,
@@ -452,8 +372,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -461,10 +381,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Nigeria"
+      "South Korea"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
     "why_now_zh": "其他信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
     "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
     "previous_event_matched": false,
@@ -477,11 +397,11 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
         "lifecycle": "emerging",
         "priority_score": 76,
-        "confidence_score": 52,
+        "confidence_score": 39,
         "novelty_score": 100,
         "momentum_score": 55,
         "source_count": 1,
@@ -490,57 +410,53 @@
     ],
     "evidence": [
       {
-        "id": "edb71839f06ce9577484",
+        "id": "a4e9cc0e1eb97841696a",
         "origin_type": "news",
-        "source": "The Guardian Nigeria",
+        "source": "The Korea Times",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "1983 Coup: How Obasanjo rejected plotters’ offer to return as Head of State",
-        "url": "https://guardian.ng/news/1983-coup-how-obasanjo-rejected-plotters-offer-to-return-as-head-of-state/",
+        "title": "Rights commission apologizes for recommendation on Yoon's right to defense in martial law trial Members of the National Human Rights Commission of Korea (NHRCK) apologized Thursday for its earlier recommendation that former President Yoon Suk Yeol's right to defense should be guaranteed in his impeachment trial over his martial law declaration. The apology came on the second anniversary of Yoon's declaration of martial law on Dec. 3, 2024, which was lifted only hours after through the National A",
+        "url": "https://www.koreatimes.co.kr/southkorea/society/20261203/rights-commission-apologizes-for-recommendation-on-yoons-right-to-defense-in-martial-law-trial",
         "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "guardian"
+        "publisher_family": "koreatimes.co.kr"
       }
     ],
-    "title_original": "1983 Coup: How Obasanjo rejected plotters’ offer to return as Head of State",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "title_en": "1983 Coup: How Obasanjo rejected plotters’ offer to return as Head of State",
-    "title_zh": "1983 Coup: How Obasanjo rejected plotters’ offer to return as Head of State",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Nigeria; China-related interests = railways, ports, telecommunications, petroleum, Chinese-funded enterprises and personnel security; Chinese-related entities/projects = CCECC, Huawei, Lekki-related Chinese investment"
+    "title_original": "Rights commission apologizes for recommendation on Yoon's right to defense in martial law trial Members of the National Human Rights Commission of Korea (NHRCK) apologized Thursday for its earlier recommendation that former President Yoon Suk Yeol's right to defense should be guaranteed in his impeachment trial over his martial law declaration. The apology c",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
+    "title_en": "Rights commission apologizes for recommendation on Yoon's right to defense in martial law trial Members of the National Human Rights Commission of Korea (NHRCK) apologized Thursday for its earlier recommendation that former President Yoon Suk Yeol's right to defense should be guaranteed in his impeachment trial over his martial law declaration. The apology c",
+    "title_zh": "Rights commission apologizes for recommendation on Yoon's right to defense in martial law trial Members of the National Human Rights Commission of Korea (NHRCK) apologized Thursday for its earlier recommendation that former President Yoon Suk Yeol's right to defense should be guaranteed in his impeachment trial over his martial law declaration. The apology c",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = South Korea; China-related interests = China-South Korea relations, semiconductors, batteries, Korean Peninsula, supply chain, US technology policy; China-related entities/projects = Samsung China exposure, SK Hynix China fabs, LG Energy Solution"
   },
   {
-    "id": "69418531d32118628e97",
-    "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\". 6 mins ago Europe",
+    "id": "ef23fd9264d1cbd0c667",
+    "title": "Interview 2 years later, Assembly security officer recounts holding off martial law troops On Dec. 3, 2024, Park You-soo, an officer in the National Assembly's security division, reported for the overnight shift that came around every four to five days, leaving his five-month-pregnant wife at home. He never imagined that shift would turn into the longest nig",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
-    "category": "人员安全",
-    "risk_category": "personnel_security",
-    "risk_category_en": "Personnel Security",
-    "risk_categories": [
-      "personnel_security"
-    ],
-    "matched_risk_terms": [
-      "killed"
-    ],
-    "severity": "high",
-    "priority_score": 75,
-    "confidence_score": 52,
-    "importance_score": 69,
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "critical",
+    "priority_score": 76,
+    "confidence_score": 39,
+    "importance_score": 77,
     "china_relevance_score": 58,
     "novelty_score": 100,
-    "momentum_score": 65,
-    "exposure_score": 95,
+    "momentum_score": 55,
+    "exposure_score": 55,
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -548,12 +464,12 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "United Kingdom"
+      "South Korea"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -564,44 +480,127 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
         "lifecycle": "emerging",
-        "priority_score": 75,
-        "confidence_score": 52,
+        "priority_score": 76,
+        "confidence_score": 39,
         "novelty_score": 100,
-        "momentum_score": 65,
+        "momentum_score": 55,
         "source_count": 1,
         "evidence_count": 1
       }
     ],
     "evidence": [
       {
-        "id": "8349910d074c7f7ed6ae",
+        "id": "0608e8fb4c9978c6568f",
         "origin_type": "news",
-        "source": "BBC News",
+        "source": "The Korea Times",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\". 6 mins ago Europe",
-        "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+        "title": "Interview 2 years later, Assembly security officer recounts holding off martial law troops On Dec. 3, 2024, Park You-soo, an officer in the National Assembly's security division, reported for the overnight shift that came around every four to five days, leaving his five-month-pregnant wife at home. He never imagined that shift would turn into the longest night of his life, the night then-President Yoon Suk Yeol declared Korea's first emergency martial law in 45 years. \"I was on duty at the Membe",
+        "url": "https://www.koreatimes.co.kr/southkorea/society/20261203/2-years-later-assembly-security-officer-recounts-holding-off-martial-law-troops",
         "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "bbc"
+        "publisher_family": "koreatimes.co.kr"
       }
     ],
-    "title_original": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\". 6 mins ago Europe",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "title_en": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\". 6 mins ago Europe",
-    "title_zh": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\". 6 mins ago Europe",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = United Kingdom; China-related interests = Sino-British relations, finance, Hong Kong issues, investment review, technology, nuclear power, education, intelligence security; China-related entities/projects = Huawei, CGN, HSBC China exposure, TikTok | Event-related regions = European Union; China-related interests = China-EU relations, electric vehicles, batteries, Countervailing investigation, investment review, critical raw materials, supply chain, export control; Chinese related entities/projects=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | Event related area=Ukraine; China related interests=Russian-Ukrainian war, Chinese diplomacy, food, Black Sea shipping, dual-use technology, reconstruction; Chinese related entities/projects=Chinese trade exposure"
+    "title_original": "Interview 2 years later, Assembly security officer recounts holding off martial law troops On Dec. 3, 2024, Park You-soo, an officer in the National Assembly's security division, reported for the overnight shift that came around every four to five days, leaving his five-month-pregnant wife at home. He never imagined that shift would turn into the longest nig",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
+    "title_en": "Interview 2 years later, Assembly security officer recounts holding off martial law troops On Dec. 3, 2024, Park You-soo, an officer in the National Assembly's security division, reported for the overnight shift that came around every four to five days, leaving his five-month-pregnant wife at home. He never imagined that shift would turn into the longest nig",
+    "title_zh": "Interview 2 years later, Assembly security officer recounts holding off martial law troops On Dec. 3, 2024, Park You-soo, an officer in the National Assembly's security division, reported for the overnight shift that came around every four to five days, leaving his five-month-pregnant wife at home. He never imagined that shift would turn into the longest nig",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = South Korea; China-related interests = China-South Korea relations, semiconductors, batteries, Korean Peninsula, supply chain, US technology policy; China-related entities/projects = Samsung China exposure, SK Hynix China fabs, LG Energy Solution"
   },
   {
-    "id": "d0c81ab411609dcbde0a",
-    "title": "Three Killed, One Injured in Russian Drone Attack in Ukraine's Odesa Region",
+    "id": "a004e1f3d0c4aadf31d0",
+    "title": "Lee pledges to open better future, build greater country on 2nd martial law anniversary President Lee Jae Myung on Thursday pledged to work toward building a better country in remembrance of the civilians who rose up against the martial law declaration under the previous administration, as the country marked its second anniversary. Lee made the pledge in a p",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "critical",
+    "priority_score": 76,
+    "confidence_score": 39,
+    "importance_score": 77,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 55,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "South Korea"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 76,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "29f27c30261106d4ac76",
+        "origin_type": "news",
+        "source": "The Korea Times",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Lee pledges to open better future, build greater country on 2nd martial law anniversary President Lee Jae Myung on Thursday pledged to work toward building a better country in remembrance of the civilians who rose up against the martial law declaration under the previous administration, as the country marked its second anniversary. Lee made the pledge in a post on his X account on the second anniversary of former President Yoon Suk Yeok's declaration of martial law on the night of Dec. 3, 2024.",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261203/lee-pledges-to-open-better-future-build-greater-country-on-2nd-martial-law-anniversary",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "koreatimes.co.kr"
+      }
+    ],
+    "title_original": "Lee pledges to open better future, build greater country on 2nd martial law anniversary President Lee Jae Myung on Thursday pledged to work toward building a better country in remembrance of the civilians who rose up against the martial law declaration under the previous administration, as the country marked its second anniversary. Lee made the pledge in a p",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
+    "title_en": "Lee pledges to open better future, build greater country on 2nd martial law anniversary President Lee Jae Myung on Thursday pledged to work toward building a better country in remembrance of the civilians who rose up against the martial law declaration under the previous administration, as the country marked its second anniversary. Lee made the pledge in a p",
+    "title_zh": "Lee pledges to open better future, build greater country on 2nd martial law anniversary President Lee Jae Myung on Thursday pledged to work toward building a better country in remembrance of the civilians who rose up against the martial law declaration under the previous administration, as the country marked its second anniversary. Lee made the pledge in a p",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Korea; 中国关联利益=中韩关系, 半导体, 电池, 朝鲜半岛, 供应链, 对美技术政策; 中国关联实体/项目=Samsung China exposure, SK Hynix China fabs, LG Energy Solution",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = South Korea; China-related interests = China-South Korea relations, semiconductors, batteries, Korean Peninsula, supply chain, US technology policy; China-related entities/projects = Samsung China exposure, SK Hynix China fabs, LG Energy Solution"
+  },
+  {
+    "id": "516d458e5a6feb4bdbc5",
+    "title": "Six killed after attack in Papua around independence anniversary",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -626,8 +625,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -635,10 +634,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Bulgaria"
+      "Indonesia"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Bulgaria; 中国关联利益=中东欧合作, 黑海, 欧盟对华政策, 基础设施; 中国关联实体/项目=Chinese infrastructure investment | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Indonesia; 中国关联利益=镍矿, 雅万高铁, 电池, 电动汽车, 南海周边, 矿业, 东盟; 中国关联实体/项目=Jakarta-Bandung High-Speed Railway, Tsingshan, CATL Indonesia",
     "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
     "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
@@ -651,8 +650,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
         "lifecycle": "emerging",
         "priority_score": 75,
         "confidence_score": 39,
@@ -664,31 +663,118 @@
     ],
     "evidence": [
       {
-        "id": "985f2a66ffc9a2727799",
+        "id": "c1b87b1e1ff07690eec0",
         "origin_type": "news",
-        "source": "BTA",
+        "source": "The Jakarta Post",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Three Killed, One Injured in Russian Drone Attack in Ukraine's Odesa Region",
-        "url": "https://www.bta.bg/en/news/world/1259681-three-killed-one-injured-in-russian-drone-attack-in-ukraine-s-odesa-region",
+        "title": "Six killed after attack in Papua around independence anniversary",
+        "url": "https://www.thejakartapost.com/indonesia/2026/12/02/six-killed-after-attack-in-papua-around-independence-anniversary",
         "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "bta.bg"
+        "publisher_family": "thejakartapost.com"
       }
     ],
-    "title_original": "Three Killed, One Injured in Russian Drone Attack in Ukraine's Odesa Region",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Bulgaria; 中国关联利益=中东欧合作, 黑海, 欧盟对华政策, 基础设施; 中国关联实体/项目=Chinese infrastructure investment | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "title_en": "Three Killed, One Injured in Russian Drone Attack in Ukraine's Odesa Region",
-    "title_zh": "Three Killed, One Injured in Russian Drone Attack in Ukraine's Odesa Region",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Bulgaria; 中国关联利益=中东欧合作, 黑海, 欧盟对华政策, 基础设施; 中国关联实体/项目=Chinese infrastructure investment | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Bulgaria."
+    "title_original": "Six killed after attack in Papua around independence anniversary",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Indonesia; 中国关联利益=镍矿, 雅万高铁, 电池, 电动汽车, 南海周边, 矿业, 东盟; 中国关联实体/项目=Jakarta-Bandung High-Speed Railway, Tsingshan, CATL Indonesia",
+    "title_en": "Six killed after attack in Papua around independence anniversary",
+    "title_zh": "Six killed after attack in Papua around independence anniversary",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Indonesia; 中国关联利益=镍矿, 雅万高铁, 电池, 电动汽车, 南海周边, 矿业, 东盟; 中国关联实体/项目=Jakarta-Bandung High-Speed Railway, Tsingshan, CATL Indonesia",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Indonesia; China-related interests = nickel mine, Jakarta-Bandung High-speed Railway, batteries, electric vehicles, surrounding South China Sea, mining, ASEAN; China-related entities/projects = Jakarta-Bandung High-Speed ​​Railway, Tsingshan, CATL Indonesia"
   },
   {
-    "id": "6f33622c27df73da1649",
-    "title": "Russian-style drone killed six US soldiers in early Iran war strike",
+    "id": "bca15a1fe28b7ec574e8",
+    "title": "'Never saw anybody killed': Duterte defense questions Ressa's basis for drug war testimony",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "人员安全",
+    "risk_category": "personnel_security",
+    "risk_category_en": "Personnel Security",
+    "risk_categories": [
+      "personnel_security"
+    ],
+    "matched_risk_terms": [
+      "killed"
+    ],
+    "severity": "high",
+    "priority_score": 75,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 95,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Philippines"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Philippines; 中国关联利益=南海, 美菲同盟, 海警与军事基地, 矿产, 中菲经贸; 中国关联实体/项目=South China Sea disputes",
+    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 75,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "f56e1f9ec0c47d2be673",
+        "origin_type": "news",
+        "source": "The Philippine Star",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "'Never saw anybody killed': Duterte defense questions Ressa's basis for drug war testimony",
+        "url": "https://www.philstar.com/headlines/2026/12/03/2574312/never-saw-anybody-killed-duterte-defense-questions-ressas-basis-drug-war-testimony",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "philstar.com"
+      }
+    ],
+    "title_original": "'Never saw anybody killed': Duterte defense questions Ressa's basis for drug war testimony",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Philippines; 中国关联利益=南海, 美菲同盟, 海警与军事基地, 矿产, 中菲经贸; 中国关联实体/项目=South China Sea disputes",
+    "title_en": "'Never saw anybody killed': Duterte defense questions Ressa's basis for drug war testimony",
+    "title_zh": "'Never saw anybody killed': Duterte defense questions Ressa's basis for drug war testimony",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Philippines; 中国关联利益=南海, 美菲同盟, 海警与军事基地, 矿产, 中菲经贸; 中国关联实体/项目=South China Sea disputes",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Philippines; China-related interests = South China Sea, US-Philippines alliance, coast guard and military bases, minerals, China-Philippines economy and trade; China-related entities/projects = South China Sea disputes"
+  },
+  {
+    "id": "84398dad36caf0f92d48",
+    "title": "Pentagon defends handling of strike that killed 6 soldiers CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -715,8 +801,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -724,10 +810,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "United Kingdom"
+      "United States"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
     "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
     "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
@@ -740,8 +826,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
         "lifecycle": "emerging",
         "priority_score": 75,
         "confidence_score": 39,
@@ -753,32 +839,32 @@
     ],
     "evidence": [
       {
-        "id": "7343b3d360f3bc9937eb",
+        "id": "5fe75c53b6de394d0c3c",
         "origin_type": "news",
-        "source": "The Telegraph",
+        "source": "CBS News",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Russian-style drone killed six US soldiers in early Iran war strike",
-        "url": "https://www.telegraph.co.uk/world-news/2026/12/02/russian-style-drone-killed-six-us-soldiers-iran/",
+        "title": "Pentagon defends handling of strike that killed 6 soldiers CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
+        "url": "https://www.cbsnews.com/news/pentagon-report-kuwait-iran-drone-strike-that-killed-6-soldiers/",
         "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "telegraph.co.uk"
+        "publisher_family": "cbsnews.com"
       }
     ],
-    "title_original": "Russian-style drone killed six US soldiers in early Iran war strike",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
-    "title_en": "Russian-style drone killed six US soldiers in early Iran war strike",
-    "title_zh": "Russian-style drone killed six US soldiers in early Iran war strike",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; incident-related region = United Kingdom; China-related interests = Sino-British relations, finance, Hong Kong issues, investment review, technology, nuclear power, education, intelligence security; China-related entities/projects = Huawei, CGN, HSBC China exposure, TikTok | Incident-related regions = United States; China-related interests = Sino-US relations, trade and tariffs, technology and export controls, Semiconductors, artificial intelligence, financial sanctions, military and Indo-Pacific, Taiwan Strait; China-related entities/projects=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | Event-related regions=Iran; China-related interests=energy, sanctions, nuclear issues, Middle East security, China-Iran cooperation; China-related entities/projects=China-Iran energy trade"
+    "title_original": "Pentagon defends handling of strike that killed 6 soldiers CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
+    "title_en": "Pentagon defends handling of strike that killed 6 soldiers CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
+    "title_zh": "Pentagon defends handling of strike that killed 6 soldiers CBS News has obtained the Army's nearly 400-page, heavily redacted report on the deadliest attack on U.S. forces since the start of the Iran war.",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = United States; China-related interests = Sino-US relations, trade and tariffs, technology and export controls, semiconductors, artificial intelligence, financial sanctions, military and Indo-Pacific, Taiwan Strait; China-related entities/projects = Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | Event-related regions=Iran; China-related interests=energy, sanctions, nuclear issues, Middle East security, China-Iran cooperation; China-related entities/projects=China-Iran energy trade"
   },
   {
-    "id": "a910d864bebfbd82691c",
-    "title": "Lutnick agrees to closed-door Senate interview over Nvidia-China chip row",
-    "language": "en",
+    "id": "ac4f647c3580875ade99",
+    "title": "随着人工智能、智能感知、生物医学工程、机器人等技术不断发展，科技助残正从辅助感知、改善行动向更加多元的生活支持拓展。",
+    "language": "zh",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
@@ -786,10 +872,11 @@
     "risk_category": "tech_controls",
     "risk_category_en": "Technology Controls",
     "risk_categories": [
-      "tech_controls"
+      "tech_controls",
+      "technology_youth"
     ],
     "matched_risk_terms": [
-      "chip"
+      "人工智能"
     ],
     "severity": "low",
     "priority_score": 74,
@@ -802,533 +889,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "India"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 74,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "26b23d33848a18fee047",
-        "origin_type": "news",
-        "source": "WION",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Lutnick agrees to closed-door Senate interview over Nvidia-China chip row",
-        "url": "https://www.wionews.com/world/after-initial-refusal-lutnick-agrees-to-closed-door-senate-interview-over-nvidia-china-chip-row-1796225478956",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "wionews.com"
-      }
-    ],
-    "title_original": "Lutnick agrees to closed-door Senate interview over Nvidia-China chip row",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Lutnick agrees to closed-door Senate interview over Nvidia-China chip row",
-    "title_zh": "Lutnick agrees to closed-door Senate interview over Nvidia-China chip row",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "a5f88becbfdcb9ec793e",
-    "title": "Third suspect arrested over nationwide railway sabotage campaign",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "人员安全",
-    "risk_category": "personnel_security",
-    "risk_category_en": "Personnel Security",
-    "risk_categories": [
-      "personnel_security",
-      "overseas_projects"
-    ],
-    "matched_risk_terms": [
-      "arrested",
-      "railway"
-    ],
-    "severity": "high",
-    "priority_score": 74,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 95,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Netherlands"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Netherlands; 中国关联利益=半导体设备, 光刻机, 出口管制, 港口物流, 欧盟对华政策; 中国关联实体/项目=ASML, Port of Rotterdam, COSCO",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 74,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "0bf22938c9fcc76b61cf",
-        "origin_type": "news",
-        "source": "DutchNews",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Third suspect arrested over nationwide railway sabotage campaign",
-        "url": "https://www.dutchnews.nl/2026/12/third-suspect-arrested-over-nationwide-railway-sabotage-campaign/",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "dutchnews.nl"
-      }
-    ],
-    "title_original": "Third suspect arrested over nationwide railway sabotage campaign",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Netherlands; 中国关联利益=半导体设备, 光刻机, 出口管制, 港口物流, 欧盟对华政策; 中国关联实体/项目=ASML, Port of Rotterdam, COSCO",
-    "title_en": "Third suspect arrested over nationwide railway sabotage campaign",
-    "title_zh": "Third suspect arrested over nationwide railway sabotage campaign",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Netherlands; 中国关联利益=半导体设备, 光刻机, 出口管制, 港口物流, 欧盟对华政策; 中国关联实体/项目=ASML, Port of Rotterdam, COSCO",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Netherlands; China-related interests = semiconductor equipment, lithography machines, export control, port logistics, EU China policy; China-related entities/projects = ASML, Port of Rotterdam, COSCO"
-  },
-  {
-    "id": "5eadd3435d39cd040ea5",
-    "title": "Orbán govt paid EUR 144,000 in public money to help former minister Rogán get off US sanctions list",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "sanctions"
-    ],
-    "severity": "high",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 84,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Hungary"
-    ],
-    "entities": [],
-    "reason": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "72c29e81c0739abb3646",
-        "origin_type": "news",
-        "source": "Daily News Hungary",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Orbán govt paid EUR 144,000 in public money to help former minister Rogán get off US sanctions list",
-        "url": "https://dailynewshungary.com/orban-govt-paid-to-get-rogan-off-us-sanctions/",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "potential",
-        "confidence": 48,
-        "publisher_family": "dailynewshungary.com"
-      }
-    ],
-    "title_original": "Orbán govt paid EUR 144,000 in public money to help former minister Rogán get off US sanctions list",
-    "reason_original": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "title_en": "Orbán govt paid EUR 144,000 in public money to help former minister Rogán get off US sanctions list",
-    "title_zh": "Orbán govt paid EUR 144,000 in public money to help former minister Rogán get off US sanctions list",
-    "reason_zh": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "reason_en": "Hits the public events of great power competition and escalation/disruption in the global security field; no direct evidence involving China has been found yet, and it is included in the pool according to conduction observation"
-  },
-  {
-    "id": "baf510067354200f8d2e",
-    "title": "Pakistan’s UBL bank says internal probe under way after US sanctions announcement",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "sanctions",
-      "probe"
-    ],
-    "severity": "high",
-    "priority_score": 73,
-    "confidence_score": 52,
-    "importance_score": 69,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 84,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Qatar"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "8f91db1248c71b084a55",
-        "origin_type": "news",
-        "source": "Al Jazeera",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Pakistan’s UBL bank says internal probe under way after US sanctions announcement",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?update=5208021",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "aljazeera"
-      }
-    ],
-    "title_original": "Pakistan’s UBL bank says internal probe under way after US sanctions announcement",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
-    "title_en": "Pakistan’s UBL bank says internal probe under way after US sanctions announcement",
-    "title_zh": "Pakistan’s UBL bank says internal probe under way after US sanctions announcement",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Qatar."
-  },
-  {
-    "id": "b8a2f567e34b5b74b54d",
-    "title": "U.K. Sanctions Developer of Russian Starlink Rival",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "sanctions"
-    ],
-    "severity": "high",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 84,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Russia"
-    ],
-    "entities": [],
-    "reason": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "4ce066caa5cc9de163a6",
-        "origin_type": "news",
-        "source": "The Moscow Times",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "U.K. Sanctions Developer of Russian Starlink Rival",
-        "url": "https://www.themoscowtimes.com/2026/12/02/u-k-sanctions-developer-of-russian-starlink-rival-a812426",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "potential",
-        "confidence": 48,
-        "publisher_family": "themoscowtimes.com"
-      }
-    ],
-    "title_original": "U.K. Sanctions Developer of Russian Starlink Rival",
-    "reason_original": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "title_en": "U.K. Sanctions Developer of Russian Starlink Rival",
-    "title_zh": "U.K. Sanctions Developer of Russian Starlink Rival",
-    "reason_zh": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "reason_en": "Hits the public events of great power competition and escalation/disruption in the global security field; no direct evidence involving China has been found yet, and it is included in the pool according to conduction observation"
-  },
-  {
-    "id": "6705e7fe916940ff0af9",
-    "title": "29分前 米制裁下のICC、締約国会議で日本「独立性と安全性の確保が重要」",
-    "language": "ja",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "制裁"
-    ],
-    "severity": "high",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 84,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Japan"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Japan; 中国关联利益=中日关系, 东海, 台海, 半导体设备, 出口管制, 钓鱼岛/尖阁诸岛, 供应链, 汽车; 中国关联实体/项目=Tokyo Electron, Rapidus, Japanese semiconductor controls",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "a4fc54d61c3a6fd06c08",
-        "origin_type": "news",
-        "source": "Asahi Shimbun",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "29分前 米制裁下のICC、締約国会議で日本「独立性と安全性の確保が重要」",
-        "url": "https://www.asahi.com/articles/ASVD26S7XVD2UHBI02HM.html?iref=comtop_BreakingNews_list",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "asahi.com"
-      }
-    ],
-    "title_original": "29分前 米制裁下のICC、締約国会議で日本「独立性と安全性の確保が重要」",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Japan; 中国关联利益=中日关系, 东海, 台海, 半导体设备, 出口管制, 钓鱼岛/尖阁诸岛, 供应链, 汽车; 中国关联实体/项目=Tokyo Electron, Rapidus, Japanese semiconductor controls",
-    "title_en": "29分前 米制裁下のICC、締約国会議で日本「独立性と安全性の確保が重要」",
-    "title_zh": "29分前 米制裁下のICC、締約国会議で日本「独立性と安全性の確保が重要」",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Japan; 中国关联利益=中日关系, 东海, 台海, 半导体设备, 出口管制, 钓鱼岛/尖阁诸岛, 供应链, 汽车; 中国关联实体/项目=Tokyo Electron, Rapidus, Japanese semiconductor controls",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Japan; China-related interests = Sino-Japanese relations, East China Sea, Taiwan Strait, semiconductor equipment, export controls, Diaoyu Islands/Senkaku Islands, supply chain, automobile; China-related entities/projects = Tokyo Electron, Rapidus, Japanese semiconductor controls"
-  },
-  {
-    "id": "25c3ea9541fd607eb0a1",
-    "title": "年关将至大陆爆讨薪维权事件 直播遭封",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "公共服务与劳动争议",
-    "risk_category": "public_service_labor",
-    "risk_category_en": "Public Services & Labor",
-    "risk_categories": [
-      "public_service_labor"
-    ],
-    "matched_risk_terms": [
-      "讨薪"
-    ],
-    "severity": "low",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 38,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 87,
-    "freshness_score": 89,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T18:50:18+00:00",
-    "last_seen": "2026-12-02T18:50:18+00:00",
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -1340,8 +902,8 @@
     ],
     "entities": [],
     "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "why_now_zh": "公共服务与劳动争议信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Public Services & Labor signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -1352,10 +914,10 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T18:50:18+00:00",
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
         "lifecycle": "emerging",
-        "priority_score": 73,
+        "priority_score": 74,
         "confidence_score": 39,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -1365,129 +927,31 @@
     ],
     "evidence": [
       {
-        "id": "de1e8002dec6e04e5787",
+        "id": "02a75ee2f9124c3986a4",
         "origin_type": "news",
-        "source": "大纪元 Epoch Times · 大陆",
+        "source": "中国日报中文 China Daily Chinese",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "年关将至大陆爆讨薪维权事件 直播遭封",
-        "url": "https://www.epochtimes.com/gb/26/12/2/n14899498.htm",
-        "published_at": "2026-12-02T18:50:18+00:00",
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "title": "随着人工智能、智能感知、生物医学工程、机器人等技术不断发展，科技助残正从辅助感知、改善行动向更加多元的生活支持拓展。",
+        "url": "https://cn.chinadaily.com.cn/a/202612/03/WS6b10c366e4b0e14252fcf036.html",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
         "relation": "direct",
         "confidence": 88,
-        "publisher_family": "epochtimes"
+        "publisher_family": "chinadaily"
       }
     ],
-    "title_original": "年关将至大陆爆讨薪维权事件 直播遭封",
+    "title_original": "随着人工智能、智能感知、生物医学工程、机器人等技术不断发展，科技助残正从辅助感知、改善行动向更加多元的生活支持拓展。",
     "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "title_zh": "年关将至大陆爆讨薪维权事件 直播遭封",
-    "title_en": "年关将至大陆爆讨薪维权事件 直播遭封",
+    "title_zh": "随着人工智能、智能感知、生物医学工程、机器人等技术不断发展，科技助残正从辅助感知、改善行动向更加多元的生活支持拓展。",
+    "title_en": "随着人工智能、智能感知、生物医学工程、机器人等技术不断发展，科技助残正从辅助感知、改善行动向更加多元的生活支持拓展。",
     "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: China."
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
   },
   {
-    "id": "f06d1b38b28d2c8a6ad0",
-    "title": "习近平：我们要通过加强党际渠道的交流互鉴，把各自的党建设好、社会主义事业发展好，引领两国关系高质量发展，给两国人民带来更多福祉",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "其他",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "low",
-    "priority_score": 72,
-    "confidence_score": 58,
-    "importance_score": 48,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 63,
-    "exposure_score": 60,
-    "freshness_score": 100,
-    "corroboration_score": 40,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T21:31:51.644499+00:00",
-    "last_seen": "2026-12-02T21:31:51.644499+00:00",
-    "source_count": 2,
-    "evidence_count": 2,
-    "news_count": 2,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "China"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "其他信号；近期首次进入事件池；新增2条独立信息链；新颖度100 / 动量63。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 2 new independent source chain(s); novelty 100 / momentum 63.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 2,
-      "new_evidence": 2,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T21:31:51.644499+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 72,
-        "confidence_score": 58,
-        "novelty_score": 100,
-        "momentum_score": 63,
-        "source_count": 2,
-        "evidence_count": 2
-      }
-    ],
-    "evidence": [
-      {
-        "id": "b21111a83f59782ffaf1",
-        "origin_type": "news",
-        "source": "新华社 Xinhua",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "习近平：我们要通过加强党际渠道的交流互鉴，把各自的党建设好、社会主义事业发展好，引领两国关系高质量发展，给两国人民带来更多福祉",
-        "url": "https://www.news.cn/politics/leaders/20261202/03e8012feda943319dad40112ab4ea98/c.html",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "xinhua"
-      },
-      {
-        "id": "a4a86acf1e1407c75cec",
-        "origin_type": "news",
-        "source": "中国新闻网 China News Service",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "习近平：我们要通过加强党际渠道的交流互鉴，把各自的党建设好、社会主义事业发展好，引领两国关系高质量发展，给两国人民带来更多福祉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741334.shtml",
-        "published_at": null,
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "chinanewsservice"
-      }
-    ],
-    "title_original": "习近平：我们要通过加强党际渠道的交流互鉴，把各自的党建设好、社会主义事业发展好，引领两国关系高质量发展，给两国人民带来更多福祉",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "习近平：我们要通过加强党际渠道的交流互鉴，把各自的党建设好、社会主义事业发展好，引领两国关系高质量发展，给两国人民带来更多福祉",
-    "title_en": "习近平：我们要通过加强党际渠道的交流互鉴，把各自的党建设好、社会主义事业发展好，引领两国关系高质量发展，给两国人民带来更多福祉",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: China."
-  },
-  {
-    "id": "ac624effb51f39c9d1d7",
-    "title": "荷兰首相：美国限制芯片制造设备出口至中国“极其不明智”",
+    "id": "308b65763b91303dced5",
+    "title": "T早报｜黄仁勋现身英伟达GTC大会；美通过法案要求数据中心承担新增电力成本；华为鸿蒙终端设备数量破亿",
     "language": "zh",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -1499,21 +963,21 @@
       "tech_controls"
     ],
     "matched_risk_terms": [
-      "芯片"
+      "华为"
     ],
     "severity": "low",
-    "priority_score": 72,
+    "priority_score": 74,
     "confidence_score": 52,
-    "importance_score": 41,
+    "importance_score": 44,
     "china_relevance_score": 100,
     "novelty_score": 100,
     "momentum_score": 55,
     "exposure_score": 91,
-    "freshness_score": 76,
+    "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-02T15:40:00+00:00",
-    "last_seen": "2026-12-02T15:40:00+00:00",
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -1521,7 +985,7 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Germany"
+      "China"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
@@ -1537,10 +1001,10 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-02T21:31:53.843153+00:00",
-        "last_seen": "2026-12-02T15:40:00+00:00",
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
         "lifecycle": "emerging",
-        "priority_score": 72,
+        "priority_score": 74,
         "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -1550,26 +1014,555 @@
     ],
     "evidence": [
       {
-        "id": "35f6ac3608b373a762b1",
+        "id": "3db0d6d99fcb8775af89",
         "origin_type": "news",
-        "source": "德国之声中文 DW Chinese",
+        "source": "财新 Caixin",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "荷兰首相：美国限制芯片制造设备出口至中国“极其不明智”",
-        "url": "https://www.dw.com/zh/荷兰首相：美国限制芯片制造设备出口至中国-极其不明智/a-80121220?maca=chi-rss-chi-all-1127-rdf",
-        "published_at": "2026-12-02T15:40:00+00:00",
-        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "title": "T早报｜黄仁勋现身英伟达GTC大会；美通过法案要求数据中心承担新增电力成本；华为鸿蒙终端设备数量破亿",
+        "url": "https://www.caixin.com/2026-12-03/102511179.html",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "dw"
+        "publisher_family": "caixin"
       }
     ],
-    "title_original": "荷兰首相：美国限制芯片制造设备出口至中国“极其不明智”",
+    "title_original": "T早报｜黄仁勋现身英伟达GTC大会；美通过法案要求数据中心承担新增电力成本；华为鸿蒙终端设备数量破亿",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "荷兰首相：美国限制芯片制造设备出口至中国“极其不明智”",
-    "title_en": "荷兰首相：美国限制芯片制造设备出口至中国“极其不明智”",
+    "title_zh": "T早报｜黄仁勋现身英伟达GTC大会；美通过法案要求数据中心承担新增电力成本；华为鸿蒙终端设备数量破亿",
+    "title_en": "T早报｜黄仁勋现身英伟达GTC大会；美通过法案要求数据中心承担新增电力成本；华为鸿蒙终端设备数量破亿",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: Germany."
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "640f5495019e0c9f6b4e",
+    "title": "英国针对电击武器事件召见中国大使 中方指不法分子侵闯馆舍",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "外交政治",
+    "risk_category": "diplomatic_political",
+    "risk_category_en": "Diplomatic & Political",
+    "risk_categories": [
+      "diplomatic_political"
+    ],
+    "matched_risk_terms": [
+      "召见"
+    ],
+    "severity": "low",
+    "priority_score": 73,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 81,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Singapore"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "外交政治信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Diplomatic & Political signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 73,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "48bcf4bc97b42c71e56b",
+        "origin_type": "news",
+        "source": "联合早报 Lianhe Zaobao · 中国",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "英国针对电击武器事件召见中国大使 中方指不法分子侵闯馆舍",
+        "url": "https://www.zaobao.com.sg/news/china/story20261203-10096871",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "zaobao"
+      }
+    ],
+    "title_original": "英国针对电击武器事件召见中国大使 中方指不法分子侵闯馆舍",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_zh": "英国针对电击武器事件召见中国大使 中方指不法分子侵闯馆舍",
+    "title_en": "英国针对电击武器事件召见中国大使 中方指不法分子侵闯馆舍",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "e25e99c73048bd1cd28f",
+    "title": "Islamabad hints at cautious shift on US sanctions against Iran",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "sanctions"
+    ],
+    "severity": "high",
+    "priority_score": 73,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 84,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Pakistan"
+    ],
+    "entities": [],
+    "reason": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 73,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "afecf122834a75bb84c4",
+        "origin_type": "news",
+        "source": "Dawn",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Islamabad hints at cautious shift on US sanctions against Iran",
+        "url": "https://www.dawn.com/news/2034164/islamabad-hints-at-cautious-shift-on-us-sanctions-against-iran",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "potential",
+        "confidence": 48,
+        "publisher_family": "dawn.com"
+      }
+    ],
+    "title_original": "Islamabad hints at cautious shift on US sanctions against Iran",
+    "reason_original": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
+    "title_en": "Islamabad hints at cautious shift on US sanctions against Iran",
+    "title_zh": "Islamabad hints at cautious shift on US sanctions against Iran",
+    "reason_zh": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
+    "reason_en": "Hits the public events of great power competition and escalation/disruption in the global security field; no direct evidence involving China has been found yet, and it is included in the pool according to conduction observation"
+  },
+  {
+    "id": "fceb933dae3218c17d1a",
+    "title": "War weighs on Iran's economy as US intensifies sanctions",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "sanctions"
+    ],
+    "severity": "high",
+    "priority_score": 73,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 84,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Pakistan"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 73,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "bcadbe74936b99caef63",
+        "origin_type": "news",
+        "source": "Dawn",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "War weighs on Iran's economy as US intensifies sanctions",
+        "url": "https://www.dawn.com/news/2025973/war-weighs-on-irans-economy-as-us-intensifies-sanctions",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "dawn.com"
+      }
+    ],
+    "title_original": "War weighs on Iran's economy as US intensifies sanctions",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
+    "title_en": "War weighs on Iran's economy as US intensifies sanctions",
+    "title_zh": "War weighs on Iran's economy as US intensifies sanctions",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Pakistan."
+  },
+  {
+    "id": "f2e8596ad1f5d616405e",
+    "title": "Serbia Will Not Impose Sanctions Against Russia - Parliament Speaker",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "sanctions"
+    ],
+    "severity": "high",
+    "priority_score": 73,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 84,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Russia"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 73,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "52b7e4f5636b84ab672d",
+        "origin_type": "news",
+        "source": "Sputnik International",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Serbia Will Not Impose Sanctions Against Russia - Parliament Speaker",
+        "url": "https://sputnikglobe.com/20261202/serbia-will-not-impose-sanctions-against-russia---parliament-speaker-1125180685.html",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "sputnikglobe.com"
+      }
+    ],
+    "title_original": "Serbia Will Not Impose Sanctions Against Russia - Parliament Speaker",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
+    "title_en": "Serbia Will Not Impose Sanctions Against Russia - Parliament Speaker",
+    "title_zh": "Serbia Will Not Impose Sanctions Against Russia - Parliament Speaker",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Russia."
+  },
+  {
+    "id": "d902f03081b822ef635b",
+    "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "外交/制裁",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "high",
+    "priority_score": 72,
+    "confidence_score": 52,
+    "importance_score": 63,
+    "china_relevance_score": 100,
+    "novelty_score": 82,
+    "momentum_score": 12,
+    "exposure_score": 60,
+    "freshness_score": 58,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-02T17:51:41+00:00",
+    "last_seen": "2026-12-02T17:51:41+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "外交/制裁信号；近期首次进入事件池；新颖度82 / 动量12。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; novelty 82 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
+    "change": {
+      "new_sources": 0,
+      "new_evidence": 0,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-02T21:31:53.843153+00:00",
+        "last_seen": "2026-12-02T17:51:41+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 82,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-02T17:51:41+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 72,
+        "confidence_score": 52,
+        "novelty_score": 82,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "42f3fef823e1269da811",
+        "origin_type": "news",
+        "source": "South China Morning Post (SCMP)",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
+        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
+        "published_at": "2026-12-02T17:51:41+00:00",
+        "collected_at": "2026-12-02T21:31:51.644499+00:00",
+        "relation": "direct",
+        "confidence": 88,
+        "publisher_family": "scmp"
+      }
+    ],
+    "title_original": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_en": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
+    "title_zh": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: Hong Kong."
+  },
+  {
+    "id": "67db86c36a9ed885869c",
+    "title": "中国11月服务业扩张加快 就业人数七个月来首次下降",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技与青年",
+    "risk_category": "technology_youth",
+    "risk_category_en": "Technology & Youth",
+    "risk_categories": [
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "就业"
+    ],
+    "severity": "low",
+    "priority_score": 71,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 67,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-03T03:53:45.405849+00:00",
+    "last_seen": "2026-12-03T03:53:45.405849+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Singapore"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-03T03:53:47.951731+00:00",
+        "last_seen": "2026-12-03T03:53:45.405849+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "80abb8b9ee099e3b0dd7",
+        "origin_type": "news",
+        "source": "联合早报 Lianhe Zaobao · 中国",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "中国11月服务业扩张加快 就业人数七个月来首次下降",
+        "url": "https://www.zaobao.com.sg/news/china/story20261203-10097340",
+        "published_at": null,
+        "collected_at": "2026-12-03T03:53:45.405849+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "zaobao"
+      }
+    ],
+    "title_original": "中国11月服务业扩张加快 就业人数七个月来首次下降",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_zh": "中国11月服务业扩张加快 就业人数七个月来首次下降",
+    "title_en": "中国11月服务业扩张加快 就业人数七个月来首次下降",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: Singapore."
   }
 ]
