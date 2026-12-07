@@ -1,11 +1,272 @@
 [
   {
+    "id": "7ceb162ff164fafb38d6",
+    "title": "Vance says Huang is not under investigation for relationship with alleged Chinese spy",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "investigation"
+    ],
+    "severity": "medium",
+    "priority_score": 80,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 89,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United States"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 80,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "195fb8800f68d2dd6da5",
+        "origin_type": "news",
+        "source": "ABC News US",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Vance says Huang is not under investigation for relationship with alleged Chinese spy",
+        "url": "https://abcnews.com/Politics/vance-huang-investigation-relationship-alleged-chinese-spy/story?id=138732870",
+        "published_at": null,
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "abcnews.com"
+      }
+    ],
+    "title_original": "Vance says Huang is not under investigation for relationship with alleged Chinese spy",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Vance says Huang is not under investigation for relationship with alleged Chinese spy",
+    "title_zh": "Vance says Huang is not under investigation for relationship with alleged Chinese spy",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "28a6f7a7470d2f7bf5d2",
+    "title": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "investigation"
+    ],
+    "severity": "medium",
+    "priority_score": 80,
+    "confidence_score": 52,
+    "importance_score": 57,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 89,
+    "freshness_score": 98,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T20:12:35+00:00",
+    "last_seen": "2026-12-07T20:12:35+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:12:35+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 80,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "d5cf82214e62070f8ecc",
+        "origin_type": "news",
+        "source": "South China Morning Post (SCMP)",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
+        "published_at": "2026-12-07T20:12:35+00:00",
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 88,
+        "publisher_family": "scmp"
+      }
+    ],
+    "title_original": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_en": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+    "title_zh": "US told Nvidia’s Jensen Huang he is not under investigation, Vance says",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
+    "id": "3091bab0d658fe290ca0",
+    "title": "摆脱对华依赖 欧盟拟推关税及出口限制措施",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "关税"
+    ],
+    "severity": "medium",
+    "priority_score": 79,
+    "confidence_score": 39,
+    "importance_score": 50,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 89,
+    "freshness_score": 86,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T17:21:15+00:00",
+    "last_seen": "2026-12-07T17:21:15+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "China"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T17:21:15+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 79,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "33b40d40e82d5cc20841",
+        "origin_type": "news",
+        "source": "大纪元 Epoch Times · 大陆",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "摆脱对华依赖 欧盟拟推关税及出口限制措施",
+        "url": "https://www.epochtimes.com/gb/26/12/7/n14902754.htm",
+        "published_at": "2026-12-07T17:21:15+00:00",
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 88,
+        "publisher_family": "epochtimes"
+      }
+    ],
+    "title_original": "摆脱对华依赖 欧盟拟推关税及出口限制措施",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_zh": "摆脱对华依赖 欧盟拟推关税及出口限制措施",
+    "title_en": "摆脱对华依赖 欧盟拟推关税及出口限制措施",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
     "id": "5fdaa0ccf160759156f1",
     "title": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
-    "lifecycle": "emerging",
+    "lifecycle": "escalating",
     "category": "人员安全",
     "risk_category": "personnel_security",
     "risk_category_en": "Personnel Security",
@@ -16,14 +277,14 @@
       "killed"
     ],
     "severity": "high",
-    "priority_score": 88,
+    "priority_score": 79,
     "confidence_score": 52,
-    "importance_score": 69,
+    "importance_score": 65,
     "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 65,
+    "novelty_score": 82,
+    "momentum_score": 28,
     "exposure_score": 100,
-    "freshness_score": 95,
+    "freshness_score": 73,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-07T14:14:57+00:00",
@@ -39,13 +300,13 @@
     ],
     "entities": [],
     "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
+    "why_now_zh": "人员安全信号；正在升级或扩散；新颖度82 / 动量28。",
+    "why_now_en": "Personnel Security signal; is escalating or spreading; novelty 82 / momentum 28.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
     "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
+      "new_sources": 0,
+      "new_evidence": 0,
       "severity_change": 0,
       "official_added": false
     },
@@ -58,6 +319,17 @@
         "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T14:14:57+00:00",
+        "lifecycle": "escalating",
+        "priority_score": 79,
+        "confidence_score": 52,
+        "novelty_score": 82,
+        "momentum_score": 28,
         "source_count": 1,
         "evidence_count": 1
       }
@@ -92,7 +364,7 @@
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
-    "lifecycle": "emerging",
+    "lifecycle": "escalating",
     "category": "人员安全",
     "risk_category": "personnel_security",
     "risk_category_en": "Personnel Security",
@@ -103,14 +375,14 @@
       "killed"
     ],
     "severity": "high",
-    "priority_score": 87,
+    "priority_score": 78,
     "confidence_score": 52,
-    "importance_score": 65,
+    "importance_score": 62,
     "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 65,
+    "novelty_score": 82,
+    "momentum_score": 28,
     "exposure_score": 100,
-    "freshness_score": 72,
+    "freshness_score": 49,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-07T08:39:21+00:00",
@@ -126,13 +398,13 @@
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
+    "why_now_zh": "人员安全信号；正在升级或扩散；新颖度82 / 动量28。",
+    "why_now_en": "Personnel Security signal; is escalating or spreading; novelty 82 / momentum 28.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
     "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
+      "new_sources": 0,
+      "new_evidence": 0,
       "severity_change": 0,
       "official_added": false
     },
@@ -145,6 +417,17 @@
         "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T08:39:21+00:00",
+        "lifecycle": "escalating",
+        "priority_score": 78,
+        "confidence_score": 52,
+        "novelty_score": 82,
+        "momentum_score": 28,
         "source_count": 1,
         "evidence_count": 1
       }
@@ -174,121 +457,30 @@
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "fb4af31f33a8fb5da487",
-    "title": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "军事安全",
-    "risk_category": "military_security",
-    "risk_category_en": "Military & Security",
-    "risk_categories": [
-      "military_security"
-    ],
-    "matched_risk_terms": [
-      "海警"
-    ],
-    "severity": "medium",
-    "priority_score": 81,
-    "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 100,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "China"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "军事安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Military & Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 81,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "bf73f9e92c18a991d8d0",
-        "origin_type": "news",
-        "source": "中国日报中文 China Daily Chinese",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
-        "url": "https://cn.chinadaily.com.cn/a/202612/07/WS6b1691b0e4b0e14252fcfe40.html",
-        "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "chinadaily"
-      }
-    ],
-    "title_original": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
-    "title_en": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "a35e38aa30cea886cac9",
-    "title": "China taps vice premier to lead Shanghai after shock investigation of party chief",
+    "id": "4537a923c4f820bdad52",
+    "title": "Beyond humanoids: China’s military robotics ambitions",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "investigation"
-    ],
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
     "severity": "medium",
-    "priority_score": 80,
-    "confidence_score": 39,
-    "importance_score": 52,
+    "priority_score": 77,
+    "confidence_score": 52,
+    "importance_score": 57,
     "china_relevance_score": 100,
     "novelty_score": 100,
     "momentum_score": 55,
-    "exposure_score": 89,
+    "exposure_score": 60,
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -296,12 +488,12 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Singapore"
+      "United States"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -312,10 +504,93 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
         "lifecycle": "emerging",
-        "priority_score": 80,
+        "priority_score": 77,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "520fab5d94c4d9da1527",
+        "origin_type": "news",
+        "source": "Breaking Defense",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Beyond humanoids: China’s military robotics ambitions",
+        "url": "https://breakingdefense.com/2026/12/beyond-humanoids-chinas-military-robotics-ambitions/",
+        "published_at": null,
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "breakingdefense.com"
+      }
+    ],
+    "title_original": "Beyond humanoids: China’s military robotics ambitions",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Beyond humanoids: China’s military robotics ambitions",
+    "title_zh": "Beyond humanoids: China’s military robotics ambitions",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "274211bffa4229ba97d1",
+    "title": "How America Can Break China’s Grip on Critical Minerals and Energy Supply Chains",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸/科技",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "medium",
+    "priority_score": 77,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 60,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United States"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "经贸/科技信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 77,
         "confidence_score": 39,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -325,31 +600,197 @@
     ],
     "evidence": [
       {
-        "id": "1b4126f242c57eea82bf",
+        "id": "811981e1efa6d293b611",
         "origin_type": "news",
-        "source": "Channel NewsAsia",
-        "source_kind": "news",
+        "source": "Hudson Institute",
+        "source_kind": "think_tank",
         "platform": null,
         "author": null,
-        "title": "China taps vice premier to lead Shanghai after shock investigation of party chief",
-        "url": "https://www.channelnewsasia.com/east-asia/china-zhang-guoqing-shanghai-party-chief-6616026",
+        "title": "How America Can Break China’s Grip on Critical Minerals and Energy Supply Chains",
+        "url": "https://www.hudson.org/economics/how-america-can-break-chinas-grip-critical-minerals-energy-supply-chains-nick-snyder",
         "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "channelnewsasia.com"
+        "publisher_family": "hudson.org"
       }
     ],
-    "title_original": "China taps vice premier to lead Shanghai after shock investigation of party chief",
+    "title_original": "How America Can Break China’s Grip on Critical Minerals and Energy Supply Chains",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "China taps vice premier to lead Shanghai after shock investigation of party chief",
-    "title_zh": "China taps vice premier to lead Shanghai after shock investigation of party chief",
+    "title_en": "How America Can Break China’s Grip on Critical Minerals and Energy Supply Chains",
+    "title_zh": "How America Can Break China’s Grip on Critical Minerals and Energy Supply Chains",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "441bb628d1103e82d482",
-    "title": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi",
+    "id": "70c59d43df660aee60bb",
+    "title": "Eisenkot seeking to broaden support for minority government Former Israeli military chief Gadi Eisenkot was yesterday seeking to expand support for his proposed minority government, before a confidence vote which he is likely to win by only a razor-thin margin to oust Benjamin Netanyahu as prime minister.The vote, to be held next week, could come down to a s",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "medium",
+    "priority_score": 77,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 60,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Taiwan"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 77,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "65885f1523030b782bd8",
+        "origin_type": "news",
+        "source": "Taipei Times",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Eisenkot seeking to broaden support for minority government Former Israeli military chief Gadi Eisenkot was yesterday seeking to expand support for his proposed minority government, before a confidence vote which he is likely to win by only a razor-thin margin to oust Benjamin Netanyahu as prime minister.The vote, to be held next week, could come down to a s",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/08/2003869069",
+        "published_at": null,
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 88,
+        "publisher_family": "taipeitimes.com"
+      }
+    ],
+    "title_original": "Eisenkot seeking to broaden support for minority government Former Israeli military chief Gadi Eisenkot was yesterday seeking to expand support for his proposed minority government, before a confidence vote which he is likely to win by only a razor-thin margin to oust Benjamin Netanyahu as prime minister.The vote, to be held next week, could come down to a s",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_en": "Eisenkot seeking to broaden support for minority government Former Israeli military chief Gadi Eisenkot was yesterday seeking to expand support for his proposed minority government, before a confidence vote which he is likely to win by only a razor-thin margin to oust Benjamin Netanyahu as prime minister.The vote, to be held next week, could come down to a s",
+    "title_zh": "Eisenkot seeking to broaden support for minority government Former Israeli military chief Gadi Eisenkot was yesterday seeking to expand support for his proposed minority government, before a confidence vote which he is likely to win by only a razor-thin margin to oust Benjamin Netanyahu as prime minister.The vote, to be held next week, could come down to a s",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
+    "id": "a83ed5d7ba91f61b3ed4",
+    "title": "China and Russia defend Myanmar’s military as UN debates genocide ruling",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "medium",
+    "priority_score": 77,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 60,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Myanmar"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 77,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "595b3f3bc9d4d0fe5550",
+        "origin_type": "news",
+        "source": "Myanmar Now",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "China and Russia defend Myanmar’s military as UN debates genocide ruling",
+        "url": "https://myanmar-now.org/en/news/china-and-russia-defend-myanmars-military-as-un-debates-genocide-ruling/",
+        "published_at": null,
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "myanmar-now.org"
+      }
+    ],
+    "title_original": "China and Russia defend Myanmar’s military as UN debates genocide ruling",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "China and Russia defend Myanmar’s military as UN debates genocide ruling",
+    "title_zh": "China and Russia defend Myanmar’s military as UN debates genocide ruling",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "8e21b19df0a58f5323e7",
+    "title": "Family of immigrant chef killed in NYC subway attack speaks out Jie Cai Liang, 42, died nine days after he was brutally attacked on a subway platform, allegedly by two teenagers with the help of a third. 1h ago",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -361,6 +802,7 @@
       "personnel_security"
     ],
     "matched_risk_terms": [
+      "attacked",
       "killed"
     ],
     "severity": "high",
@@ -374,8 +816,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -383,10 +825,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Pakistan"
+      "United States"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
     "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
     "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
@@ -399,8 +841,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
         "lifecycle": "emerging",
         "priority_score": 75,
         "confidence_score": 39,
@@ -412,31 +854,205 @@
     ],
     "evidence": [
       {
-        "id": "9efca9034ccd6823b790",
+        "id": "eb88f9f0fd91aa7c3641",
         "origin_type": "news",
-        "source": "The Express Tribune",
+        "source": "CBS News",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi",
-        "url": "https://tribune.com.pk/story/2644344/bodies-of-three-foreigners-killed-in-reko-diq-attack-flown-to-karachi",
+        "title": "Family of immigrant chef killed in NYC subway attack speaks out Jie Cai Liang, 42, died nine days after he was brutally attacked on a subway platform, allegedly by two teenagers with the help of a third. 1h ago",
+        "url": "https://www.cbsnews.com/news/jie-cai-liang-family-nyc-subway-attack-visas/",
         "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "tribune.com.pk"
+        "publisher_family": "cbsnews.com"
       }
     ],
-    "title_original": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
-    "title_en": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi",
-    "title_zh": "Bodies of three foreigners killed in Reko Diq attack flown to Karachi",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Pakistan; China-related interests = China-Pakistan Economic Corridor, Gwadar Port, Chinese citizen security, electricity, infrastructure, counter-terrorism, India-Pakistan relations; China-related entities/projects = CPEC, Gwadar Port, Chinese power projects"
+    "title_original": "Family of immigrant chef killed in NYC subway attack speaks out Jie Cai Liang, 42, died nine days after he was brutally attacked on a subway platform, allegedly by two teenagers with the help of a third. 1h ago",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "title_en": "Family of immigrant chef killed in NYC subway attack speaks out Jie Cai Liang, 42, died nine days after he was brutally attacked on a subway platform, allegedly by two teenagers with the help of a third. 1h ago",
+    "title_zh": "Family of immigrant chef killed in NYC subway attack speaks out Jie Cai Liang, 42, died nine days after he was brutally attacked on a subway platform, allegedly by two teenagers with the help of a third. 1h ago",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = United States; China-related interests = Sino-US relations, trade and tariffs, technology and export controls, semiconductors, artificial intelligence, financial sanctions, military and Indo-Pacific, Taiwan Strait; China-related entities/projects = Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile"
   },
   {
-    "id": "41df486ed15666fa9fe3",
-    "title": "Nigeria's Tinubu orders probe after gunmen killed at least 80",
+    "id": "b0a7014c432952e1c564",
+    "title": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技限制",
+    "risk_category": "tech_controls",
+    "risk_category_en": "Technology Controls",
+    "risk_categories": [
+      "tech_controls"
+    ],
+    "matched_risk_terms": [
+      "TikTok"
+    ],
+    "severity": "low",
+    "priority_score": 74,
+    "confidence_score": 39,
+    "importance_score": 40,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 91,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United States"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "faf6f564bcd22124fdcd",
+        "origin_type": "news",
+        "source": "NBC News",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+        "url": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
+        "published_at": null,
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "nbcnews.com"
+      }
+    ],
+    "title_original": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+    "title_zh": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "874cc503a9207d0128e4",
+    "title": "White House says DOJ has vetted using TikTok settlement funds for Trump's DC projects",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技限制",
+    "risk_category": "tech_controls",
+    "risk_category_en": "Technology Controls",
+    "risk_categories": [
+      "tech_controls"
+    ],
+    "matched_risk_terms": [
+      "TikTok"
+    ],
+    "severity": "low",
+    "priority_score": 74,
+    "confidence_score": 39,
+    "importance_score": 40,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 91,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United States"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "15f91fb1ee128a3fb4ec",
+        "origin_type": "news",
+        "source": "ABC News US",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "White House says DOJ has vetted using TikTok settlement funds for Trump's DC projects",
+        "url": "https://abcnews.com/Politics/white-house-doj-vetted-tiktok-settlement-funds-trumps/story?id=138722315",
+        "published_at": null,
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "abcnews.com"
+      }
+    ],
+    "title_original": "White House says DOJ has vetted using TikTok settlement funds for Trump's DC projects",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "White House says DOJ has vetted using TikTok settlement funds for Trump's DC projects",
+    "title_zh": "White House says DOJ has vetted using TikTok settlement funds for Trump's DC projects",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "c8aee760bdff44371ca7",
+    "title": "Koreans in US rally behind slain Chinese chef, voice fears over anti-Asian violence SEATTLE — The fatal beating of a Chinese immigrant chef in New York City has sparked an outpouring of grief and anger among Koreans in the U.S., with online communities mobilizing to support the victim's family and demanding greater protection for Asian Americans. A 17-year-o",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -445,26 +1061,24 @@
     "risk_category": "personnel_security",
     "risk_category_en": "Personnel Security",
     "risk_categories": [
-      "personnel_security",
-      "trade_regulatory"
+      "personnel_security"
     ],
     "matched_risk_terms": [
-      "killed",
-      "probe"
+      "attacked"
     ],
-    "severity": "high",
-    "priority_score": 75,
+    "severity": "low",
+    "priority_score": 74,
     "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
+    "importance_score": 40,
+    "china_relevance_score": 100,
     "novelty_score": 100,
-    "momentum_score": 65,
-    "exposure_score": 95,
+    "momentum_score": 55,
+    "exposure_score": 100,
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -472,12 +1086,12 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Africa"
+      "South Korea"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -488,40 +1102,127 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
         "lifecycle": "emerging",
-        "priority_score": 75,
+        "priority_score": 74,
         "confidence_score": 39,
         "novelty_score": 100,
-        "momentum_score": 65,
+        "momentum_score": 55,
         "source_count": 1,
         "evidence_count": 1
       }
     ],
     "evidence": [
       {
-        "id": "2b0cc9e9ce83a858b229",
+        "id": "34d36fe890618791b4df",
         "origin_type": "news",
-        "source": "Africanews",
+        "source": "The Korea Times",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Nigeria's Tinubu orders probe after gunmen killed at least 80",
-        "url": "https://www.africanews.com/2026/12/07/nigerias-tinubu-orders-probe-after-gunmen-killed-at-least-80/",
+        "title": "Koreans in US rally behind slain Chinese chef, voice fears over anti-Asian violence SEATTLE — The fatal beating of a Chinese immigrant chef in New York City has sparked an outpouring of grief and anger among Koreans in the U.S., with online communities mobilizing to support the victim's family and demanding greater protection for Asian Americans. A 17-year-old suspect was indicted on murder charges Monday in the death of Jie Cai “Jacky” Liang, 42, who was attacked while returning home from work",
+        "url": "https://www.koreatimes.co.kr/world/20261208/koreans-in-us-rally-behind-slain-chinese-chef-voice-fears-over-anti-asian-violence",
         "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "africanews.com"
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "koreatimes.co.kr"
       }
     ],
-    "title_original": "Nigeria's Tinubu orders probe after gunmen killed at least 80",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "title_en": "Nigeria's Tinubu orders probe after gunmen killed at least 80",
-    "title_zh": "Nigeria's Tinubu orders probe after gunmen killed at least 80",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Nigeria; China-related interests = railways, ports, telecommunications, petroleum, Chinese-funded enterprises and personnel security; Chinese-related entities/projects = CCECC, Huawei, Lekki-related Chinese investment"
+    "title_original": "Koreans in US rally behind slain Chinese chef, voice fears over anti-Asian violence SEATTLE — The fatal beating of a Chinese immigrant chef in New York City has sparked an outpouring of grief and anger among Koreans in the U.S., with online communities mobilizing to support the victim's family and demanding greater protection for Asian Americans. A 17-year-o",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Koreans in US rally behind slain Chinese chef, voice fears over anti-Asian violence SEATTLE — The fatal beating of a Chinese immigrant chef in New York City has sparked an outpouring of grief and anger among Koreans in the U.S., with online communities mobilizing to support the victim's family and demanding greater protection for Asian Americans. A 17-year-o",
+    "title_zh": "Koreans in US rally behind slain Chinese chef, voice fears over anti-Asian violence SEATTLE — The fatal beating of a Chinese immigrant chef in New York City has sparked an outpouring of grief and anger among Koreans in the U.S., with online communities mobilizing to support the victim's family and demanding greater protection for Asian Americans. A 17-year-o",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "155055d71eeff967c313",
+    "title": "Trump plans to use $300m TikTok settlement to fund triumphal arch",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技限制",
+    "risk_category": "tech_controls",
+    "risk_category_en": "Technology Controls",
+    "risk_categories": [
+      "tech_controls"
+    ],
+    "matched_risk_terms": [
+      "TikTok"
+    ],
+    "severity": "low",
+    "priority_score": 74,
+    "confidence_score": 39,
+    "importance_score": 40,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 91,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Nigeria"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "2aeef2451dbf291340e6",
+        "origin_type": "news",
+        "source": "Punch Nigeria",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Trump plans to use $300m TikTok settlement to fund triumphal arch",
+        "url": "https://punchng.com/trump-plans-to-use-300m-tiktok-settlement-to-fund-triumphal-arch/",
+        "published_at": null,
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "punchng.com"
+      }
+    ],
+    "title_original": "Trump plans to use $300m TikTok settlement to fund triumphal arch",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Trump plans to use $300m TikTok settlement to fund triumphal arch",
+    "title_zh": "Trump plans to use $300m TikTok settlement to fund triumphal arch",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
     "id": "51e41ee4b594f5ce8877",
@@ -544,14 +1245,14 @@
       "export control"
     ],
     "severity": "high",
-    "priority_score": 75,
+    "priority_score": 74,
     "confidence_score": 39,
-    "importance_score": 60,
+    "importance_score": 57,
     "china_relevance_score": 100,
     "novelty_score": 82,
     "momentum_score": 12,
     "exposure_score": 91,
-    "freshness_score": 69,
+    "freshness_score": 47,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-07T08:02:42.103680+00:00",
@@ -594,6 +1295,17 @@
         "last_seen": "2026-12-07T08:02:42.103680+00:00",
         "lifecycle": "emerging",
         "priority_score": 75,
+        "confidence_score": 39,
+        "novelty_score": 82,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T08:02:42.103680+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
         "confidence_score": 39,
         "novelty_score": 82,
         "momentum_score": 12,
@@ -626,376 +1338,8 @@
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "d8cf63f50e5f3eb7ff6e",
-    "title": "Archipelago Indonesia says evacuating hundreds from riot-hit Papuan cities Violence exploded in Papua and elsewhere in the country following a deadly attack last week in Kendari, Southeast Sulawesi, on a university residence for students from Papua, but by Monday officials voiced hope that the danger was easing. 4 hours ago",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "劳资社会",
-    "risk_category": "labor_social",
-    "risk_category_en": "Labor & Social Unrest",
-    "risk_categories": [
-      "labor_social"
-    ],
-    "matched_risk_terms": [
-      "riot"
-    ],
-    "severity": "high",
-    "priority_score": 74,
-    "confidence_score": 45,
-    "importance_score": 68,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 73,
-    "exposure_score": 72,
-    "freshness_score": 100,
-    "corroboration_score": 40,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T08:02:42.103680+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
-    "source_count": 2,
-    "evidence_count": 2,
-    "news_count": 2,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Indonesia",
-      "Thailand"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Indonesia; 中国关联利益=镍矿, 雅万高铁, 电池, 电动汽车, 南海周边, 矿业, 东盟; 中国关联实体/项目=Jakarta-Bandung High-Speed Railway, Tsingshan, CATL Indonesia",
-    "why_now_zh": "劳资社会信号；近期首次进入事件池；新增2条独立信息链；新颖度100 / 动量73。",
-    "why_now_en": "Labor & Social Unrest signal; newly entered the event pool; 2 new independent source chain(s); novelty 100 / momentum 73.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 2,
-      "new_evidence": 2,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 74,
-        "confidence_score": 45,
-        "novelty_score": 100,
-        "momentum_score": 73,
-        "source_count": 2,
-        "evidence_count": 2
-      }
-    ],
-    "evidence": [
-      {
-        "id": "5d25f970e6d7a61b96e7",
-        "origin_type": "news",
-        "source": "The Jakarta Post",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Archipelago Indonesia says evacuating hundreds from riot-hit Papuan cities Violence exploded in Papua and elsewhere in the country following a deadly attack last week in Kendari, Southeast Sulawesi, on a university residence for students from Papua, but by Monday officials voiced hope that the danger was easing. 4 hours ago",
-        "url": "https://www.thejakartapost.com/indonesia/2026/12/07/indonesia-says-evacuating-hundreds-from-riot-hit-papuan-cities?utm_source=(direct)&utm_medium=home_headlines",
-        "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "thejakartapost.com"
-      },
-      {
-        "id": "0b77466671dd064de95d",
-        "origin_type": "news",
-        "source": "Bangkok Post",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Indonesia says evacuating hundreds from riot-hit Papuan cities",
-        "url": "https://www.bangkokpost.com/world/3367971/indonesia-says-evacuating-hundreds-from-riothit-papuan-cities",
-        "published_at": null,
-        "collected_at": "2026-12-07T08:02:42.103680+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "bangkokpost.com"
-      }
-    ],
-    "title_original": "Archipelago Indonesia says evacuating hundreds from riot-hit Papuan cities Violence exploded in Papua and elsewhere in the country following a deadly attack last week in Kendari, Southeast Sulawesi, on a university residence for students from Papua, but by Monday officials voiced hope that the danger was easing. 4 hours ago",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Indonesia; 中国关联利益=镍矿, 雅万高铁, 电池, 电动汽车, 南海周边, 矿业, 东盟; 中国关联实体/项目=Jakarta-Bandung High-Speed Railway, Tsingshan, CATL Indonesia",
-    "title_en": "Archipelago Indonesia says evacuating hundreds from riot-hit Papuan cities Violence exploded in Papua and elsewhere in the country following a deadly attack last week in Kendari, Southeast Sulawesi, on a university residence for students from Papua, but by Monday officials voiced hope that the danger was easing. 4 hours ago",
-    "title_zh": "Archipelago Indonesia says evacuating hundreds from riot-hit Papuan cities Violence exploded in Papua and elsewhere in the country following a deadly attack last week in Kendari, Southeast Sulawesi, on a university residence for students from Papua, but by Monday officials voiced hope that the danger was easing. 4 hours ago",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Indonesia; 中国关联利益=镍矿, 雅万高铁, 电池, 电动汽车, 南海周边, 矿业, 东盟; 中国关联实体/项目=Jakarta-Bandung High-Speed Railway, Tsingshan, CATL Indonesia",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Indonesia; China-related interests = nickel mine, Jakarta-Bandung High-speed Railway, batteries, electric vehicles, surrounding South China Sea, mining, ASEAN; China-related entities/projects = Jakarta-Bandung High-Speed ​​Railway, Tsingshan, CATL Indonesia"
-  },
-  {
-    "id": "014f74593f0c8067d142",
-    "title": "Iraq threatens to ban Meta, TikTok, and YouTube",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls",
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "TikTok",
-      "ban"
-    ],
-    "severity": "low",
-    "priority_score": 74,
-    "confidence_score": 39,
-    "importance_score": 40,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 91,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Iraq"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 74,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "bc6a430353d2a79fbf98",
-        "origin_type": "news",
-        "source": "Iraq News",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Iraq threatens to ban Meta, TikTok, and YouTube",
-        "url": "https://www.iraqinews.com/iraq/iraq-moves-require-local-offices-meta-tiktok-youtube-threat-ban-december-2026/",
-        "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "iraqinews.com"
-      }
-    ],
-    "title_original": "Iraq threatens to ban Meta, TikTok, and YouTube",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Iraq threatens to ban Meta, TikTok, and YouTube",
-    "title_zh": "Iraq threatens to ban Meta, TikTok, and YouTube",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "64cf5009d2132465bf84",
-    "title": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls",
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "chip",
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 74,
-    "confidence_score": 39,
-    "importance_score": 40,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 91,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "United States"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 74,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "e1e77586fc5623a98586",
-        "origin_type": "news",
-        "source": "Time",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-        "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/",
-        "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "time.com"
-      }
-    ],
-    "title_original": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-    "title_zh": "Exclusive: Slotkin Calls for Pause on Advanced AI Development, Chip Sales to China",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "386a1f83253251e8097b",
-    "title": "“中国没有所谓的‘仇日教育’，中国人民珍爱和平。我们铭记历史不是为了延续仇恨，而是为了让战争不再重演。日方个别人以偏概全、操弄舆论、挑动仇恨，这才是真正值得担忧和警惕的。”",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "民生治理",
-    "risk_category": "livelihood_governance",
-    "risk_category_en": "Livelihood & Governance",
-    "risk_categories": [
-      "livelihood_governance"
-    ],
-    "matched_risk_terms": [
-      "教育"
-    ],
-    "severity": "low",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 40,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 81,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "China"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "民生治理信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Livelihood & Governance signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "82dfcb5ee4604fa40458",
-        "origin_type": "news",
-        "source": "中国日报中文 China Daily Chinese",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "“中国没有所谓的‘仇日教育’，中国人民珍爱和平。我们铭记历史不是为了延续仇恨，而是为了让战争不再重演。日方个别人以偏概全、操弄舆论、挑动仇恨，这才是真正值得担忧和警惕的。”",
-        "url": "https://cn.chinadaily.com.cn/a/202612/07/WS6b1691bae4b0e14252fcfe43.html",
-        "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "chinadaily"
-      }
-    ],
-    "title_original": "“中国没有所谓的‘仇日教育’，中国人民珍爱和平。我们铭记历史不是为了延续仇恨，而是为了让战争不再重演。日方个别人以偏概全、操弄舆论、挑动仇恨，这才是真正值得担忧和警惕的。”",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "“中国没有所谓的‘仇日教育’，中国人民珍爱和平。我们铭记历史不是为了延续仇恨，而是为了让战争不再重演。日方个别人以偏概全、操弄舆论、挑动仇恨，这才是真正值得担忧和警惕的。”",
-    "title_en": "“中国没有所谓的‘仇日教育’，中国人民珍爱和平。我们铭记历史不是为了延续仇恨，而是为了让战争不再重演。日方个别人以偏概全、操弄舆论、挑动仇恨，这才是真正值得担忧和警惕的。”",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "5270b2b94ce582fe9e83",
-    "title": "EU+ scrambling to make Ukraine peace talks proposal – Politico The group has drafted a framework that reportedly includes Russia sanctions relief and a European security overhaul",
+    "id": "2c703b419ad9c2aca6e6",
+    "title": "Hundreds rally in The Hague as ICC faces US sanctions",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -1020,8 +1364,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
+    "first_seen": "2026-12-07T20:46:42.272695+00:00",
+    "last_seen": "2026-12-07T20:46:42.272695+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -1029,10 +1373,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Russia"
+      "Africa"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "reason": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
     "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
     "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
     "previous_event_matched": false,
@@ -1045,8 +1389,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T20:46:42.272695+00:00",
         "lifecycle": "emerging",
         "priority_score": 73,
         "confidence_score": 39,
@@ -1058,525 +1402,141 @@
     ],
     "evidence": [
       {
-        "id": "85aece89f934b3c0ad32",
+        "id": "f5afe99dd2676d80d9b5",
         "origin_type": "news",
-        "source": "RT",
+        "source": "Africanews",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "EU+ scrambling to make Ukraine peace talks proposal – Politico The group has drafted a framework that reportedly includes Russia sanctions relief and a European security overhaul",
-        "url": "https://rt-english.com/news/649775-eu-ukraine-talks-framework/",
+        "title": "Hundreds rally in The Hague as ICC faces US sanctions",
+        "url": "https://www.africanews.com/2026/12/07/hundreds-rally-in-the-hague-as-icc-faces-us-sanctions/",
         "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "rt-english.com"
-      }
-    ],
-    "title_original": "EU+ scrambling to make Ukraine peace talks proposal – Politico The group has drafted a framework that reportedly includes Russia sanctions relief and a European security overhaul",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "title_en": "EU+ scrambling to make Ukraine peace talks proposal – Politico The group has drafted a framework that reportedly includes Russia sanctions relief and a European security overhaul",
-    "title_zh": "EU+ scrambling to make Ukraine peace talks proposal – Politico The group has drafted a framework that reportedly includes Russia sanctions relief and a European security overhaul",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Russia."
-  },
-  {
-    "id": "a43802b56b12ec4a9861",
-    "title": "馬喰町駅の事件に中国外務省「遺憾」と言及 「反日教育」は否定 12/7 17:38",
-    "language": "ja",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "民生治理",
-    "risk_category": "livelihood_governance",
-    "risk_category_en": "Livelihood & Governance",
-    "risk_categories": [
-      "livelihood_governance"
-    ],
-    "matched_risk_terms": [
-      "教育"
-    ],
-    "severity": "low",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 40,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 81,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Japan"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "民生治理信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Livelihood & Governance signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "4c1bab9b1d3e868ff787",
-        "origin_type": "news",
-        "source": "Mainichi",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "馬喰町駅の事件に中国外務省「遺憾」と言及 「反日教育」は否定 12/7 17:38",
-        "url": "https://mainichi.jp/articles/20261207/k00/00m/030/161000c",
-        "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "mainichi.jp"
-      }
-    ],
-    "title_original": "馬喰町駅の事件に中国外務省「遺憾」と言及 「反日教育」は否定 12/7 17:38",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "馬喰町駅の事件に中国外務省「遺憾」と言及 「反日教育」は否定 12/7 17:38",
-    "title_zh": "馬喰町駅の事件に中国外務省「遺憾」と言及 「反日教育」は否定 12/7 17:38",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "89bffc3e514dc01867aa",
-    "title": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "ban"
-    ],
-    "severity": "low",
-    "priority_score": 73,
-    "confidence_score": 52,
-    "importance_score": 44,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 89,
-    "freshness_score": 96,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T14:30:09+00:00",
-    "last_seen": "2026-12-07T14:30:09+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Hong Kong"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T14:30:09+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "660b2027eb6f1e86ef4d",
-        "origin_type": "news",
-        "source": "South China Morning Post (SCMP)",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
-        "url": "https://www.scmp.com/economy/policy/article/3377108/us-suppliers-land-bigger-roles-chinas-c929-widebody-project-despite-tech-ban-risks",
-        "published_at": "2026-12-07T14:30:09+00:00",
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "scmp"
-      }
-    ],
-    "title_original": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
-    "title_zh": "US suppliers land bigger roles in China’s C929 widebody project despite tech-ban risks",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "46e3da4b370098c63f01",
-    "title": "Board Games 2026: Corporate boards race to keep up with explosion of AI opportunities and risks",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技与青年",
-    "risk_category": "technology_youth",
-    "risk_category_en": "Technology & Youth",
-    "risk_categories": [
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "AI"
-    ],
-    "severity": "high",
-    "priority_score": 72,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 65,
-    "exposure_score": 62,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T15:29:18.584609+00:00",
-    "last_seen": "2026-12-07T15:29:18.584609+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Canada"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Canada; 中国关联利益=中加关系, 关键矿产, 投资审查, 科技, 北极, 农产品; 中国关联实体/项目=Chinese mining investment reviews, Huawei",
-    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T15:29:18.584609+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 72,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 65,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "3f9fa15e04daba32ec82",
-        "origin_type": "news",
-        "source": "The Globe and Mail",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Board Games 2026: Corporate boards race to keep up with explosion of AI opportunities and risks",
-        "url": "https://www.theglobeandmail.com/business/article-board-games-2026-ai-opportunities-and-risks/",
-        "published_at": null,
-        "collected_at": "2026-12-07T15:29:18.584609+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "theglobeandmail.com"
-      }
-    ],
-    "title_original": "Board Games 2026: Corporate boards race to keep up with explosion of AI opportunities and risks",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Canada; 中国关联利益=中加关系, 关键矿产, 投资审查, 科技, 北极, 农产品; 中国关联实体/项目=Chinese mining investment reviews, Huawei",
-    "title_en": "Board Games 2026: Corporate boards race to keep up with explosion of AI opportunities and risks",
-    "title_zh": "Board Games 2026: Corporate boards race to keep up with explosion of AI opportunities and risks",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Canada; 中国关联利益=中加关系, 关键矿产, 投资审查, 科技, 北极, 农产品; 中国关联实体/项目=Chinese mining investment reviews, Huawei",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = Canada; China-related interests = China-Canada relations, critical minerals, investment review, technology, Arctic, agricultural products; China-related entities/projects = Chinese mining investment reviews, Huawei"
-  },
-  {
-    "id": "b5a46420742e6d6c16f6",
-    "title": "'Fifth column' fears, airport road blockade suspension mark 6th day of Hezbollah protests",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "escalating",
-    "category": "军事安全",
-    "risk_category": "military_security",
-    "risk_category_en": "Military & Security",
-    "risk_categories": [
-      "military_security",
-      "labor_social"
-    ],
-    "matched_risk_terms": [
-      "blockade"
-    ],
-    "severity": "critical",
-    "priority_score": 72,
-    "confidence_score": 39,
-    "importance_score": 73,
-    "china_relevance_score": 58,
-    "novelty_score": 82,
-    "momentum_score": 28,
-    "exposure_score": 96,
-    "freshness_score": 69,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-07T08:02:42.103680+00:00",
-    "last_seen": "2026-12-07T08:02:42.103680+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Lebanon"
-    ],
-    "entities": [],
-    "reason": "命中全球安全领域海外利益安全及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "why_now_zh": "军事安全信号；正在升级或扩散；新颖度82 / 动量28。",
-    "why_now_en": "Military & Security signal; is escalating or spreading; novelty 82 / momentum 28.",
-    "previous_event_matched": true,
-    "previous_match_score": 0.84,
-    "change": {
-      "new_sources": 0,
-      "new_evidence": 0,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-07T08:02:43.910461+00:00",
-        "last_seen": "2026-12-07T08:02:42.103680+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 82,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 65,
-        "source_count": 1,
-        "evidence_count": 1
-      },
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-07T08:02:42.103680+00:00",
-        "lifecycle": "escalating",
-        "priority_score": 72,
-        "confidence_score": 39,
-        "novelty_score": 82,
-        "momentum_score": 28,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "94d3ba903bdf6b55bd2e",
-        "origin_type": "news",
-        "source": "L’Orient Today",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "'Fifth column' fears, airport road blockade suspension mark 6th day of Hezbollah protests",
-        "url": "https://today.lorientlejour.com/article/1556818/gunfire-and-masked-protesters-are-not-part-of-peaceful-demonstrations-salam-says.html",
-        "published_at": null,
-        "collected_at": "2026-12-07T08:02:42.103680+00:00",
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
         "relation": "potential",
         "confidence": 48,
-        "publisher_family": "today.lorientlejour.com"
+        "publisher_family": "africanews.com"
       }
     ],
-    "title_original": "'Fifth column' fears, airport road blockade suspension mark 6th day of Hezbollah protests",
-    "reason_original": "命中全球安全领域海外利益安全及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "title_en": "'Fifth column' fears, airport road blockade suspension mark 6th day of Hezbollah protests",
-    "title_zh": "'Fifth column' fears, airport road blockade suspension mark 6th day of Hezbollah protests",
-    "reason_zh": "命中全球安全领域海外利益安全及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "reason_en": "Hits the global security field, overseas interest security and upgrade/interruption public events; no direct evidence related to China has been found yet, and is included in the pool according to conduction observation"
+    "title_original": "Hundreds rally in The Hague as ICC faces US sanctions",
+    "reason_original": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
+    "title_en": "Hundreds rally in The Hague as ICC faces US sanctions",
+    "title_zh": "Hundreds rally in The Hague as ICC faces US sanctions",
+    "reason_zh": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
+    "reason_en": "Hits the public events of great power competition and escalation/disruption in the global security field; no direct evidence involving China has been found yet, and it is included in the pool according to conduction observation"
   },
   {
-    "id": "39548b375966b7b3fefa",
-    "title": "Taiwan mulling tighter export controls for chips SUPPLY CHAIN TREND: The announcement came as Washington is increasing efforts to scrutinize chip smuggling to China over national security concerns The Ministry of Economic Affairs yesterday said that it is considering tighter export controls on advanced chips in line with US measures and Taiwan’s commitments ",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls",
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "chip",
-      "artificial intelligence",
-      "AI"
-    ],
-    "severity": "high",
-    "priority_score": 72,
-    "confidence_score": 39,
-    "importance_score": 50,
-    "china_relevance_score": 100,
-    "novelty_score": 82,
-    "momentum_score": 12,
-    "exposure_score": 91,
-    "freshness_score": 4,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-06T16:22:47.812332+00:00",
-    "last_seen": "2026-12-06T16:22:47.812332+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Taiwan"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新颖度82 / 动量12。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; novelty 82 / momentum 12.",
-    "previous_event_matched": true,
-    "previous_match_score": 0.84,
-    "change": {
-      "new_sources": 0,
-      "new_evidence": 0,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-06T16:22:49.383728+00:00",
-        "last_seen": "2026-12-06T16:22:47.812332+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 86,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      },
-      {
-        "observed_at": "2026-12-07T08:02:43.910461+00:00",
-        "last_seen": "2026-12-06T16:22:47.812332+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 74,
-        "confidence_score": 39,
-        "novelty_score": 82,
-        "momentum_score": 12,
-        "source_count": 1,
-        "evidence_count": 1
-      },
-      {
-        "observed_at": "2026-12-07T15:29:20.111940+00:00",
-        "last_seen": "2026-12-06T16:22:47.812332+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 72,
-        "confidence_score": 39,
-        "novelty_score": 82,
-        "momentum_score": 12,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "70e6b8eac11dd3561869",
-        "origin_type": "news",
-        "source": "Taipei Times",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Taiwan mulling tighter export controls for chips SUPPLY CHAIN TREND: The announcement came as Washington is increasing efforts to scrutinize chip smuggling to China over national security concerns The Ministry of Economic Affairs yesterday said that it is considering tighter export controls on advanced chips in line with US measures and Taiwan’s commitments to Washington.The move comes as Washington steps up scrutiny of potential artificial intelligence (AI) chip smuggling to China over natio",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007",
-        "published_at": null,
-        "collected_at": "2026-12-06T16:22:47.812332+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "taipeitimes.com"
-      }
-    ],
-    "title_original": "Taiwan mulling tighter export controls for chips SUPPLY CHAIN TREND: The announcement came as Washington is increasing efforts to scrutinize chip smuggling to China over national security concerns The Ministry of Economic Affairs yesterday said that it is considering tighter export controls on advanced chips in line with US measures and Taiwan’s commitments",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Taiwan mulling tighter export controls for chips SUPPLY CHAIN TREND: The announcement came as Washington is increasing efforts to scrutinize chip smuggling to China over national security concerns The Ministry of Economic Affairs yesterday said that it is considering tighter export controls on advanced chips in line with US measures and Taiwan’s commitments",
-    "title_zh": "Taiwan mulling tighter export controls for chips SUPPLY CHAIN TREND: The announcement came as Washington is increasing efforts to scrutinize chip smuggling to China over national security concerns The Ministry of Economic Affairs yesterday said that it is considering tighter export controls on advanced chips in line with US measures and Taiwan’s commitments",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "4d1a4436bd2472d2bd49",
-    "title": "中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律",
+    "id": "361d562ae47253486c89",
+    "title": "娃哈哈集团多家工厂无故停产 内部博弈引关注",
     "language": "zh",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
-    "category": "科技与青年",
-    "risk_category": "technology_youth",
-    "risk_category_en": "Technology & Youth",
+    "category": "海外项目",
+    "risk_category": "overseas_projects",
+    "risk_category_en": "Overseas Projects",
     "risk_categories": [
-      "technology_youth"
+      "overseas_projects",
+      "corporate_operations"
     ],
     "matched_risk_terms": [
-      "就业"
+      "停产"
     ],
     "severity": "low",
-    "priority_score": 71,
-    "confidence_score": 52,
-    "importance_score": 44,
+    "priority_score": 73,
+    "confidence_score": 39,
+    "importance_score": 39,
     "china_relevance_score": 100,
     "novelty_score": 100,
     "momentum_score": 55,
-    "exposure_score": 67,
-    "freshness_score": 100,
+    "exposure_score": 93,
+    "freshness_score": 91,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-07T18:40:20+00:00",
+    "last_seen": "2026-12-07T18:40:20+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "China"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "海外项目信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Overseas Projects signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T18:40:20+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 73,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "c63abdd5c30573209572",
+        "origin_type": "news",
+        "source": "大纪元 Epoch Times · 大陆",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "娃哈哈集团多家工厂无故停产 内部博弈引关注",
+        "url": "https://www.epochtimes.com/gb/26/12/7/n14902774.htm",
+        "published_at": "2026-12-07T18:40:20+00:00",
+        "collected_at": "2026-12-07T20:46:42.272695+00:00",
+        "relation": "direct",
+        "confidence": 88,
+        "publisher_family": "epochtimes"
+      }
+    ],
+    "title_original": "娃哈哈集团多家工厂无故停产 内部博弈引关注",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_zh": "娃哈哈集团多家工厂无故停产 内部博弈引关注",
+    "title_en": "娃哈哈集团多家工厂无故停产 内部博弈引关注",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
+    "id": "fb4af31f33a8fb5da487",
+    "title": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "军事安全",
+    "risk_category": "military_security",
+    "risk_category_en": "Military & Security",
+    "risk_categories": [
+      "military_security"
+    ],
+    "matched_risk_terms": [
+      "海警"
+    ],
+    "severity": "medium",
+    "priority_score": 72,
+    "confidence_score": 39,
+    "importance_score": 49,
+    "china_relevance_score": 100,
+    "novelty_score": 95,
+    "momentum_score": 12,
+    "exposure_score": 100,
+    "freshness_score": 78,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-07T15:29:18.584609+00:00",
@@ -1588,17 +1548,17 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Singapore"
+      "China"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
+    "why_now_zh": "军事安全信号；近期首次进入事件池；新颖度95 / 动量12。",
+    "why_now_en": "Military & Security signal; newly entered the event pool; novelty 95 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
     "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
+      "new_sources": 0,
+      "new_evidence": 0,
       "severity_change": 0,
       "official_added": false
     },
@@ -1607,36 +1567,47 @@
         "observed_at": "2026-12-07T15:29:20.111940+00:00",
         "last_seen": "2026-12-07T15:29:18.584609+00:00",
         "lifecycle": "emerging",
-        "priority_score": 71,
-        "confidence_score": 52,
+        "priority_score": 81,
+        "confidence_score": 39,
         "novelty_score": 100,
         "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-07T20:46:43.839287+00:00",
+        "last_seen": "2026-12-07T15:29:18.584609+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 72,
+        "confidence_score": 39,
+        "novelty_score": 95,
+        "momentum_score": 12,
         "source_count": 1,
         "evidence_count": 1
       }
     ],
     "evidence": [
       {
-        "id": "e956124735e418c33a1a",
+        "id": "bf73f9e92c18a991d8d0",
         "origin_type": "news",
-        "source": "联合早报 Lianhe Zaobao · 中国",
+        "source": "中国日报中文 China Daily Chinese",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律",
-        "url": "https://www.zaobao.com.sg/news/china/story20261207-10119025",
+        "title": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
+        "url": "https://cn.chinadaily.com.cn/a/202612/07/WS6b1691b0e4b0e14252fcfe40.html",
         "published_at": null,
         "collected_at": "2026-12-07T15:29:18.584609+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "zaobao"
+        "publisher_family": "chinadaily"
       }
     ],
-    "title_original": "中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律",
+    "title_original": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律",
-    "title_en": "中共政治局会议定调明年经济“稳中求进” 强调就业优先和换届纪律",
+    "title_zh": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
+    "title_en": "12月7日，中国海警厦门舰编队在我钓鱼岛及其附属岛屿领海内维权巡航。这是中国海警依法开展的维权巡航活动。",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: Singapore."
+    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: China."
   }
 ]
