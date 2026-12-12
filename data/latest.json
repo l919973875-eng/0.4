@@ -1,177 +1,7 @@
 [
   {
-    "id": "1227321d34ffd6bf52b0",
-    "title": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "安全/冲突",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "high",
-    "priority_score": 82,
-    "confidence_score": 52,
-    "importance_score": 67,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 60,
-    "freshness_score": 81,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T16:26:40+00:00",
-    "last_seen": "2026-12-11T16:26:40+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Hong Kong"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T16:26:40+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 82,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "c260d9efebd77d59948f",
-        "origin_type": "news",
-        "source": "South China Morning Post (SCMP)",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
-        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377803/data-427000-people-could-be-exposed-wai-yuen-tong-medicine-cyberattack",
-        "published_at": "2026-12-11T16:26:40+00:00",
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "scmp"
-      }
-    ],
-    "title_original": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
-    "title_zh": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "fc39272973b92aca051d",
-    "title": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "人员安全",
-    "risk_category": "personnel_security",
-    "risk_category_en": "Personnel Security",
-    "risk_categories": [
-      "personnel_security"
-    ],
-    "matched_risk_terms": [
-      "detained"
-    ],
-    "severity": "medium",
-    "priority_score": 81,
-    "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 100,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Taiwan"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 81,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "705d12811792204c6deb",
-        "origin_type": "news",
-        "source": "Taipei Times",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869324",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "taipeitimes.com"
-      }
-    ],
-    "title_original": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
-    "title_zh": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "8c14cc9ff8b8719a71a4",
-    "title": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
+    "id": "875c61ed58cd90894fa0",
+    "title": "US battery probe poses new tariff threat for China and Asian suppliers",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -184,13 +14,14 @@
       "trade_regulatory"
     ],
     "matched_risk_terms": [
-      "TikTok",
-      "probe"
+      "battery",
+      "probe",
+      "tariff"
     ],
     "severity": "medium",
     "priority_score": 80,
-    "confidence_score": 39,
-    "importance_score": 52,
+    "confidence_score": 52,
+    "importance_score": 57,
     "china_relevance_score": 100,
     "novelty_score": 100,
     "momentum_score": 55,
@@ -198,8 +29,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -207,7 +38,7 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Pakistan"
+      "Japan"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
@@ -223,8 +54,97 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 80,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "c5f93480f5f50f79c78a",
+        "origin_type": "news",
+        "source": "Nikkei Asia",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "US battery probe poses new tariff threat for China and Asian suppliers",
+        "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "nikkei"
+      }
+    ],
+    "title_original": "US battery probe poses new tariff threat for China and Asian suppliers",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "US battery probe poses new tariff threat for China and Asian suppliers",
+    "title_zh": "US battery probe poses new tariff threat for China and Asian suppliers",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "2713a4f4cb7d0e9f5e31",
+    "title": "英国政府正制定计划 提高中国电动车进口关税",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技限制",
+    "risk_category": "tech_controls",
+    "risk_category_en": "Technology Controls",
+    "risk_categories": [
+      "tech_controls",
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "电动车",
+      "关税"
+    ],
+    "severity": "medium",
+    "priority_score": 80,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 91,
+    "freshness_score": 98,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:05:23+00:00",
+    "last_seen": "2026-12-12T00:05:23+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Global"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:05:23+00:00",
         "lifecycle": "emerging",
         "priority_score": 80,
         "confidence_score": 39,
@@ -236,25 +156,25 @@
     ],
     "evidence": [
       {
-        "id": "b3a7f87aa6ecad797145",
+        "id": "d56d1a4791d07ad3d642",
         "origin_type": "news",
-        "source": "The News International",
+        "source": "大纪元 Epoch Times · 即时",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
-        "url": "https://www.thenews.com.pk/latest/1427326-us-senate-democrats-probe-trumps-300m-tiktok-funds-for-dc-arch",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
+        "title": "英国政府正制定计划 提高中国电动车进口关税",
+        "url": "https://feed.epochtimes.com/gb/26/12/11/n14905468.htm",
+        "published_at": "2026-12-12T00:05:23+00:00",
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "thenews.com.pk"
+        "publisher_family": "epochtimes"
       }
     ],
-    "title_original": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
+    "title_original": "英国政府正制定计划 提高中国电动车进口关税",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
-    "title_zh": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
+    "title_zh": "英国政府正制定计划 提高中国电动车进口关税",
+    "title_en": "英国政府正制定计划 提高中国电动车进口关税",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
@@ -275,14 +195,14 @@
       "死亡"
     ],
     "severity": "high",
-    "priority_score": 78,
+    "priority_score": 77,
     "confidence_score": 39,
-    "importance_score": 58,
+    "importance_score": 56,
     "china_relevance_score": 100,
     "novelty_score": 82,
     "momentum_score": 28,
     "exposure_score": 100,
-    "freshness_score": 56,
+    "freshness_score": 42,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-11T10:28:29+00:00",
@@ -330,6 +250,17 @@
         "momentum_score": 28,
         "source_count": 1,
         "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-11T10:28:29+00:00",
+        "lifecycle": "escalating",
+        "priority_score": 77,
+        "confidence_score": 39,
+        "novelty_score": 82,
+        "momentum_score": 28,
+        "source_count": 1,
+        "evidence_count": 1
       }
     ],
     "evidence": [
@@ -357,8 +288,95 @@
     "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
   },
   {
-    "id": "0c9c67e52ea5e83f88d7",
-    "title": "Customs officers shot dead, police vans set ablaze in Yobe Suspected Boko Haram insurgents have killed four personnel of the Nigeria Customs Service (NCS) and set ablaze three police patrol vehicles during an attack on…",
+    "id": "1177b75154668321cb8e",
+    "title": "Two dead including swastika-clad shooter, 19, who livestreamed rapid-fire attack on Wisconsin mosque",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全生产",
+    "risk_category": "safety_production_domestic",
+    "risk_category_en": "Safety & Production",
+    "risk_categories": [
+      "safety_production_domestic"
+    ],
+    "matched_risk_terms": [
+      "fire"
+    ],
+    "severity": "high",
+    "priority_score": 75,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 92,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United Kingdom"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok",
+    "why_now_zh": "安全生产信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "Safety & Production signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 75,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "4e4ca1fbc6658ae000d5",
+        "origin_type": "news",
+        "source": "The Independent",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Two dead including swastika-clad shooter, 19, who livestreamed rapid-fire attack on Wisconsin mosque",
+        "url": "https://www.independent.co.uk/news/world/americas/crime/milwaukee-islamic-center-shooting-updates-b3101410.html",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "independent.co.uk"
+      }
+    ],
+    "title_original": "Two dead including swastika-clad shooter, 19, who livestreamed rapid-fire attack on Wisconsin mosque",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok",
+    "title_en": "Two dead including swastika-clad shooter, 19, who livestreamed rapid-fire attack on Wisconsin mosque",
+    "title_zh": "Two dead including swastika-clad shooter, 19, who livestreamed rapid-fire attack on Wisconsin mosque",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = United Kingdom; China-related interests = Sino-British relations, finance, Hong Kong issues, investment review, technology, nuclear power, education, intelligence security; China-related entities/projects = Huawei, CGN, HSBC China exposure, TikTok"
+  },
+  {
+    "id": "5c11e0e18d1173dbc7c9",
+    "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -370,7 +388,7 @@
       "personnel_security"
     ],
     "matched_risk_terms": [
-      "killed"
+      "arrested"
     ],
     "severity": "high",
     "priority_score": 75,
@@ -383,8 +401,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -392,10 +410,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Nigeria"
+      "New Zealand"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=New Zealand; 中国关联利益=中新增贸, 南太平洋, 农产品, 安全合作; 中国关联实体/项目=China-New Zealand FTA",
     "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
     "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
@@ -408,8 +426,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
         "lifecycle": "emerging",
         "priority_score": 75,
         "confidence_score": 39,
@@ -421,31 +439,120 @@
     ],
     "evidence": [
       {
-        "id": "de87b2fc5687033b2965",
+        "id": "713e2e940b6349dbb91c",
         "origin_type": "news",
-        "source": "Daily Trust",
+        "source": "RNZ",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Customs officers shot dead, police vans set ablaze in Yobe Suspected Boko Haram insurgents have killed four personnel of the Nigeria Customs Service (NCS) and set ablaze three police patrol vehicles during an attack on…",
-        "url": "https://dailytrust.com/customs-officers-shot-dead-police-vans-set-ablaze-in-yobe",
+        "title": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+        "url": "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack",
         "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "dailytrust.com"
+        "publisher_family": "rnz.co.nz"
       }
     ],
-    "title_original": "Customs officers shot dead, police vans set ablaze in Yobe Suspected Boko Haram insurgents have killed four personnel of the Nigeria Customs Service (NCS) and set ablaze three police patrol vehicles during an attack on…",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "title_en": "Customs officers shot dead, police vans set ablaze in Yobe Suspected Boko Haram insurgents have killed four personnel of the Nigeria Customs Service (NCS) and set ablaze three police patrol vehicles during an attack on…",
-    "title_zh": "Customs officers shot dead, police vans set ablaze in Yobe Suspected Boko Haram insurgents have killed four personnel of the Nigeria Customs Service (NCS) and set ablaze three police patrol vehicles during an attack on…",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Nigeria; China-related interests = railways, ports, telecommunications, petroleum, Chinese-funded enterprises and personnel security; Chinese-related entities/projects = CCECC, Huawei, Lekki-related Chinese investment"
+    "title_original": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=New Zealand; 中国关联利益=中新增贸, 南太平洋, 农产品, 安全合作; 中国关联实体/项目=China-New Zealand FTA",
+    "title_en": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+    "title_zh": "Moroccan national arrested in relation to ManageMyHealth cyber attack",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=New Zealand; 中国关联利益=中新增贸, 南太平洋, 农产品, 安全合作; 中国关联实体/项目=China-New Zealand FTA",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = New Zealand; China-related interests = China-New Zealand Trade, South Pacific, agricultural products, security cooperation; China-related entities/projects = China-New Zealand FTA"
   },
   {
-    "id": "439326fb052173801947",
-    "title": "Yemen’s Houthis issue evacuation warnings for Jeddah port, Riyadh financial district",
+    "id": "cef24ac86fee1a700f79",
+    "title": "AI Power Play South-east Asia data centres caught in crossfire of US-China chip war South-east Asia rolled out the red carpet for data centres. Now comes the reckoning.",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技限制",
+    "risk_category": "tech_controls",
+    "risk_category_en": "Technology Controls",
+    "risk_categories": [
+      "tech_controls",
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "chip",
+      "AI"
+    ],
+    "severity": "low",
+    "priority_score": 74,
+    "confidence_score": 39,
+    "importance_score": 40,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 91,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Singapore"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "7d14beb6559e858e7bfe",
+        "origin_type": "news",
+        "source": "The Straits Times",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "AI Power Play South-east Asia data centres caught in crossfire of US-China chip war South-east Asia rolled out the red carpet for data centres. Now comes the reckoning.",
+        "url": "https://www.straitstimes.com/asia/se-asia/south-east-asia-data-centres-caught-in-crossfire-of-us-china-chip-war?ref=top-stories",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "straitstimes.com"
+      }
+    ],
+    "title_original": "AI Power Play South-east Asia data centres caught in crossfire of US-China chip war South-east Asia rolled out the red carpet for data centres. Now comes the reckoning.",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "AI Power Play South-east Asia data centres caught in crossfire of US-China chip war South-east Asia rolled out the red carpet for data centres. Now comes the reckoning.",
+    "title_zh": "AI Power Play South-east Asia data centres caught in crossfire of US-China chip war South-east Asia rolled out the red carpet for data centres. Now comes the reckoning.",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "9cfe2cef2371693c0950",
+    "title": "Person allegedly behind cyber theft of health data of 100,000 Kiwis arrested in Morocco",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -457,7 +564,7 @@
       "personnel_security"
     ],
     "matched_risk_terms": [
-      "evacuation"
+      "arrested"
     ],
     "severity": "high",
     "priority_score": 74,
@@ -468,6 +575,193 @@
     "momentum_score": 55,
     "exposure_score": 95,
     "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "New Zealand"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=New Zealand; 中国关联利益=中新增贸, 南太平洋, 农产品, 安全合作; 中国关联实体/项目=China-New Zealand FTA | 事件关联地区=Morocco; 中国关联利益=磷矿, 电动汽车供应链, 北非制造, 港口; 中国关联实体/项目=Chinese battery material investment",
+    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "f176c1b8799fd8a99250",
+        "origin_type": "news",
+        "source": "NZ Herald",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Person allegedly behind cyber theft of health data of 100,000 Kiwis arrested in Morocco",
+        "url": "https://www.nzherald.co.nz/nz/managemyhealth-cyber-attack-person-arrested-in-morocco-in-relation-to-theft-of-100000-kiwis-health-data/MEBAMJNBXNEMRNX7WPP6RDE5GE/",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "nzherald.co.nz"
+      }
+    ],
+    "title_original": "Person allegedly behind cyber theft of health data of 100,000 Kiwis arrested in Morocco",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=New Zealand; 中国关联利益=中新增贸, 南太平洋, 农产品, 安全合作; 中国关联实体/项目=China-New Zealand FTA | 事件关联地区=Morocco; 中国关联利益=磷矿, 电动汽车供应链, 北非制造, 港口; 中国关联实体/项目=Chinese battery material investment",
+    "title_en": "Person allegedly behind cyber theft of health data of 100,000 Kiwis arrested in Morocco",
+    "title_zh": "Person allegedly behind cyber theft of health data of 100,000 Kiwis arrested in Morocco",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=New Zealand; 中国关联利益=中新增贸, 南太平洋, 农产品, 安全合作; 中国关联实体/项目=China-New Zealand FTA | 事件关联地区=Morocco; 中国关联利益=磷矿, 电动汽车供应链, 北非制造, 港口; 中国关联实体/项目=Chinese battery material investment",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: New Zealand."
+  },
+  {
+    "id": "fc39272973b92aca051d",
+    "title": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "人员安全",
+    "risk_category": "personnel_security",
+    "risk_category_en": "Personnel Security",
+    "risk_categories": [
+      "personnel_security"
+    ],
+    "matched_risk_terms": [
+      "detained"
+    ],
+    "severity": "medium",
+    "priority_score": 73,
+    "confidence_score": 39,
+    "importance_score": 50,
+    "china_relevance_score": 100,
+    "novelty_score": 95,
+    "momentum_score": 12,
+    "exposure_score": 100,
+    "freshness_score": 85,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-11T20:58:13.065111+00:00",
+    "last_seen": "2026-12-11T20:58:13.065111+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Taiwan"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "人员安全信号；近期首次进入事件池；新颖度95 / 动量12。",
+    "why_now_en": "Personnel Security signal; newly entered the event pool; novelty 95 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
+    "change": {
+      "new_sources": 0,
+      "new_evidence": 0,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-11T20:58:15.246509+00:00",
+        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 81,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 73,
+        "confidence_score": 39,
+        "novelty_score": 95,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "705d12811792204c6deb",
+        "origin_type": "news",
+        "source": "Taipei Times",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869324",
+        "published_at": null,
+        "collected_at": "2026-12-11T20:58:13.065111+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "taipeitimes.com"
+      }
+    ],
+    "title_original": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
+    "title_zh": "Prosecutors appeal bail for former anchor Prosecutors are seeking to overturn a court ruling granting bail to former CTi News (中天新聞台) anchor Lin Chen-you (林宸佑), who has been indicted on charges of spying for China.Lin was detained in January along with several active-duty and retired military personnel. Prosecutors allege that Lin received",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "8c14cc9ff8b8719a71a4",
+    "title": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技限制",
+    "risk_category": "tech_controls",
+    "risk_category_en": "Technology Controls",
+    "risk_categories": [
+      "tech_controls",
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "TikTok",
+      "probe"
+    ],
+    "severity": "medium",
+    "priority_score": 72,
+    "confidence_score": 39,
+    "importance_score": 50,
+    "china_relevance_score": 100,
+    "novelty_score": 95,
+    "momentum_score": 12,
+    "exposure_score": 91,
+    "freshness_score": 85,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-11T20:58:13.065111+00:00",
@@ -482,9 +776,197 @@
       "Pakistan"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新颖度95 / 动量12。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; novelty 95 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
+    "change": {
+      "new_sources": 0,
+      "new_evidence": 0,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-11T20:58:15.246509+00:00",
+        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 80,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 72,
+        "confidence_score": 39,
+        "novelty_score": 95,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "b3a7f87aa6ecad797145",
+        "origin_type": "news",
+        "source": "The News International",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
+        "url": "https://www.thenews.com.pk/latest/1427326-us-senate-democrats-probe-trumps-300m-tiktok-funds-for-dc-arch",
+        "published_at": null,
+        "collected_at": "2026-12-11T20:58:13.065111+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "thenews.com.pk"
+      }
+    ],
+    "title_original": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
+    "title_zh": "US Senate Democrats probe Trump’s $300M TikTok funds for DC arch",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "1227321d34ffd6bf52b0",
+    "title": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "high",
+    "priority_score": 72,
+    "confidence_score": 52,
+    "importance_score": 64,
+    "china_relevance_score": 100,
+    "novelty_score": 82,
+    "momentum_score": 12,
+    "exposure_score": 60,
+    "freshness_score": 66,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-11T16:26:40+00:00",
+    "last_seen": "2026-12-11T16:26:40+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新颖度82 / 动量12。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; novelty 82 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
+    "change": {
+      "new_sources": 0,
+      "new_evidence": 0,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-11T20:58:15.246509+00:00",
+        "last_seen": "2026-12-11T16:26:40+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 82,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-11T16:26:40+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 72,
+        "confidence_score": 52,
+        "novelty_score": 82,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "c260d9efebd77d59948f",
+        "origin_type": "news",
+        "source": "South China Morning Post (SCMP)",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377803/data-427000-people-could-be-exposed-wai-yuen-tong-medicine-cyberattack",
+        "published_at": "2026-12-11T16:26:40+00:00",
+        "collected_at": "2026-12-11T20:58:13.065111+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "scmp"
+      }
+    ],
+    "title_original": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
+    "title_zh": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "16943e78b67412fa7ed8",
+    "title": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "high",
+    "priority_score": 71,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 55,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Turkey"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -495,10 +977,350 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
         "lifecycle": "emerging",
-        "priority_score": 74,
+        "priority_score": 71,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "176ed85e4ee017e3ec80",
+        "origin_type": "news",
+        "source": "Anadolu Agency",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
+        "url": "https://www.aa.com.tr/en/world/2-dead-including-gunman-in-targeted-attack-on-muslim-community-in-us-state-of-wisconsin/4156372",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "aa.com.tr"
+      }
+    ],
+    "title_original": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "title_en": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
+    "title_zh": "2 dead, including gunman, in targeted attack on Muslim community in US state of Wisconsin",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Turkey."
+  },
+  {
+    "id": "12e4b49dff37fadda093",
+    "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "high",
+    "priority_score": 71,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 55,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United States"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "bf629b7d8aa94f940798",
+        "origin_type": "news",
+        "source": "ABC News US",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+        "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "abcnews.com"
+      }
+    ],
+    "title_original": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "title_en": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+    "title_zh": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = United States; China-related interests = Sino-US relations, trade and tariffs, technology and export controls, semiconductors, artificial intelligence, financial sanctions, military and Indo-Pacific, Taiwan Strait; China-related entities/projects = Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile"
+  },
+  {
+    "id": "9afebf0c63ca6aff5c9e",
+    "title": "Milwaukee Shooting—1 Dead in ‘Tragically Predictable’ Islamic Center Attack",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "high",
+    "priority_score": 71,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 55,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United States"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "85189f0aae16ded82efb",
+        "origin_type": "news",
+        "source": "Newsweek",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Milwaukee Shooting—1 Dead in ‘Tragically Predictable’ Islamic Center Attack",
+        "url": "https://www.newsweek.com/muslim-center-shooting-reports-milwaukee-police-confirm-active-scene-12818211",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "newsweek.com"
+      }
+    ],
+    "title_original": "Milwaukee Shooting—1 Dead in ‘Tragically Predictable’ Islamic Center Attack",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "title_en": "Milwaukee Shooting—1 Dead in ‘Tragically Predictable’ Islamic Center Attack",
+    "title_zh": "Milwaukee Shooting—1 Dead in ‘Tragically Predictable’ Islamic Center Attack",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = United States; China-related interests = Sino-US relations, trade and tariffs, technology and export controls, semiconductors, artificial intelligence, financial sanctions, military and Indo-Pacific, Taiwan Strait; China-related entities/projects = Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile"
+  },
+  {
+    "id": "ef60c70484d3bf56b179",
+    "title": "中国系ハッカー、日本の資源会社も標的 AI使い世界同時サイバー攻撃",
+    "language": "ja",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技与青年",
+    "risk_category": "technology_youth",
+    "risk_category_en": "Technology & Youth",
+    "risk_categories": [
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "AI"
+    ],
+    "severity": "low",
+    "priority_score": 71,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 67,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Japan"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "c320047435f6f3ebbd46",
+        "origin_type": "news",
+        "source": "Nikkei",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "中国系ハッカー、日本の資源会社も標的 AI使い世界同時サイバー攻撃",
+        "url": "https://www.nikkei.com/article/DGXZQOGN11CYM0R11C26A2000000/",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "nikkei"
+      }
+    ],
+    "title_original": "中国系ハッカー、日本の資源会社も標的 AI使い世界同時サイバー攻撃",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "中国系ハッカー、日本の資源会社も標的 AI使い世界同時サイバー攻撃",
+    "title_zh": "中国系ハッカー、日本の資源会社も標的 AI使い世界同時サイバー攻撃",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "04c420892e0b7f85de40",
+    "title": "中国AI狂飙背后 专家揭产业失衡与监管困局",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技与青年",
+    "risk_category": "technology_youth",
+    "risk_category_en": "Technology & Youth",
+    "risk_categories": [
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "AI"
+    ],
+    "severity": "low",
+    "priority_score": 71,
+    "confidence_score": 39,
+    "importance_score": 39,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 67,
+    "freshness_score": 96,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-11T23:34:05+00:00",
+    "last_seen": "2026-12-11T23:34:05+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "China"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-11T23:34:05+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
         "confidence_score": 39,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -508,27 +1330,114 @@
     ],
     "evidence": [
       {
-        "id": "b915b5670514bff5de24",
+        "id": "d3c3078f20546ce10998",
         "origin_type": "news",
-        "source": "The Express Tribune",
+        "source": "大纪元 Epoch Times · 大陆",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Yemen’s Houthis issue evacuation warnings for Jeddah port, Riyadh financial district",
-        "url": "https://tribune.com.pk/story/2645099/yemens-houthis-issue-evacuation-warnings-for-jeddah-port-riyadh-financial-district",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "tribune.com.pk"
+        "title": "中国AI狂飙背后 专家揭产业失衡与监管困局",
+        "url": "https://www.epochtimes.com/gb/26/12/11/n14905451.htm",
+        "published_at": "2026-12-11T23:34:05+00:00",
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "epochtimes"
       }
     ],
-    "title_original": "Yemen’s Houthis issue evacuation warnings for Jeddah port, Riyadh financial district",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
-    "title_en": "Yemen’s Houthis issue evacuation warnings for Jeddah port, Riyadh financial district",
-    "title_zh": "Yemen’s Houthis issue evacuation warnings for Jeddah port, Riyadh financial district",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Pakistan; 中国关联利益=中巴经济走廊, 瓜达尔港, 中国公民安全, 电力, 基础设施, 反恐, 印巴关系; 中国关联实体/项目=CPEC, Gwadar Port, Chinese power projects",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Pakistan; China-related interests = China-Pakistan Economic Corridor, Gwadar Port, Chinese citizen security, electricity, infrastructure, counter-terrorism, India-Pakistan relations; China-related entities/projects = CPEC, Gwadar Port, Chinese power projects"
+    "title_original": "中国AI狂飙背后 专家揭产业失衡与监管困局",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_zh": "中国AI狂飙背后 专家揭产业失衡与监管困局",
+    "title_en": "中国AI狂飙背后 专家揭产业失衡与监管困局",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "f552a8766262c5839a89",
+    "title": "Eisenkot warns Israel’s enemies but reportedly sees no urgent need to strike Iran",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "劳资社会",
+    "risk_category": "labor_social",
+    "risk_category_en": "Labor & Social Unrest",
+    "risk_categories": [
+      "labor_social"
+    ],
+    "matched_risk_terms": [
+      "strike"
+    ],
+    "severity": "medium",
+    "priority_score": 65,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 72,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-12T00:29:53.306472+00:00",
+    "last_seen": "2026-12-12T00:29:53.306472+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Iran"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=Israel; 中国关联利益=科技, 港口, 中东安全, 中美科技竞争, 基础设施; 中国关联实体/项目=Haifa port China-related discussions, Israeli tech investment",
+    "why_now_zh": "劳资社会信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Labor & Social Unrest signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-12T00:29:53.306472+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 65,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "7cf66310adbbd1b78945",
+        "origin_type": "news",
+        "source": "Iran International",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Eisenkot warns Israel’s enemies but reportedly sees no urgent need to strike Iran",
+        "url": "https://www.iranintl.com/en/202612112068",
+        "published_at": null,
+        "collected_at": "2026-12-12T00:29:53.306472+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "iranintl.com"
+      }
+    ],
+    "title_original": "Eisenkot warns Israel’s enemies but reportedly sees no urgent need to strike Iran",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=Israel; 中国关联利益=科技, 港口, 中东安全, 中美科技竞争, 基础设施; 中国关联实体/项目=Haifa port China-related discussions, Israeli tech investment",
+    "title_en": "Eisenkot warns Israel’s enemies but reportedly sees no urgent need to strike Iran",
+    "title_zh": "Eisenkot warns Israel’s enemies but reportedly sees no urgent need to strike Iran",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=Israel; 中国关联利益=科技, 港口, 中东安全, 中美科技竞争, 基础设施; 中国关联实体/项目=Haifa port China-related discussions, Israeli tech investment",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Iran."
   },
   {
     "id": "511f3da6778b1f3ae31f",
@@ -547,14 +1456,14 @@
       "制裁"
     ],
     "severity": "high",
-    "priority_score": 73,
+    "priority_score": 65,
     "confidence_score": 52,
-    "importance_score": 69,
+    "importance_score": 67,
     "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
+    "novelty_score": 95,
+    "momentum_score": 12,
     "exposure_score": 84,
-    "freshness_score": 100,
+    "freshness_score": 85,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-11T20:58:13.065111+00:00",
@@ -570,13 +1479,13 @@
     ],
     "entities": [],
     "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Japan; 中国关联利益=中日关系, 东海, 台海, 半导体设备, 出口管制, 钓鱼岛/尖阁诸岛, 供应链, 汽车; 中国关联实体/项目=Tokyo Electron, Rapidus, Japanese semiconductor controls",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新颖度95 / 动量12。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; novelty 95 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
     "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
+      "new_sources": 0,
+      "new_evidence": 0,
       "severity_change": 0,
       "official_added": false
     },
@@ -589,6 +1498,17 @@
         "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 65,
+        "confidence_score": 52,
+        "novelty_score": 95,
+        "momentum_score": 12,
         "source_count": 1,
         "evidence_count": 1
       }
@@ -615,7 +1535,7 @@
     "title_en": "トヨタ、「欧州EV優遇」除外ならHVにも逆風 30年に制裁受ける恐れ",
     "title_zh": "トヨタ、「欧州EV優遇」除外ならHVにも逆風 30年に制裁受ける恐れ",
     "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Japan; 中国关联利益=中日关系, 东海, 台海, 半导体设备, 出口管制, 钓鱼岛/尖阁诸岛, 供应链, 汽车; 中国关联实体/项目=Tokyo Electron, Rapidus, Japanese semiconductor controls",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Japan; China-related interests = Sino-Japanese relations, East China Sea, Taiwan Strait, semiconductor equipment, export controls, Diaoyu Islands/Senkaku Islands, supply chain, automobile; China-related entities/projects = Tokyo Electron, Rapidus, Japanese semiconductor controls"
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Japan."
   },
   {
     "id": "6f0aae16ed73acecbc5b",
@@ -634,14 +1554,14 @@
       "sanctions"
     ],
     "severity": "high",
-    "priority_score": 73,
+    "priority_score": 65,
     "confidence_score": 52,
-    "importance_score": 69,
+    "importance_score": 67,
     "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
+    "novelty_score": 95,
+    "momentum_score": 12,
     "exposure_score": 84,
-    "freshness_score": 100,
+    "freshness_score": 85,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-11T20:58:13.065111+00:00",
@@ -657,13 +1577,13 @@
     ],
     "entities": [],
     "reason": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新颖度95 / 动量12。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; novelty 95 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
     "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
+      "new_sources": 0,
+      "new_evidence": 0,
       "severity_change": 0,
       "official_added": false
     },
@@ -676,6 +1596,17 @@
         "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-12T00:29:55.413041+00:00",
+        "last_seen": "2026-12-11T20:58:13.065111+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 65,
+        "confidence_score": 52,
+        "novelty_score": 95,
+        "momentum_score": 12,
         "source_count": 1,
         "evidence_count": 1
       }
@@ -702,902 +1633,6 @@
     "title_en": "Iran rights council condemns human cost of US sanctions",
     "title_zh": "Iran rights council condemns human cost of US sanctions",
     "reason_zh": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "reason_en": "Hits the public events of great power competition and escalation/disruption in the global security field; no direct evidence involving China has been found yet, and it is included in the pool according to conduction observation"
-  },
-  {
-    "id": "efb6b63009fb3cb1932c",
-    "title": "Anti-Russian sanctions IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
-    "language": "ru",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "sanctions"
-    ],
-    "severity": "high",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 84,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Russia"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "12a131e668a093e32409",
-        "origin_type": "news",
-        "source": "TASS",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Anti-Russian sanctions IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
-        "url": "https://tass.com/sports/2233925",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "tass.com"
-      }
-    ],
-    "title_original": "Anti-Russian sanctions IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO",
-    "title_en": "Anti-Russian sanctions IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
-    "title_zh": "Anti-Russian sanctions IOC head Coventry asks EU’s chief Ursula von der Leyen to explain sanctions against Russia",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Russia; China-related interests = Sino-Russian relations, energy, Far East, cross-border trade, military cooperation, Arctic, Central Asia, personnel and labor; China-related entities/projects = Power of Siberia, Yamal LNG China exposure, China-Russia border trade | Event-related areas = European Union; China-related interests = China-Europe relations, Electric vehicles, batteries, countervailing investigations, investment reviews, critical raw materials, supply chain, export controls; Chinese related entities/projects = BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO"
-  },
-  {
-    "id": "ad997e217f0bfeeb6b35",
-    "title": "Anti-Russian sanctions EU ambassadors not included visa ban for Russians into 22nd package",
-    "language": "ru",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "sanctions",
-      "ban"
-    ],
-    "severity": "high",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 84,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Russia"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "d8dd81e79ced17b89b7c",
-        "origin_type": "news",
-        "source": "TASS",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Anti-Russian sanctions EU ambassadors not included visa ban for Russians into 22nd package",
-        "url": "https://tass.com/world/2233821",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "tass.com"
-      }
-    ],
-    "title_original": "Anti-Russian sanctions EU ambassadors not included visa ban for Russians into 22nd package",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO",
-    "title_en": "Anti-Russian sanctions EU ambassadors not included visa ban for Russians into 22nd package",
-    "title_zh": "Anti-Russian sanctions EU ambassadors not included visa ban for Russians into 22nd package",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Russia; China-related interests = Sino-Russian relations, energy, Far East, cross-border trade, military cooperation, Arctic, Central Asia, personnel and labor; China-related entities/projects = Power of Siberia, Yamal LNG China exposure, China-Russia border trade | Event-related areas = European Union; China-related interests = China-Europe relations, Electric vehicles, batteries, countervailing investigations, investment reviews, critical raw materials, supply chain, export controls; Chinese related entities/projects = BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO"
-  },
-  {
-    "id": "8b7365782f1c40653008",
-    "title": "Japan irks Russia with deployment of missiles in north Japan yesterday deployed long-range missiles on its northern island of Hokkaido, near Russia, defying Moscow’s warnings of “countermeasures” if it went ahead.The installation is part of Japan’s efforts to boost its “counterstrike” capabilities to discourage potential enemy attack, but comes at a low",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "安全/冲突",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "low",
-    "priority_score": 72,
-    "confidence_score": 39,
-    "importance_score": 40,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 65,
-    "exposure_score": 60,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Taiwan"
-    ],
-    "entities": [],
-    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 72,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 65,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "9a5593921b1e025a0ff2",
-        "origin_type": "news",
-        "source": "Taipei Times",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Japan irks Russia with deployment of missiles in north Japan yesterday deployed long-range missiles on its northern island of Hokkaido, near Russia, defying Moscow’s warnings of “countermeasures” if it went ahead.The installation is part of Japan’s efforts to boost its “counterstrike” capabilities to discourage potential enemy attack, but comes at a low",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869325",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 88,
-        "publisher_family": "taipeitimes.com"
-      }
-    ],
-    "title_original": "Japan irks Russia with deployment of missiles in north Japan yesterday deployed long-range missiles on its northern island of Hokkaido, near Russia, defying Moscow’s warnings of “countermeasures” if it went ahead.The installation is part of Japan’s efforts to boost its “counterstrike” capabilities to discourage potential enemy attack, but comes at a low",
-    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "title_en": "Japan irks Russia with deployment of missiles in north Japan yesterday deployed long-range missiles on its northern island of Hokkaido, near Russia, defying Moscow’s warnings of “countermeasures” if it went ahead.The installation is part of Japan’s efforts to boost its “counterstrike” capabilities to discourage potential enemy attack, but comes at a low",
-    "title_zh": "Japan irks Russia with deployment of missiles in north Japan yesterday deployed long-range missiles on its northern island of Hokkaido, near Russia, defying Moscow’s warnings of “countermeasures” if it went ahead.The installation is part of Japan’s efforts to boost its “counterstrike” capabilities to discourage potential enemy attack, but comes at a low",
-    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
-  },
-  {
-    "id": "19fbc72d0cde5b47400e",
-    "title": "《TAIPEI TIMES》 Entertainers warned over CCP events 03:00 ‘UNITED FRONT’: Entertainers are role models, so hopefully they and others in the cultural sector ac...",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "安全/冲突",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "low",
-    "priority_score": 72,
-    "confidence_score": 45,
-    "importance_score": 43,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 63,
-    "exposure_score": 60,
-    "freshness_score": 100,
-    "corroboration_score": 40,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
-    "source_count": 2,
-    "evidence_count": 2,
-    "news_count": 2,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Taiwan"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增2条独立信息链；新颖度100 / 动量63。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 2 new independent source chain(s); novelty 100 / momentum 63.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 2,
-      "new_evidence": 2,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 72,
-        "confidence_score": 45,
-        "novelty_score": 100,
-        "momentum_score": 63,
-        "source_count": 2,
-        "evidence_count": 2
-      }
-    ],
-    "evidence": [
-      {
-        "id": "230f9460d60c773bf8d9",
-        "origin_type": "news",
-        "source": "自由时报 LTN",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "《TAIPEI TIMES》 Entertainers warned over CCP events 03:00 ‘UNITED FRONT’: Entertainers are role models, so hopefully they and others in the cultural sector ac...",
-        "url": "https://news.ltn.com.tw/news/focus/breakingnews/5670472",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "news.ltn.com.tw"
-      },
-      {
-        "id": "0c77147d530e3dcb0a29",
-        "origin_type": "news",
-        "source": "Taipei Times",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Entertainers warned over CCP events ‘UNITED FRONT’: Entertainers are role models, so hopefully they and others in the cultural sector act in Taiwan’s interests when engaging with China, the premier said Taiwanese entertainers taking part in activities in China should keep Taiwan’s interests in mind, Premier Cho Jung-tai (卓榮泰) said at the legislature in Taipei yesterday, warning against participating in Chinese “united front” events.Cho made the remarks in response to a question from Democratic P",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869322",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "taipeitimes.com"
-      }
-    ],
-    "title_original": "《TAIPEI TIMES》 Entertainers warned over CCP events 03:00 ‘UNITED FRONT’: Entertainers are role models, so hopefully they and others in the cultural sector ac...",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "《TAIPEI TIMES》 Entertainers warned over CCP events 03:00 ‘UNITED FRONT’: Entertainers are role models, so hopefully they and others in the cultural sector ac...",
-    "title_en": "《TAIPEI TIMES》 Entertainers warned over CCP events 03:00 ‘UNITED FRONT’: Entertainers are role models, so hopefully they and others in the cultural sector ac...",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "4325101976dd0389b809",
-    "title": "英伟达推出防范芯片走私措施 美国会议员猛烈抨击",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls"
-    ],
-    "matched_risk_terms": [
-      "芯片"
-    ],
-    "severity": "low",
-    "priority_score": 72,
-    "confidence_score": 52,
-    "importance_score": 39,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 91,
-    "freshness_score": 62,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T11:44:00+00:00",
-    "last_seen": "2026-12-11T11:44:00+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Germany"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T11:44:00+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 72,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "dc476cf2914c4aa998bf",
-        "origin_type": "news",
-        "source": "德国之声中文 DW Chinese",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "英伟达推出防范芯片走私措施 美国会议员猛烈抨击",
-        "url": "https://www.dw.com/zh/英伟达推出防范芯片走私措施-美国会议员猛烈抨击/a-80199516?maca=chi-rss-chi-all-1127-rdf",
-        "published_at": "2026-12-11T11:44:00+00:00",
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "dw"
-      }
-    ],
-    "title_original": "英伟达推出防范芯片走私措施 美国会议员猛烈抨击",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "英伟达推出防范芯片走私措施 美国会议员猛烈抨击",
-    "title_en": "英伟达推出防范芯片走私措施 美国会议员猛烈抨击",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "61524da6cb310e54c5bb",
-    "title": "《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech 03:00 SMart taiwan: The plan aims to build sovereign AI infrastructure, improve core technologies and enha...",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技与青年",
-    "risk_category": "technology_youth",
-    "risk_category_en": "Technology & Youth",
-    "risk_categories": [
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 71,
-    "confidence_score": 39,
-    "importance_score": 40,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 67,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Taiwan"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 71,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "27fb14fe2f42502cddf0",
-        "origin_type": "news",
-        "source": "自由时报 LTN",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech 03:00 SMart taiwan: The plan aims to build sovereign AI infrastructure, improve core technologies and enha...",
-        "url": "https://news.ltn.com.tw/news/focus/breakingnews/5670477",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "news.ltn.com.tw"
-      }
-    ],
-    "title_original": "《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech 03:00 SMart taiwan: The plan aims to build sovereign AI infrastructure, improve core technologies and enha...",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech 03:00 SMart taiwan: The plan aims to build sovereign AI infrastructure, improve core technologies and enha...",
-    "title_en": "《TAIPEI TIMES》 Lai unveils action plan to boost Taiwan tech 03:00 SMart taiwan: The plan aims to build sovereign AI infrastructure, improve core technologies and enha...",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "6aaaf32d1fae2885fd2e",
-    "title": "阻中共盗用AI算力 黄仁勋如何调整业务模式",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技与青年",
-    "risk_category": "technology_youth",
-    "risk_category_en": "Technology & Youth",
-    "risk_categories": [
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 71,
-    "confidence_score": 39,
-    "importance_score": 39,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 67,
-    "freshness_score": 92,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T18:56:50+00:00",
-    "last_seen": "2026-12-11T18:56:50+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "China"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T18:56:50+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 71,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "47a8a006091450c2bb28",
-        "origin_type": "news",
-        "source": "大纪元 Epoch Times · 大陆",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "阻中共盗用AI算力 黄仁勋如何调整业务模式",
-        "url": "https://www.epochtimes.com/gb/26/12/11/n14905346.htm",
-        "published_at": "2026-12-11T18:56:50+00:00",
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "epochtimes"
-      }
-    ],
-    "title_original": "阻中共盗用AI算力 黄仁勋如何调整业务模式",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "阻中共盗用AI算力 黄仁勋如何调整业务模式",
-    "title_en": "阻中共盗用AI算力 黄仁勋如何调整业务模式",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "8efc3efa2f0ade0efb0c",
-    "title": "USTR accuses Korean automakers of 'laundering' Chinese inputs in defense of targeted tariffs WASHINGTON — U.S. Trade Representative (USTR) Jamieson Greer has accused South Korea and other U.S. trading partners of \"laundering\" Chinese manufacturing inputs, singling out South Korean automakers as he defended the Trump administration's proposed tariffs aimed at",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸/科技",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "low",
-    "priority_score": 70,
-    "confidence_score": 39,
-    "importance_score": 40,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 60,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "South Korea"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "经贸/科技信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 70,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "00d5715846ad61c6af78",
-        "origin_type": "news",
-        "source": "The Korea Times",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "USTR accuses Korean automakers of 'laundering' Chinese inputs in defense of targeted tariffs WASHINGTON — U.S. Trade Representative (USTR) Jamieson Greer has accused South Korea and other U.S. trading partners of \"laundering\" Chinese manufacturing inputs, singling out South Korean automakers as he defended the Trump administration's proposed tariffs aimed at addressing global excess manufacturing capacity. \"Laundering Chinese inputs is common in South Korea and many of our trading partners,\" Gre",
-        "url": "https://www.koreatimes.co.kr/world/20261212/ustr-accuses-korean-automakers-of-laundering-chinese-inputs-in-defense-of-targeted-tariffs",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "koreatimes.co.kr"
-      }
-    ],
-    "title_original": "USTR accuses Korean automakers of 'laundering' Chinese inputs in defense of targeted tariffs WASHINGTON — U.S. Trade Representative (USTR) Jamieson Greer has accused South Korea and other U.S. trading partners of \"laundering\" Chinese manufacturing inputs, singling out South Korean automakers as he defended the Trump administration's proposed tariffs aimed at",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "USTR accuses Korean automakers of 'laundering' Chinese inputs in defense of targeted tariffs WASHINGTON — U.S. Trade Representative (USTR) Jamieson Greer has accused South Korea and other U.S. trading partners of \"laundering\" Chinese manufacturing inputs, singling out South Korean automakers as he defended the Trump administration's proposed tariffs aimed at",
-    "title_zh": "USTR accuses Korean automakers of 'laundering' Chinese inputs in defense of targeted tariffs WASHINGTON — U.S. Trade Representative (USTR) Jamieson Greer has accused South Korea and other U.S. trading partners of \"laundering\" Chinese manufacturing inputs, singling out South Korean automakers as he defended the Trump administration's proposed tariffs aimed at",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "3521536ee4383e3bb7ac",
-    "title": "旗舰平台被指含华为等中企代码 美空军限用",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls"
-    ],
-    "matched_risk_terms": [
-      "华为"
-    ],
-    "severity": "medium",
-    "priority_score": 66,
-    "confidence_score": 39,
-    "importance_score": 38,
-    "china_relevance_score": 100,
-    "novelty_score": 82,
-    "momentum_score": 12,
-    "exposure_score": 91,
-    "freshness_score": 3,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-10T21:38:15+00:00",
-    "last_seen": "2026-12-10T21:38:15+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "China"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新颖度82 / 动量12。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; novelty 82 / momentum 12.",
-    "previous_event_matched": true,
-    "previous_match_score": 0.84,
-    "change": {
-      "new_sources": 0,
-      "new_evidence": 0,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T00:10:34.992077+00:00",
-        "last_seen": "2026-12-10T21:38:15+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 79,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      },
-      {
-        "observed_at": "2026-12-11T15:00:17.999905+00:00",
-        "last_seen": "2026-12-10T21:38:15+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 67,
-        "confidence_score": 39,
-        "novelty_score": 82,
-        "momentum_score": 12,
-        "source_count": 1,
-        "evidence_count": 1
-      },
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-10T21:38:15+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 66,
-        "confidence_score": 39,
-        "novelty_score": 82,
-        "momentum_score": 12,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "be7a51e7494458322f82",
-        "origin_type": "news",
-        "source": "大纪元 Epoch Times · 大陆",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "旗舰平台被指含华为等中企代码 美空军限用",
-        "url": "https://www.epochtimes.com/gb/26/12/10/n14904791.htm",
-        "published_at": "2026-12-10T21:38:15+00:00",
-        "collected_at": "2026-12-11T00:10:33.226936+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "epochtimes"
-      }
-    ],
-    "title_original": "旗舰平台被指含华为等中企代码 美空军限用",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "旗舰平台被指含华为等中企代码 美空军限用",
-    "title_en": "旗舰平台被指含华为等中企代码 美空军限用",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: China."
-  },
-  {
-    "id": "6b063d64e1bc54836fcb",
-    "title": "US concealed full casualty toll of Iranian drone strike in Kuwait: WaPo",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "劳资社会",
-    "risk_category": "labor_social",
-    "risk_category_en": "Labor & Social Unrest",
-    "risk_categories": [
-      "labor_social"
-    ],
-    "matched_risk_terms": [
-      "strike"
-    ],
-    "severity": "medium",
-    "priority_score": 65,
-    "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 72,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-11T20:58:13.065111+00:00",
-    "last_seen": "2026-12-11T20:58:13.065111+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Iran"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
-    "why_now_zh": "劳资社会信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Labor & Social Unrest signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-11T20:58:15.246509+00:00",
-        "last_seen": "2026-12-11T20:58:13.065111+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 65,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "1a156470cff82151daeb",
-        "origin_type": "news",
-        "source": "Tehran Times",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "US concealed full casualty toll of Iranian drone strike in Kuwait: WaPo",
-        "url": "https://www.tehrantimes.com/news/533044/US-concealed-full-casualty-toll-of-Iranian-drone-strike-in-Kuwait",
-        "published_at": null,
-        "collected_at": "2026-12-11T20:58:13.065111+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "tehrantimes.com"
-      }
-    ],
-    "title_original": "US concealed full casualty toll of Iranian drone strike in Kuwait: WaPo",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
-    "title_en": "US concealed full casualty toll of Iranian drone strike in Kuwait: WaPo",
-    "title_zh": "US concealed full casualty toll of Iranian drone strike in Kuwait: WaPo",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Iran."
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Qatar."
   }
 ]
