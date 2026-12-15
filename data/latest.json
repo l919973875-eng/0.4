@@ -1,7 +1,95 @@
 [
   {
-    "id": "4da1cedfec792f646da3",
-    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia. 1 hr ago US & Canada",
+    "id": "cb7fbe3dd89afb886312",
+    "title": "Iran threatens to break US blockade, Trump defends military action",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "军事安全",
+    "risk_category": "military_security",
+    "risk_category_en": "Military & Security",
+    "risk_categories": [
+      "military_security",
+      "labor_social"
+    ],
+    "matched_risk_terms": [
+      "blockade"
+    ],
+    "severity": "critical",
+    "priority_score": 82,
+    "confidence_score": 39,
+    "importance_score": 77,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 96,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Iran"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "why_now_zh": "军事安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "Military & Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 82,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "c252d12119bec316339c",
+        "origin_type": "news",
+        "source": "Iran International",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Iran threatens to break US blockade, Trump defends military action",
+        "url": "https://www.iranintl.com/en/202612147071",
+        "published_at": null,
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "iranintl.com"
+      }
+    ],
+    "title_original": "Iran threatens to break US blockade, Trump defends military action",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "title_en": "Iran threatens to break US blockade, Trump defends military action",
+    "title_zh": "Iran threatens to break US blockade, Trump defends military action",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Iran; 中国关联利益=能源, 制裁, 核问题, 中东安全, 中伊合作; 中国关联实体/项目=China-Iran energy trade | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Iran."
+  },
+  {
+    "id": "d77db92aed85d9138ab5",
+    "title": "World 'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -17,8 +105,8 @@
     ],
     "severity": "critical",
     "priority_score": 79,
-    "confidence_score": 52,
-    "importance_score": 82,
+    "confidence_score": 39,
+    "importance_score": 77,
     "china_relevance_score": 58,
     "novelty_score": 100,
     "momentum_score": 55,
@@ -26,8 +114,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -35,10 +123,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "United Kingdom"
+      "India"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
     "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
     "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
     "previous_event_matched": false,
@@ -51,10 +139,184 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
         "lifecycle": "emerging",
         "priority_score": 79,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "dd610e87fc8d04f39f26",
+        "origin_type": "news",
+        "source": "The Times of India",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "World 'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
+        "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+        "published_at": null,
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "timesofindia.indiatimes.com"
+      }
+    ],
+    "title_original": "World 'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "title_en": "World 'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
+    "title_zh": "World 'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions at G20 summit",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: India."
+  },
+  {
+    "id": "e35890f14b23fd58b316",
+    "title": "近年来，工作组的讨论事项正从传统贸易投资促进逐步向数字贸易、供应链韧性、电子商务和可持续发展等新兴议题延伸，已形成20余份共识成果，对构建更加公平、普惠、包容的经济全球化作出重要贡献。",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经济产业",
+    "risk_category": "economic_industry_domestic",
+    "risk_category_en": "Economy & Industry",
+    "risk_categories": [
+      "economic_industry_domestic"
+    ],
+    "matched_risk_terms": [
+      "供应链"
+    ],
+    "severity": "medium",
+    "priority_score": 79,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 85,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "China"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "经济产业信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Economy & Industry signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 79,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "d1d5c804fa27a17b374e",
+        "origin_type": "news",
+        "source": "中国日报中文 China Daily Chinese",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "近年来，工作组的讨论事项正从传统贸易投资促进逐步向数字贸易、供应链韧性、电子商务和可持续发展等新兴议题延伸，已形成20余份共识成果，对构建更加公平、普惠、包容的经济全球化作出重要贡献。",
+        "url": "https://cn.chinadaily.com.cn/a/202612/15/WS6b208f4be4b0e14252fd16ed.html",
+        "published_at": null,
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "direct",
+        "confidence": 88,
+        "publisher_family": "chinadaily"
+      }
+    ],
+    "title_original": "近年来，工作组的讨论事项正从传统贸易投资促进逐步向数字贸易、供应链韧性、电子商务和可持续发展等新兴议题延伸，已形成20余份共识成果，对构建更加公平、普惠、包容的经济全球化作出重要贡献。",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_zh": "近年来，工作组的讨论事项正从传统贸易投资促进逐步向数字贸易、供应链韧性、电子商务和可持续发展等新兴议题延伸，已形成20余份共识成果，对构建更加公平、普惠、包容的经济全球化作出重要贡献。",
+    "title_en": "近年来，工作组的讨论事项正从传统贸易投资促进逐步向数字贸易、供应链韧性、电子商务和可持续发展等新兴议题延伸，已形成20余份共识成果，对构建更加公平、普惠、包容的经济全球化作出重要贡献。",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
+    "id": "bb3ba5d705d3ba6a411e",
+    "title": "Trade, AI and wars in focus at G20 summit as Putin defends Ukraine invasion",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技与青年",
+    "risk_category": "technology_youth",
+    "risk_category_en": "Technology & Youth",
+    "risk_categories": [
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "AI"
+    ],
+    "severity": "critical",
+    "priority_score": 77,
+    "confidence_score": 52,
+    "importance_score": 82,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 62,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "France"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=France; 中国关联利益=中法关系, 航空航天, 核能, 农产品, 欧盟对华政策, 奢侈品, 电动汽车; 中国关联实体/项目=Airbus China exposure, EDF cooperation, CMA CGM China exposure | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 77,
         "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -64,203 +326,27 @@
     ],
     "evidence": [
       {
-        "id": "11bf57720209c6852569",
+        "id": "2833a3abc118ceafa095",
         "origin_type": "news",
-        "source": "BBC News",
+        "source": "France 24",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia. 1 hr ago US & Canada",
-        "url": "https://www.bbc.com/news/articles/cwe9kepe14mdo",
+        "title": "Trade, AI and wars in focus at G20 summit as Putin defends Ukraine invasion",
+        "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
         "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "bbc"
+        "publisher_family": "france24"
       }
     ],
-    "title_original": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia. 1 hr ago US & Canada",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "title_en": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia. 1 hr ago US & Canada",
-    "title_zh": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia. 1 hr ago US & Canada",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok | 事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: United Kingdom."
-  },
-  {
-    "id": "d1ae0c9783acbc9cb82d",
-    "title": "Live Updates 17 min ago Global divisions over AI and wars are on display at G20 as Trump lets cameras inside session In virtual remarks, Putin used Trump's invitation to the summit to defend his invasion of Ukraine and rail against economic sanctions",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory",
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "sanctions",
-      "AI"
-    ],
-    "severity": "critical",
-    "priority_score": 79,
-    "confidence_score": 39,
-    "importance_score": 77,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 84,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "United States"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure | 事件关联地区=Global; 中国关联利益=全球贸易, 金融, 能源, 粮食, 关键矿产, 航运, 核安全, 太空; 中国关联实体/项目=WTO, IMF, World Bank, IAEA, IEA, UN",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 79,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "0e62ceb24f0319c0f979",
-        "origin_type": "news",
-        "source": "CNN",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Live Updates 17 min ago Global divisions over AI and wars are on display at G20 as Trump lets cameras inside session In virtual remarks, Putin used Trump's invitation to the summit to defend his invasion of Ukraine and rail against economic sanctions",
-        "url": "https://edition.cnn.com/2026/12/14/world/live-news/g20-summit-miami-trump-doral",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "edition.cnn.com"
-      }
-    ],
-    "title_original": "Live Updates 17 min ago Global divisions over AI and wars are on display at G20 as Trump lets cameras inside session In virtual remarks, Putin used Trump's invitation to the summit to defend his invasion of Ukraine and rail against economic sanctions",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure | 事件关联地区=Global; 中国关联利益=全球贸易, 金融, 能源, 粮食, 关键矿产, 航运, 核安全, 太空; 中国关联实体/项目=WTO, IMF, World Bank, IAEA, IEA, UN",
-    "title_en": "Live Updates 17 min ago Global divisions over AI and wars are on display at G20 as Trump lets cameras inside session In virtual remarks, Putin used Trump's invitation to the summit to defend his invasion of Ukraine and rail against economic sanctions",
-    "title_zh": "Live Updates 17 min ago Global divisions over AI and wars are on display at G20 as Trump lets cameras inside session In virtual remarks, Putin used Trump's invitation to the summit to defend his invasion of Ukraine and rail against economic sanctions",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure | 事件关联地区=Global; 中国关联利益=全球贸易, 金融, 能源, 粮食, 关键矿产, 航运, 核安全, 太空; 中国关联实体/项目=WTO, IMF, World Bank, IAEA, IEA, UN",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: United States."
-  },
-  {
-    "id": "3432b36af1c057c82f74",
-    "title": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion at G20",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "sanctions"
-    ],
-    "severity": "critical",
-    "priority_score": 79,
-    "confidence_score": 39,
-    "importance_score": 77,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 84,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "United States"
-    ],
-    "entities": [],
-    "reason": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 79,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "41181af1290d04b93383",
-        "origin_type": "news",
-        "source": "Time",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion at G20",
-        "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "potential",
-        "confidence": 48,
-        "publisher_family": "time.com"
-      }
-    ],
-    "title_original": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion at G20",
-    "reason_original": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "title_en": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion at G20",
-    "title_zh": "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion at G20",
-    "reason_zh": "命中全球安全领域大国博弈及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
-    "reason_en": "Hits the public events of great power competition and escalation/disruption in the global security field; no direct evidence involving China has been found yet, and it is included in the pool according to conduction observation"
+    "title_original": "Trade, AI and wars in focus at G20 summit as Putin defends Ukraine invasion",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=France; 中国关联利益=中法关系, 航空航天, 核能, 农产品, 欧盟对华政策, 奢侈品, 电动汽车; 中国关联实体/项目=Airbus China exposure, EDF cooperation, CMA CGM China exposure | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "title_en": "Trade, AI and wars in focus at G20 summit as Putin defends Ukraine invasion",
+    "title_zh": "Trade, AI and wars in focus at G20 summit as Putin defends Ukraine invasion",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=France; 中国关联利益=中法关系, 航空航天, 核能, 农产品, 欧盟对华政策, 奢侈品, 电动汽车; 中国关联实体/项目=Airbus China exposure, EDF cooperation, CMA CGM China exposure | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = France; China-related interests = Sino-French relations, aerospace, nuclear energy, agricultural products, EU China policy, luxury goods, electric vehicles; China-related entities/projects = Airbus China exposure, EDF cooperation, CMA CGM China exposure | Event-related areas = Ukraine; China-related interests = Russia-Ukraine war, Chinese diplomacy, food, Black Sea shipping, Dual-use technology, reconstruction; Chinese related entities/projects=Chinese trade exposure"
   },
   {
     "id": "dea029d376f427ff7ae5",
@@ -279,14 +365,14 @@
       "killed"
     ],
     "severity": "high",
-    "priority_score": 79,
+    "priority_score": 77,
     "confidence_score": 39,
-    "importance_score": 61,
+    "importance_score": 56,
     "china_relevance_score": 100,
     "novelty_score": 82,
     "momentum_score": 28,
     "exposure_score": 100,
-    "freshness_score": 71,
+    "freshness_score": 43,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-14T13:59:09.842363+00:00",
@@ -334,6 +420,17 @@
         "momentum_score": 28,
         "source_count": 1,
         "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-14T13:59:09.842363+00:00",
+        "lifecycle": "escalating",
+        "priority_score": 77,
+        "confidence_score": 39,
+        "novelty_score": 82,
+        "momentum_score": 28,
+        "source_count": 1,
+        "evidence_count": 1
       }
     ],
     "evidence": [
@@ -361,340 +458,8 @@
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "90c7625eb105b528a98e",
-    "title": "China’s Xi urges global supply chain stability at G20",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸/科技",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "medium",
-    "priority_score": 77,
-    "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 60,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Turkey"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "经贸/科技信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 77,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "c3fa63f3a5a5262152a3",
-        "origin_type": "news",
-        "source": "Anadolu Agency",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "China’s Xi urges global supply chain stability at G20",
-        "url": "https://www.aa.com.tr/en/world/china-s-xi-urges-global-supply-chain-stability-at-g20/4158671",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "aa.com.tr"
-      }
-    ],
-    "title_original": "China’s Xi urges global supply chain stability at G20",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "China’s Xi urges global supply chain stability at G20",
-    "title_zh": "China’s Xi urges global supply chain stability at G20",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "0441db42fa6274401f0d",
-    "title": "Europeans challenge Putin on Ukraine invasion at G20 summit President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did. 13m ago",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "外交/制裁",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "critical",
-    "priority_score": 76,
-    "confidence_score": 39,
-    "importance_score": 77,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 55,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "United States"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "why_now_zh": "外交/制裁信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 76,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "c03c0f110c77eb2d7b54",
-        "origin_type": "news",
-        "source": "CBS News",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Europeans challenge Putin on Ukraine invasion at G20 summit President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did. 13m ago",
-        "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "cbsnews.com"
-      }
-    ],
-    "title_original": "Europeans challenge Putin on Ukraine invasion at G20 summit President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did. 13m ago",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "title_en": "Europeans challenge Putin on Ukraine invasion at G20 summit President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did. 13m ago",
-    "title_zh": "Europeans challenge Putin on Ukraine invasion at G20 summit President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did. 13m ago",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = United States; China-related interests = Sino-US relations, trade and tariffs, technology and export controls, semiconductors, artificial intelligence, financial sanctions, military and Indo-Pacific, Taiwan Strait; China-related entities/projects = Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile | Event related area=Ukraine; China related interests=Russian-Ukrainian war, Chinese diplomacy, food, Black Sea shipping, dual-use technology, reconstruction; Chinese related entities/projects=Chinese trade exposure"
-  },
-  {
-    "id": "cd2edcff2b4b9f564aa3",
-    "title": "G20-Gipfel Der Ukraine-Krieg sei „keine Invasion“: Putin rechnet mit der EU ab und nennt neue Voraussetzung für Frieden Der Kremlchef wird per Video in Florida zugeschaltet, bietet neue Gespräche an – und kritisiert die EU und die Ukraine scharf. Bundeskanzler Merz schlägt umgehend zurück.",
-    "language": "de",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "其他",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "critical",
-    "priority_score": 76,
-    "confidence_score": 39,
-    "importance_score": 77,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 55,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Germany"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Germany; 中国关联利益=中德经贸, 汽车产业, 机械制造, 对华投资, 欧盟对华政策, 半导体, 化工; 中国关联实体/项目=Volkswagen China exposure, BASF China exposure, CATL, Huawei | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "why_now_zh": "其他信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 76,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "46293d0a2eeb2397a424",
-        "origin_type": "news",
-        "source": "Handelsblatt",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "G20-Gipfel Der Ukraine-Krieg sei „keine Invasion“: Putin rechnet mit der EU ab und nennt neue Voraussetzung für Frieden Der Kremlchef wird per Video in Florida zugeschaltet, bietet neue Gespräche an – und kritisiert die EU und die Ukraine scharf. Bundeskanzler Merz schlägt umgehend zurück.",
-        "url": "https://www.handelsblatt.com/politik/international/g20-gipfel-putin-rechnet-mit-der-eu-ab-und-bietet-gespraeche-an/100277610.html",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "handelsblatt.com"
-      }
-    ],
-    "title_original": "G20-Gipfel Der Ukraine-Krieg sei „keine Invasion“: Putin rechnet mit der EU ab und nennt neue Voraussetzung für Frieden Der Kremlchef wird per Video in Florida zugeschaltet, bietet neue Gespräche an – und kritisiert die EU und die Ukraine scharf. Bundeskanzler Merz schlägt umgehend zurück.",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Germany; 中国关联利益=中德经贸, 汽车产业, 机械制造, 对华投资, 欧盟对华政策, 半导体, 化工; 中国关联实体/项目=Volkswagen China exposure, BASF China exposure, CATL, Huawei | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "title_en": "G20-Gipfel Der Ukraine-Krieg sei „keine Invasion“: Putin rechnet mit der EU ab und nennt neue Voraussetzung für Frieden Der Kremlchef wird per Video in Florida zugeschaltet, bietet neue Gespräche an – und kritisiert die EU und die Ukraine scharf. Bundeskanzler Merz schlägt umgehend zurück.",
-    "title_zh": "G20-Gipfel Der Ukraine-Krieg sei „keine Invasion“: Putin rechnet mit der EU ab und nennt neue Voraussetzung für Frieden Der Kremlchef wird per Video in Florida zugeschaltet, bietet neue Gespräche an – und kritisiert die EU und die Ukraine scharf. Bundeskanzler Merz schlägt umgehend zurück.",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Germany; 中国关联利益=中德经贸, 汽车产业, 机械制造, 对华投资, 欧盟对华政策, 半导体, 化工; 中国关联实体/项目=Volkswagen China exposure, BASF China exposure, CATL, Huawei | 事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Germany."
-  },
-  {
-    "id": "bebfa59daf3e889a7bc1",
-    "title": "‘Allegedly illegal invasion’? Putin uses Miami G20 summit to defend Ukraine war",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "安全/冲突",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "critical",
-    "priority_score": 76,
-    "confidence_score": 39,
-    "importance_score": 77,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 55,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "India"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 76,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "2337379fae2692e20979",
-        "origin_type": "news",
-        "source": "WION",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "‘Allegedly illegal invasion’? Putin uses Miami G20 summit to defend Ukraine war",
-        "url": "https://www.wionews.com/world/allegedly-illegal-invasion-putin-uses-trump-s-miami-g20-summit-to-defend-russia-s-onslaught-on-ukraine-burnham-insists-only-putin-can-end-war-1797268986918",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "wionews.com"
-      }
-    ],
-    "title_original": "‘Allegedly illegal invasion’? Putin uses Miami G20 summit to defend Ukraine war",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "title_en": "‘Allegedly illegal invasion’? Putin uses Miami G20 summit to defend Ukraine war",
-    "title_zh": "‘Allegedly illegal invasion’? Putin uses Miami G20 summit to defend Ukraine war",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: India."
-  },
-  {
-    "id": "f70e6fefe0d4fbb5dae6",
-    "title": "How B/Haram killed 4 Customs officers in Yobe Details have begun to emerge regarding the coordinated attack by suspected Boko Haram terrorists on a checkpoint in Garin Alkali, Bursari Local Government Area (LGA)…",
+    "id": "f08bb488ed1ba33e7cf1",
+    "title": "UN warns Ukraine war is ‘escalating and expanding’ as child casualties surge",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -706,7 +471,7 @@
       "personnel_security"
     ],
     "matched_risk_terms": [
-      "killed"
+      "casualties"
     ],
     "severity": "high",
     "priority_score": 75,
@@ -719,8 +484,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -728,10 +493,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Nigeria"
+      "Turkey"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
     "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
     "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
@@ -744,8 +509,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
         "lifecycle": "emerging",
         "priority_score": 75,
         "confidence_score": 39,
@@ -757,27 +522,203 @@
     ],
     "evidence": [
       {
-        "id": "27a3cc20f7bcdf242725",
+        "id": "8b5ae150b56cf561b647",
         "origin_type": "news",
-        "source": "Daily Trust",
+        "source": "Anadolu Agency",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "How B/Haram killed 4 Customs officers in Yobe Details have begun to emerge regarding the coordinated attack by suspected Boko Haram terrorists on a checkpoint in Garin Alkali, Bursari Local Government Area (LGA)…",
-        "url": "https://dailytrust.com/how-b-haram-killed-4-customs-officers-in-yobe",
+        "title": "UN warns Ukraine war is ‘escalating and expanding’ as child casualties surge",
+        "url": "https://www.aa.com.tr/en/russia-ukraine-war/un-warns-ukraine-war-is-escalating-and-expanding-as-child-casualties-surge/4159168",
         "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "dailytrust.com"
+        "publisher_family": "aa.com.tr"
       }
     ],
-    "title_original": "How B/Haram killed 4 Customs officers in Yobe Details have begun to emerge regarding the coordinated attack by suspected Boko Haram terrorists on a checkpoint in Garin Alkali, Bursari Local Government Area (LGA)…",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "title_en": "How B/Haram killed 4 Customs officers in Yobe Details have begun to emerge regarding the coordinated attack by suspected Boko Haram terrorists on a checkpoint in Garin Alkali, Bursari Local Government Area (LGA)…",
-    "title_zh": "How B/Haram killed 4 Customs officers in Yobe Details have begun to emerge regarding the coordinated attack by suspected Boko Haram terrorists on a checkpoint in Garin Alkali, Bursari Local Government Area (LGA)…",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nigeria; 中国关联利益=铁路, 港口, 电信, 石油, 中资企业与人员安全; 中国关联实体/项目=CCECC, Huawei, Lekki-related Chinese investment",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Nigeria; China-related interests = railways, ports, telecommunications, petroleum, Chinese-funded enterprises and personnel security; Chinese-related entities/projects = CCECC, Huawei, Lekki-related Chinese investment"
+    "title_original": "UN warns Ukraine war is ‘escalating and expanding’ as child casualties surge",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "title_en": "UN warns Ukraine war is ‘escalating and expanding’ as child casualties surge",
+    "title_zh": "UN warns Ukraine war is ‘escalating and expanding’ as child casualties surge",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=Ukraine; 中国关联利益=俄乌战争, 中国外交, 粮食, 黑海航运, 军民两用技术, 重建; 中国关联实体/项目=Chinese trade exposure",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Turkey."
+  },
+  {
+    "id": "9159c6e4826b5cfbe258",
+    "title": "T早报｜苹果AI功能向中国用户推出；DeepSeek迭代新版本；华为2026年营收将首次突破万亿",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技限制",
+    "risk_category": "tech_controls",
+    "risk_category_en": "Technology Controls",
+    "risk_categories": [
+      "tech_controls",
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "华为",
+      "AI"
+    ],
+    "severity": "low",
+    "priority_score": 74,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 91,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "China"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "2b4beb5465c34b95d64c",
+        "origin_type": "news",
+        "source": "财新 Caixin",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "T早报｜苹果AI功能向中国用户推出；DeepSeek迭代新版本；华为2026年营收将首次突破万亿",
+        "url": "https://www.caixin.com/2026-12-15/102515474.html",
+        "published_at": null,
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "caixin"
+      }
+    ],
+    "title_original": "T早报｜苹果AI功能向中国用户推出；DeepSeek迭代新版本；华为2026年营收将首次突破万亿",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_zh": "T早报｜苹果AI功能向中国用户推出；DeepSeek迭代新版本；华为2026年营收将首次突破万亿",
+    "title_en": "T早报｜苹果AI功能向中国用户推出；DeepSeek迭代新版本；华为2026年营收将首次突破万亿",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "1153743ace316d771eac",
+    "title": "Hong Kong police arrest Porsche driver, 20, after crash and fire kill passenger",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全生产",
+    "risk_category": "safety_production_domestic",
+    "risk_category_en": "Safety & Production",
+    "risk_categories": [
+      "safety_production_domestic"
+    ],
+    "matched_risk_terms": [
+      "fire"
+    ],
+    "severity": "low",
+    "priority_score": 74,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 97,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-15T03:31:22+00:00",
+    "last_seen": "2026-12-15T03:31:22+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "安全生产信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Safety & Production signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:31:22+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "8106be9d2a376a1d4052",
+        "origin_type": "news",
+        "source": "South China Morning Post (SCMP)",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Hong Kong police arrest Porsche driver, 20, after crash and fire kill passenger",
+        "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378087/hong-kong-police-arrest-porsche-driver-20-after-crash-and-fire-kill-passenger",
+        "published_at": "2026-12-15T03:31:22+00:00",
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "scmp"
+      }
+    ],
+    "title_original": "Hong Kong police arrest Porsche driver, 20, after crash and fire kill passenger",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Hong Kong police arrest Porsche driver, 20, after crash and fire kill passenger",
+    "title_zh": "Hong Kong police arrest Porsche driver, 20, after crash and fire kill passenger",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
     "id": "81b64aca0a130b9a124f",
@@ -796,14 +737,14 @@
       "制裁"
     ],
     "severity": "high",
-    "priority_score": 75,
+    "priority_score": 74,
     "confidence_score": 39,
-    "importance_score": 61,
+    "importance_score": 56,
     "china_relevance_score": 100,
     "novelty_score": 82,
     "momentum_score": 12,
     "exposure_score": 89,
-    "freshness_score": 71,
+    "freshness_score": 43,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-14T13:59:09.842363+00:00",
@@ -851,6 +792,17 @@
         "momentum_score": 12,
         "source_count": 1,
         "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-14T13:59:09.842363+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 39,
+        "novelty_score": 82,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
       }
     ],
     "evidence": [
@@ -878,9 +830,118 @@
     "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
   },
   {
-    "id": "a5c242d06a5234795eaa",
-    "title": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
+    "id": "ee0e8b2a0366cac4be34",
+    "title": "EU sanctions Iran cyber unit over France fridge sabotage",
     "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "sanctions"
+    ],
+    "severity": "high",
+    "priority_score": 74,
+    "confidence_score": 52,
+    "importance_score": 61,
+    "china_relevance_score": 100,
+    "novelty_score": 82,
+    "momentum_score": 12,
+    "exposure_score": 89,
+    "freshness_score": 41,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-14T13:22:11+00:00",
+    "last_seen": "2026-12-14T13:22:11+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新颖度82 / 动量12。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; novelty 82 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
+    "change": {
+      "new_sources": 0,
+      "new_evidence": 0,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-14T13:59:10.989801+00:00",
+        "last_seen": "2026-12-14T13:22:11+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 86,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-14T20:58:21.197378+00:00",
+        "last_seen": "2026-12-14T13:22:11+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 75,
+        "confidence_score": 52,
+        "novelty_score": 82,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-14T13:22:11+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 52,
+        "novelty_score": 82,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "d60df62482b24ff12d49",
+        "origin_type": "news",
+        "source": "South China Morning Post (SCMP)",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "EU sanctions Iran cyber unit over France fridge sabotage",
+        "url": "https://www.scmp.com/news/world/europe/article/3378043/eu-sanctions-iran-cyber-unit-over-france-fridge-sabotage",
+        "published_at": "2026-12-14T13:22:11+00:00",
+        "collected_at": "2026-12-14T13:59:09.842363+00:00",
+        "relation": "direct",
+        "confidence": 88,
+        "publisher_family": "scmp"
+      }
+    ],
+    "title_original": "EU sanctions Iran cyber unit over France fridge sabotage",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_en": "EU sanctions Iran cyber unit over France fridge sabotage",
+    "title_zh": "EU sanctions Iran cyber unit over France fridge sabotage",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
+    "id": "bbb24d368f79c7c41912",
+    "title": "通用汽车和福特在电池领域追赶中国竞争对手",
+    "language": "zh",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
@@ -891,21 +952,21 @@
       "tech_controls"
     ],
     "matched_risk_terms": [
-      "Huawei"
+      "电池"
     ],
     "severity": "low",
-    "priority_score": 74,
+    "priority_score": 73,
     "confidence_score": 52,
     "importance_score": 44,
     "china_relevance_score": 100,
     "novelty_score": 100,
     "momentum_score": 55,
     "exposure_score": 91,
-    "freshness_score": 100,
+    "freshness_score": 95,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
+    "first_seen": "2026-12-15T02:21:29+00:00",
+    "last_seen": "2026-12-15T02:21:29+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -913,7 +974,7 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Japan"
+      "United States"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
@@ -929,10 +990,10 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T02:21:29+00:00",
         "lifecycle": "emerging",
-        "priority_score": 74,
+        "priority_score": 73,
         "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -942,57 +1003,53 @@
     ],
     "evidence": [
       {
-        "id": "75694feb7df8c6ac3159",
+        "id": "ca2e0cf3fce0da36cb6b",
         "origin_type": "news",
-        "source": "Nikkei Asia",
+        "source": "纽约时报中文网 NYT Chinese",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
-        "url": "https://asia.nikkei.com/business/china-tech/huawei-s-harmonyos-surpasses-100mn-devices-by-fighting-app-gap2",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
+        "title": "通用汽车和福特在电池领域追赶中国竞争对手",
+        "url": "https://cn.nytimes.com/business/20261215/gm-ford-electric-vehicles-batteries/?utm_source=RSS",
+        "published_at": "2026-12-15T02:21:29+00:00",
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "nikkei"
+        "publisher_family": "nyt"
       }
     ],
-    "title_original": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
+    "title_original": "通用汽车和福特在电池领域追赶中国竞争对手",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
-    "title_zh": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
+    "title_zh": "通用汽车和福特在电池领域追赶中国竞争对手",
+    "title_en": "通用汽车和福特在电池领域追赶中国竞争对手",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "47a5f9f9f165dc07832b",
-    "title": "Disney and TikTok bring short-form creator videos to Disney plus",
+    "id": "e661109e7e5a82b21ae9",
+    "title": "Chinese envoy condemns Reko Diq attack in meeting with DPM Dar",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls"
-    ],
-    "matched_risk_terms": [
-      "TikTok"
-    ],
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
     "severity": "low",
-    "priority_score": 74,
+    "priority_score": 72,
     "confidence_score": 39,
     "importance_score": 40,
     "china_relevance_score": 100,
     "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 91,
+    "momentum_score": 65,
+    "exposure_score": 60,
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -1004,8 +1061,8 @@
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -1016,70 +1073,66 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
         "lifecycle": "emerging",
-        "priority_score": 74,
+        "priority_score": 72,
         "confidence_score": 39,
         "novelty_score": 100,
-        "momentum_score": 55,
+        "momentum_score": 65,
         "source_count": 1,
         "evidence_count": 1
       }
     ],
     "evidence": [
       {
-        "id": "1893b4038728fdc913d7",
+        "id": "8a6d8d4c61f91f4887b1",
         "origin_type": "news",
-        "source": "The News International",
+        "source": "The Express Tribune",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Disney and TikTok bring short-form creator videos to Disney plus",
-        "url": "https://www.thenews.com.pk/latest/1427712-disney-and-tiktok-bring-short-form-creator-videos-to-disney-plus",
+        "title": "Chinese envoy condemns Reko Diq attack in meeting with DPM Dar",
+        "url": "https://tribune.com.pk/story/2645596/chinese-envoy-condemns-reko-diq-attack-in-meeting-with-dpm-dar",
         "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "thenews.com.pk"
+        "publisher_family": "tribune.com.pk"
       }
     ],
-    "title_original": "Disney and TikTok bring short-form creator videos to Disney plus",
+    "title_original": "Chinese envoy condemns Reko Diq attack in meeting with DPM Dar",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Disney and TikTok bring short-form creator videos to Disney plus",
-    "title_zh": "Disney and TikTok bring short-form creator videos to Disney plus",
+    "title_en": "Chinese envoy condemns Reko Diq attack in meeting with DPM Dar",
+    "title_zh": "Chinese envoy condemns Reko Diq attack in meeting with DPM Dar",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "11c2456e99713db489ba",
-    "title": "Budapest-Belgrade railway finally begins week-long test",
+    "id": "a56f3ece54cabf8095e1",
+    "title": "Iranian navy reports oil tanker explosion in Strait of Hormuz 04:57 (UTC+04) World",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
-    "category": "海外项目",
-    "risk_category": "overseas_projects",
-    "risk_category_en": "Overseas Projects",
-    "risk_categories": [
-      "overseas_projects"
-    ],
-    "matched_risk_terms": [
-      "railway"
-    ],
-    "severity": "medium",
-    "priority_score": 74,
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "high",
+    "priority_score": 71,
     "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 82,
+    "importance_score": 65,
+    "china_relevance_score": 58,
     "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 90,
+    "momentum_score": 65,
+    "exposure_score": 55,
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -1087,14 +1140,12 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Hungary"
+      "Azerbaijan"
     ],
-    "entities": [
-      "Budapest-Belgrade railway"
-    ],
-    "reason": "命中中国海外关联企业/项目；事件关联地区=Hungary; 中国关联利益=中匈关系, 新能源汽车, 电池产业, 中国制造业投资, 中东欧合作, 欧盟对华政策, 基础设施; 中国关联实体/项目=BYD Szeged, CATL Debrecen, Budapest-Belgrade railway, Bank of China | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
-    "why_now_zh": "海外项目信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Overseas Projects signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Azerbaijan; 中国关联利益=能源, 中间走廊, 里海物流, 中亚联通; 中国关联实体/项目=Middle Corridor",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -1105,72 +1156,66 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
         "lifecycle": "emerging",
-        "priority_score": 74,
+        "priority_score": 71,
         "confidence_score": 39,
         "novelty_score": 100,
-        "momentum_score": 55,
+        "momentum_score": 65,
         "source_count": 1,
         "evidence_count": 1
       }
     ],
     "evidence": [
       {
-        "id": "ac0a963e9d549db07274",
+        "id": "40f65134068ef5bec7f6",
         "origin_type": "news",
-        "source": "Daily News Hungary",
+        "source": "Trend News Agency",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Budapest-Belgrade railway finally begins week-long test",
-        "url": "https://dailynewshungary.com/budapest-belgrade-railway-week-long-test/",
+        "title": "Iranian navy reports oil tanker explosion in Strait of Hormuz 04:57 (UTC+04) World",
+        "url": "https://www.trend.az/world/4257704.html",
         "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "indirect",
-        "confidence": 84,
-        "publisher_family": "dailynewshungary.com"
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "trend.az"
       }
     ],
-    "title_original": "Budapest-Belgrade railway finally begins week-long test",
-    "reason_original": "命中中国海外关联企业/项目；事件关联地区=Hungary; 中国关联利益=中匈关系, 新能源汽车, 电池产业, 中国制造业投资, 中东欧合作, 欧盟对华政策, 基础设施; 中国关联实体/项目=BYD Szeged, CATL Debrecen, Budapest-Belgrade railway, Bank of China | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
-    "title_en": "Budapest-Belgrade railway finally begins week-long test",
-    "title_zh": "Budapest-Belgrade railway finally begins week-long test",
-    "reason_zh": "命中中国海外关联企业/项目；事件关联地区=Hungary; 中国关联利益=中匈关系, 新能源汽车, 电池产业, 中国制造业投资, 中东欧合作, 欧盟对华政策, 基础设施; 中国关联实体/项目=BYD Szeged, CATL Debrecen, Budapest-Belgrade railway, Bank of China | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
-    "reason_en": "Indirect China-related signal linked to a known Chinese overseas company, project, asset, or supply-chain exposure. Area: Hungary. Linked entities/projects: Budapest-Belgrade railway."
+    "title_original": "Iranian navy reports oil tanker explosion in Strait of Hormuz 04:57 (UTC+04) World",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Azerbaijan; 中国关联利益=能源, 中间走廊, 里海物流, 中亚联通; 中国关联实体/项目=Middle Corridor",
+    "title_en": "Iranian navy reports oil tanker explosion in Strait of Hormuz 04:57 (UTC+04) World",
+    "title_zh": "Iranian navy reports oil tanker explosion in Strait of Hormuz 04:57 (UTC+04) World",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Azerbaijan; 中国关联利益=能源, 中间走廊, 里海物流, 中亚联通; 中国关联实体/项目=Middle Corridor",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Azerbaijan."
   },
   {
-    "id": "2b9f4f676bd3db95aed0",
-    "title": "出国劳务防坑指南｜芬兰电池厂中国工人讨薪案，被投诉删帖了",
-    "language": "zh",
+    "id": "c676ffce45a859470d02",
+    "title": "Bengal mine explosion LIVE updates: 57 feared trapped after 24 hours; rescuers battle toxic gases",
+    "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls",
-      "public_service_labor"
-    ],
-    "matched_risk_terms": [
-      "电池",
-      "讨薪"
-    ],
-    "severity": "low",
-    "priority_score": 73,
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "high",
+    "priority_score": 71,
     "confidence_score": 39,
-    "importance_score": 37,
-    "china_relevance_score": 100,
+    "importance_score": 65,
+    "china_relevance_score": 58,
     "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 91,
-    "freshness_score": 83,
+    "momentum_score": 65,
+    "exposure_score": 55,
+    "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T16:59:21+00:00",
-    "last_seen": "2026-12-14T16:59:21+00:00",
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -1178,12 +1223,12 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Global"
+      "India"
     ],
     "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -1194,10 +1239,180 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T16:59:21+00:00",
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
         "lifecycle": "emerging",
-        "priority_score": 73,
+        "priority_score": 71,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "fe60e38fe8d9963c3464",
+        "origin_type": "news",
+        "source": "The Hindu",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Bengal mine explosion LIVE updates: 57 feared trapped after 24 hours; rescuers battle toxic gases",
+        "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+        "published_at": null,
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "thehindu.com"
+      }
+    ],
+    "title_original": "Bengal mine explosion LIVE updates: 57 feared trapped after 24 hours; rescuers battle toxic gases",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
+    "title_en": "Bengal mine explosion LIVE updates: 57 feared trapped after 24 hours; rescuers battle toxic gases",
+    "title_zh": "Bengal mine explosion LIVE updates: 57 feared trapped after 24 hours; rescuers battle toxic gases",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area=India; China-related interests=China-India border, Indo-Pacific, supply chain, investment restrictions, telecommunications, manufacturing, South Asia, BRICS cooperation; China-related entities/projects=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei"
+  },
+  {
+    "id": "6a8dc9f9278fc760f53b",
+    "title": "Sri Lankan worker injured in explosion in Serbia; Ministry monitoring situation",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "安全/冲突",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "high",
+    "priority_score": 71,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 55,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Sri Lanka"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Sri Lanka; 中国关联利益=印度洋, 港口, 债务, 基础设施, 中印竞争; 中国关联实体/项目=Hambantota Port, Colombo Port City, China Merchants Port | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
+    "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "77ee512137154a1466ab",
+        "origin_type": "news",
+        "source": "Daily Mirror Sri Lanka",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Sri Lankan worker injured in explosion in Serbia; Ministry monitoring situation",
+        "url": "https://www.dailymirror.lk/breaking-news/Sri-Lankan-worker-injured-in-explosion-in-Serbia-Ministry-monitoring-situation/108-357282",
+        "published_at": null,
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "dailymirror.lk"
+      }
+    ],
+    "title_original": "Sri Lankan worker injured in explosion in Serbia; Ministry monitoring situation",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Sri Lanka; 中国关联利益=印度洋, 港口, 债务, 基础设施, 中印竞争; 中国关联实体/项目=Hambantota Port, Colombo Port City, China Merchants Port | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
+    "title_en": "Sri Lankan worker injured in explosion in Serbia; Ministry monitoring situation",
+    "title_zh": "Sri Lankan worker injured in explosion in Serbia; Ministry monitoring situation",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Sri Lanka; 中国关联利益=印度洋, 港口, 债务, 基础设施, 中印竞争; 中国关联实体/项目=Hambantota Port, Colombo Port City, China Merchants Port | 事件关联地区=Serbia; 中国关联利益=中塞关系, 基础设施, 铁路, 矿业, 钢铁, 能源, 电信; 中国关联实体/项目=Budapest-Belgrade railway, Zijin Mining, HBIS Serbia, Huawei",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Sri Lanka."
+  },
+  {
+    "id": "daa6ef41e5b7e7cf1dcd",
+    "title": "Nasa hit by AI-powered cyberattack",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技与青年",
+    "risk_category": "technology_youth",
+    "risk_category_en": "Technology & Youth",
+    "risk_categories": [
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "AI"
+    ],
+    "severity": "high",
+    "priority_score": 71,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 62,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-15T03:36:43.095098+00:00",
+    "last_seen": "2026-12-15T03:36:43.095098+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United Kingdom"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok",
+    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:36:43.095098+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
         "confidence_score": 39,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -1207,27 +1422,114 @@
     ],
     "evidence": [
       {
-        "id": "be7c2a587c574458f0af",
+        "id": "9ed24a3b9f13fd604bba",
         "origin_type": "news",
-        "source": "中国数字时代 Chinese CDT",
+        "source": "The Telegraph",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "出国劳务防坑指南｜芬兰电池厂中国工人讨薪案，被投诉删帖了",
-        "url": "https://chinadigitaltimes.net/chinese/734976.html",
-        "published_at": "2026-12-14T16:59:21+00:00",
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "cdt"
+        "title": "Nasa hit by AI-powered cyberattack",
+        "url": "https://www.telegraph.co.uk/us/news/2026/12/14/nasa-hit-by-ai-powered-cyberattack/",
+        "published_at": null,
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "telegraph.co.uk"
       }
     ],
-    "title_original": "出国劳务防坑指南｜芬兰电池厂中国工人讨薪案，被投诉删帖了",
+    "title_original": "Nasa hit by AI-powered cyberattack",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok",
+    "title_en": "Nasa hit by AI-powered cyberattack",
+    "title_zh": "Nasa hit by AI-powered cyberattack",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United Kingdom; 中国关联利益=中英关系, 金融, 香港议题, 投资审查, 科技, 核电, 教育, 情报安全; 中国关联实体/项目=Huawei, CGN, HSBC China exposure, TikTok",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: United Kingdom."
+  },
+  {
+    "id": "692767089c79912c9071",
+    "title": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技与青年",
+    "risk_category": "technology_youth",
+    "risk_category_en": "Technology & Youth",
+    "risk_categories": [
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "AI"
+    ],
+    "severity": "low",
+    "priority_score": 71,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 67,
+    "freshness_score": 99,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-15T03:29:24+00:00",
+    "last_seen": "2026-12-15T03:29:24+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-15T03:29:24+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "c2916d75346320c5936b",
+        "origin_type": "news",
+        "source": "South China Morning Post (SCMP)",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+        "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
+        "published_at": "2026-12-15T03:29:24+00:00",
+        "collected_at": "2026-12-15T03:36:43.095098+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "scmp"
+      }
+    ],
+    "title_original": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "出国劳务防坑指南｜芬兰电池厂中国工人讨薪案，被投诉删帖了",
-    "title_en": "出国劳务防坑指南｜芬兰电池厂中国工人讨薪案，被投诉删帖了",
+    "title_en": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+    "title_zh": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: Global."
+    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: Hong Kong."
   },
   {
     "id": "034f8abbe065ccab2769",
@@ -1247,14 +1549,14 @@
       "blockade"
     ],
     "severity": "critical",
-    "priority_score": 72,
+    "priority_score": 71,
     "confidence_score": 39,
-    "importance_score": 73,
+    "importance_score": 69,
     "china_relevance_score": 58,
     "novelty_score": 82,
     "momentum_score": 28,
     "exposure_score": 96,
-    "freshness_score": 71,
+    "freshness_score": 43,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-14T13:59:09.842363+00:00",
@@ -1302,6 +1604,17 @@
         "momentum_score": 28,
         "source_count": 1,
         "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-15T03:36:44.835838+00:00",
+        "last_seen": "2026-12-14T13:59:09.842363+00:00",
+        "lifecycle": "escalating",
+        "priority_score": 71,
+        "confidence_score": 39,
+        "novelty_score": 82,
+        "momentum_score": 28,
+        "source_count": 1,
+        "evidence_count": 1
       }
     ],
     "evidence": [
@@ -1327,266 +1640,5 @@
     "title_zh": "FRN says Kinshasa must end blockade on Minembwe",
     "reason_zh": "命中全球安全领域海外利益安全及升级/中断类公开事件；暂未发现直接涉华证据，按传导观察入池",
     "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Rwanda."
-  },
-  {
-    "id": "7094c9b2b8f610f8bf21",
-    "title": "UK Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技与青年",
-    "risk_category": "technology_youth",
-    "risk_category_en": "Technology & Youth",
-    "risk_categories": [
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 71,
-    "confidence_score": 52,
-    "importance_score": 44,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 67,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "United Kingdom"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 71,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "a187fe82ff9bf8fe0d8b",
-        "origin_type": "news",
-        "source": "The Guardian",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "UK Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-        "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "guardian"
-      }
-    ],
-    "title_original": "UK Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "UK Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-    "title_zh": "UK Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: United Kingdom."
-  },
-  {
-    "id": "e04fc356066f52ee2910",
-    "title": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技与青年",
-    "risk_category": "technology_youth",
-    "risk_category_en": "Technology & Youth",
-    "risk_categories": [
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 71,
-    "confidence_score": 52,
-    "importance_score": 44,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 67,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Japan"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 71,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "50248f746e1016de0b44",
-        "origin_type": "news",
-        "source": "Nikkei Asia",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT",
-        "url": "https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "nikkei"
-      }
-    ],
-    "title_original": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT",
-    "title_zh": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: Japan."
-  },
-  {
-    "id": "c58c6113b1d8b9bf0188",
-    "title": "Burnham hopeful he can get US and China to accept global AI agenda",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技与青年",
-    "risk_category": "technology_youth",
-    "risk_category_en": "Technology & Youth",
-    "risk_categories": [
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 71,
-    "confidence_score": 52,
-    "importance_score": 44,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 67,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-14T20:58:18.729575+00:00",
-    "last_seen": "2026-12-14T20:58:18.729575+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "European Union"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-14T20:58:21.197378+00:00",
-        "last_seen": "2026-12-14T20:58:18.729575+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 71,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "d396993855fada3ff351",
-        "origin_type": "news",
-        "source": "POLITICO Europe",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Burnham hopeful he can get US and China to accept global AI agenda",
-        "url": "https://www.politico.eu/article/burnham-hopeful-he-can-get-us-and-china-to-accept-global-ai-agenda/",
-        "published_at": null,
-        "collected_at": "2026-12-14T20:58:18.729575+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "politico.eu"
-      }
-    ],
-    "title_original": "Burnham hopeful he can get US and China to accept global AI agenda",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Burnham hopeful he can get US and China to accept global AI agenda",
-    "title_zh": "Burnham hopeful he can get US and China to accept global AI agenda",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: European Union."
   }
 ]
