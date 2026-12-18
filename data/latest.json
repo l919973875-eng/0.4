@@ -1,95 +1,8 @@
 [
   {
-    "id": "e3515ee295e2521be106",
-    "title": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
+    "id": "68789a49019d13ee5581",
+    "title": "空军退役军官涉共谍案 北检起诉两人",
     "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "劳资社会",
-    "risk_category": "labor_social",
-    "risk_category_en": "Labor & Social Unrest",
-    "risk_categories": [
-      "labor_social"
-    ],
-    "matched_risk_terms": [
-      "抗议"
-    ],
-    "severity": "medium",
-    "priority_score": 78,
-    "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 77,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "China"
-    ],
-    "entities": [],
-    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "why_now_zh": "劳资社会信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Labor & Social Unrest signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 78,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "21662bfdf7f2364651e7",
-        "origin_type": "news",
-        "source": "中国日报中文 China Daily Chinese",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
-        "url": "https://cn.chinadaily.com.cn/a/202612/18/WS6b24e877e4b0e14252fd24bd.html",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "direct",
-        "confidence": 88,
-        "publisher_family": "chinadaily"
-      }
-    ],
-    "title_original": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
-    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "title_zh": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
-    "title_en": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
-    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
-  },
-  {
-    "id": "312aa89007c4f8686d2a",
-    "title": "Three more F-16Vs from US arrive in Taiwan Three more F-16V Block 70 jets Taiwan purchased from the US arrived at Chihhang Air Base in Taitung County today, bringing the total delivered to eight of the 66 ordered. The three single-seat jets, numbered 6726, 6724 and 6736, landed at about 11am, the air force said. The three jets represented",
-    "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
@@ -106,11 +19,11 @@
     "novelty_score": 100,
     "momentum_score": 55,
     "exposure_score": 60,
-    "freshness_score": 100,
+    "freshness_score": 99,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
+    "first_seen": "2026-12-18T13:31:08+00:00",
+    "last_seen": "2026-12-18T13:31:08+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -118,7 +31,7 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Taiwan"
+      "Global"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
@@ -134,8 +47,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:31:08+00:00",
         "lifecycle": "emerging",
         "priority_score": 77,
         "confidence_score": 39,
@@ -147,53 +60,57 @@
     ],
     "evidence": [
       {
-        "id": "54880ab99f71247510f7",
+        "id": "05f09472f5e15173f2e0",
         "origin_type": "news",
-        "source": "Taipei Times",
+        "source": "大纪元 Epoch Times · 即时",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Three more F-16Vs from US arrive in Taiwan Three more F-16V Block 70 jets Taiwan purchased from the US arrived at Chihhang Air Base in Taitung County today, bringing the total delivered to eight of the 66 ordered. The three single-seat jets, numbered 6726, 6724 and 6736, landed at about 11am, the air force said. The three jets represented",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869702",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
+        "title": "空军退役军官涉共谍案 北检起诉两人",
+        "url": "https://feed.epochtimes.com/gb/26/12/18/n14909847.htm",
+        "published_at": "2026-12-18T13:31:08+00:00",
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "taipeitimes.com"
+        "publisher_family": "epochtimes"
       }
     ],
-    "title_original": "Three more F-16Vs from US arrive in Taiwan Three more F-16V Block 70 jets Taiwan purchased from the US arrived at Chihhang Air Base in Taitung County today, bringing the total delivered to eight of the 66 ordered. The three single-seat jets, numbered 6726, 6724 and 6736, landed at about 11am, the air force said. The three jets represented",
+    "title_original": "空军退役军官涉共谍案 北检起诉两人",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Three more F-16Vs from US arrive in Taiwan Three more F-16V Block 70 jets Taiwan purchased from the US arrived at Chihhang Air Base in Taitung County today, bringing the total delivered to eight of the 66 ordered. The three single-seat jets, numbered 6726, 6724 and 6736, landed at about 11am, the air force said. The three jets represented",
-    "title_zh": "Three more F-16Vs from US arrive in Taiwan Three more F-16V Block 70 jets Taiwan purchased from the US arrived at Chihhang Air Base in Taitung County today, bringing the total delivered to eight of the 66 ordered. The three single-seat jets, numbered 6726, 6724 and 6736, landed at about 11am, the air force said. The three jets represented",
+    "title_zh": "空军退役军官涉共谍案 北检起诉两人",
+    "title_en": "空军退役军官涉共谍案 北检起诉两人",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "114aa912036f048b9cb6",
-    "title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
+    "id": "13c4a9b80f5bbae76047",
+    "title": "2 Chhatra Dal leaders among 12 arrested over alleged attack on BNP MP's Savar home",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
     "lifecycle": "emerging",
-    "category": "其他",
-    "risk_category": "other",
-    "risk_category_en": "",
-    "risk_categories": [],
-    "matched_risk_terms": [],
-    "severity": "medium",
-    "priority_score": 77,
-    "confidence_score": 52,
-    "importance_score": 57,
-    "china_relevance_score": 100,
+    "category": "人员安全",
+    "risk_category": "personnel_security",
+    "risk_category_en": "Personnel Security",
+    "risk_categories": [
+      "personnel_security"
+    ],
+    "matched_risk_terms": [
+      "arrested"
+    ],
+    "severity": "high",
+    "priority_score": 75,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
     "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 60,
-    "freshness_score": 99,
+    "momentum_score": 65,
+    "exposure_score": 95,
+    "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:27:13+00:00",
-    "last_seen": "2026-12-18T10:27:13+00:00",
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -201,12 +118,12 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Hong Kong"
+      "Bangladesh"
     ],
     "entities": [],
-    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "why_now_zh": "其他信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Bangladesh; 中国关联利益=基础设施, 港口, 电力, 服装供应链, 一带一路, 印度洋; 中国关联实体/项目=Padma-related Chinese contractors, Payra infrastructure",
+    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
     "previous_match_score": 0,
     "change": {
@@ -217,10 +134,271 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:27:13+00:00",
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
         "lifecycle": "emerging",
-        "priority_score": 77,
+        "priority_score": 75,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "03635d9761b0331e0e45",
+        "origin_type": "news",
+        "source": "The Daily Star",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "2 Chhatra Dal leaders among 12 arrested over alleged attack on BNP MP's Savar home",
+        "url": "https://www.thedailystar.net/news/crime-justice/news/2-chhatra-dal-leaders-among-12-arrested-over-alleged-attack-bnp-mps-savar-home-4364061",
+        "published_at": null,
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "thedailystar.net"
+      }
+    ],
+    "title_original": "2 Chhatra Dal leaders among 12 arrested over alleged attack on BNP MP's Savar home",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Bangladesh; 中国关联利益=基础设施, 港口, 电力, 服装供应链, 一带一路, 印度洋; 中国关联实体/项目=Padma-related Chinese contractors, Payra infrastructure",
+    "title_en": "2 Chhatra Dal leaders among 12 arrested over alleged attack on BNP MP's Savar home",
+    "title_zh": "2 Chhatra Dal leaders among 12 arrested over alleged attack on BNP MP's Savar home",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Bangladesh; 中国关联利益=基础设施, 港口, 电力, 服装供应链, 一带一路, 印度洋; 中国关联实体/项目=Padma-related Chinese contractors, Payra infrastructure",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Bangladesh."
+  },
+  {
+    "id": "7fa45166815c0b76abfe",
+    "title": "Israeli attack killed Nepali peacekeepers in Syria. Here is what Kathmandu must do next",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "人员安全",
+    "risk_category": "personnel_security",
+    "risk_category_en": "Personnel Security",
+    "risk_categories": [
+      "personnel_security"
+    ],
+    "matched_risk_terms": [
+      "killed"
+    ],
+    "severity": "high",
+    "priority_score": 75,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 65,
+    "exposure_score": 95,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Nepal"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nepal; 中国关联利益=中尼关系, 西藏边境, 基础设施, 水电, 中印竞争; 中国关联实体/项目=Trans-Himalayan connectivity",
+    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
+    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 75,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "109b94fbc521f782d7a9",
+        "origin_type": "news",
+        "source": "The Kathmandu Post",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Israeli attack killed Nepali peacekeepers in Syria. Here is what Kathmandu must do next",
+        "url": "https://kathmandupost.com/editorial/2026/12/18/israeli-attack-killed-nepali-peacekeepers-in-syria-here-is-what-kathmandu-must-do-next",
+        "published_at": null,
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "kathmandupost.com"
+      }
+    ],
+    "title_original": "Israeli attack killed Nepali peacekeepers in Syria. Here is what Kathmandu must do next",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nepal; 中国关联利益=中尼关系, 西藏边境, 基础设施, 水电, 中印竞争; 中国关联实体/项目=Trans-Himalayan connectivity",
+    "title_en": "Israeli attack killed Nepali peacekeepers in Syria. Here is what Kathmandu must do next",
+    "title_zh": "Israeli attack killed Nepali peacekeepers in Syria. Here is what Kathmandu must do next",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nepal; 中国关联利益=中尼关系, 西藏边境, 基础设施, 水电, 中印竞争; 中国关联实体/项目=Trans-Himalayan connectivity",
+    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Nepal; China-related interests = China-Nepal relations, Tibet border, infrastructure, hydropower, Sino-Indian competition; China-related entities/projects = Trans-Himalayan connectivity"
+  },
+  {
+    "id": "5e031b898b2f3ffb88b5",
+    "title": "Armenia ex-President Robert Kocharyan arrested on PM’s instructions, at Azerbaijan leader’s demand, Kocharyan’s son – opposition MP – Levon Kocharyan says",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "人员安全",
+    "risk_category": "personnel_security",
+    "risk_category_en": "Personnel Security",
+    "risk_categories": [
+      "personnel_security"
+    ],
+    "matched_risk_terms": [
+      "arrested"
+    ],
+    "severity": "high",
+    "priority_score": 74,
+    "confidence_score": 39,
+    "importance_score": 65,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 95,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Armenia"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Azerbaijan; 中国关联利益=能源, 中间走廊, 里海物流, 中亚联通; 中国关联实体/项目=Middle Corridor",
+    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ea43a0154bb5a8830fc6",
+        "origin_type": "news",
+        "source": "News.am",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Armenia ex-President Robert Kocharyan arrested on PM’s instructions, at Azerbaijan leader’s demand, Kocharyan’s son – opposition MP – Levon Kocharyan says",
+        "url": "https://news.am/en/news/1082178",
+        "published_at": null,
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "news.am"
+      }
+    ],
+    "title_original": "Armenia ex-President Robert Kocharyan arrested on PM’s instructions, at Azerbaijan leader’s demand, Kocharyan’s son – opposition MP – Levon Kocharyan says",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Azerbaijan; 中国关联利益=能源, 中间走廊, 里海物流, 中亚联通; 中国关联实体/项目=Middle Corridor",
+    "title_en": "Armenia ex-President Robert Kocharyan arrested on PM’s instructions, at Azerbaijan leader’s demand, Kocharyan’s son – opposition MP – Levon Kocharyan says",
+    "title_zh": "Armenia ex-President Robert Kocharyan arrested on PM’s instructions, at Azerbaijan leader’s demand, Kocharyan’s son – opposition MP – Levon Kocharyan says",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Azerbaijan; 中国关联利益=能源, 中间走廊, 里海物流, 中亚联通; 中国关联实体/项目=Middle Corridor",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Armenia."
+  },
+  {
+    "id": "a27e66200f84453b7f9f",
+    "title": "重庆反腐风暴关键人物 “红顶”女律师彭静被撤中国政协委员资格",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "涉渝专题",
+    "risk_category": "chongqing_special",
+    "risk_category_en": "Chongqing Focus",
+    "risk_categories": [
+      "chongqing_special"
+    ],
+    "matched_risk_terms": [
+      "重庆"
+    ],
+    "severity": "low",
+    "priority_score": 74,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 91,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Singapore"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "涉渝专题信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Chongqing Focus signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
         "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 55,
@@ -230,27 +408,117 @@
     ],
     "evidence": [
       {
-        "id": "1af4e3e1cef9e7a07699",
+        "id": "c2c89cda4bf03f455b53",
         "origin_type": "news",
-        "source": "香港自由新闻 HKFP",
+        "source": "联合早报 Lianhe Zaobao · 中国",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
-        "url": "https://hongkongfp.com/2026/12/18/elderly-taxi-driver-granted-bail-over-facebook-repost-allegedly-urging-public-to-boycott-election/",
-        "published_at": "2026-12-18T10:27:13+00:00",
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
+        "title": "重庆反腐风暴关键人物 “红顶”女律师彭静被撤中国政协委员资格",
+        "url": "https://www.zaobao.com.sg/news/china/story20261218-10175951",
+        "published_at": null,
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
         "relation": "direct",
-        "confidence": 88,
-        "publisher_family": "hongkongfp.com"
+        "confidence": 94,
+        "publisher_family": "zaobao"
       }
     ],
-    "title_original": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
-    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "title_en": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
-    "title_zh": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
-    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+    "title_original": "重庆反腐风暴关键人物 “红顶”女律师彭静被撤中国政协委员资格",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_zh": "重庆反腐风暴关键人物 “红顶”女律师彭静被撤中国政协委员资格",
+    "title_en": "重庆反腐风暴关键人物 “红顶”女律师彭静被撤中国政协委员资格",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "3ed7d286eec3245b650d",
+    "title": "路透：华为拟明年将AI芯片出货量翻番，存储芯片短缺成瓶颈",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技限制",
+    "risk_category": "tech_controls",
+    "risk_category_en": "Technology Controls",
+    "risk_categories": [
+      "tech_controls",
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "芯片",
+      "华为",
+      "AI"
+    ],
+    "severity": "low",
+    "priority_score": 74,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 91,
+    "freshness_score": 98,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:27:00+00:00",
+    "last_seen": "2026-12-18T13:27:00+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Germany"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:27:00+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 74,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "5b220207b5e982884e3f",
+        "origin_type": "news",
+        "source": "德国之声中文 DW Chinese",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "路透：华为拟明年将AI芯片出货量翻番，存储芯片短缺成瓶颈",
+        "url": "https://www.dw.com/zh/路透：华为拟明年将ai芯片出货量翻番，存储芯片短缺成瓶颈/a-80262275?maca=chi-rss-chi-all-1127-rdf",
+        "published_at": "2026-12-18T13:27:00+00:00",
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "dw"
+      }
+    ],
+    "title_original": "路透：华为拟明年将AI芯片出货量翻番，存储芯片短缺成瓶颈",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_zh": "路透：华为拟明年将AI芯片出货量翻番，存储芯片短缺成瓶颈",
+    "title_en": "路透：华为拟明年将AI芯片出货量翻番，存储芯片短缺成瓶颈",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
     "id": "8f94616556d879cc568a",
@@ -265,14 +533,14 @@
     "risk_categories": [],
     "matched_risk_terms": [],
     "severity": "high",
-    "priority_score": 77,
+    "priority_score": 74,
     "confidence_score": 52,
-    "importance_score": 66,
+    "importance_score": 64,
     "china_relevance_score": 100,
-    "novelty_score": 95,
+    "novelty_score": 82,
     "momentum_score": 28,
     "exposure_score": 60,
-    "freshness_score": 78,
+    "freshness_score": 64,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-18T05:17:25.740615+00:00",
@@ -288,8 +556,8 @@
     ],
     "entities": [],
     "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "why_now_zh": "安全/冲突信号；正在升级或扩散；新颖度95 / 动量28。",
-    "why_now_en": "China-related anomaly; is escalating or spreading; novelty 95 / momentum 28.",
+    "why_now_zh": "安全/冲突信号；正在升级或扩散；新颖度82 / 动量28。",
+    "why_now_en": "China-related anomaly; is escalating or spreading; novelty 82 / momentum 28.",
     "previous_event_matched": true,
     "previous_match_score": 0.84,
     "change": {
@@ -320,6 +588,17 @@
         "momentum_score": 28,
         "source_count": 1,
         "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T05:17:25.740615+00:00",
+        "lifecycle": "escalating",
+        "priority_score": 74,
+        "confidence_score": 52,
+        "novelty_score": 82,
+        "momentum_score": 28,
+        "source_count": 1,
+        "evidence_count": 1
       }
     ],
     "evidence": [
@@ -347,551 +626,8 @@
     "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
   },
   {
-    "id": "285c1eb57ec18ca084bc",
-    "title": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
-    "language": "ru",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "人员安全",
-    "risk_category": "personnel_security",
-    "risk_category_en": "Personnel Security",
-    "risk_categories": [
-      "personnel_security"
-    ],
-    "matched_risk_terms": [
-      "killed"
-    ],
-    "severity": "high",
-    "priority_score": 75,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 65,
-    "exposure_score": 95,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Russia"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 75,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 65,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "4357eda87a9cd6ecf921",
-        "origin_type": "news",
-        "source": "TASS",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
-        "url": "https://tass.com/emergencies/2237555",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "tass.com"
-      }
-    ],
-    "title_original": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "title_en": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
-    "title_zh": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Russia; China-related interests = Sino-Russian relations, energy, Far East, cross-border trade, military cooperation, Arctic, Central Asia, personnel and labor; China-related entities/projects = Power of Siberia, Yamal LNG China exposure, China-Russia border trade"
-  },
-  {
-    "id": "2517bce4c74a0d31f512",
-    "title": "Three civilians killed in Ukrainian strike on minibus in Russia – regional head At least eight others were wounded in the attack in Lugansk, Leonid Pasechnik has said",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "人员安全",
-    "risk_category": "personnel_security",
-    "risk_category_en": "Personnel Security",
-    "risk_categories": [
-      "personnel_security",
-      "labor_social"
-    ],
-    "matched_risk_terms": [
-      "killed",
-      "strike"
-    ],
-    "severity": "high",
-    "priority_score": 75,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 65,
-    "exposure_score": 95,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Russia"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 75,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 65,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "7c67bd5613f51207be1a",
-        "origin_type": "news",
-        "source": "RT",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Three civilians killed in Ukrainian strike on minibus in Russia – regional head At least eight others were wounded in the attack in Lugansk, Leonid Pasechnik has said",
-        "url": "https://rt-english.com/russia/650301-luagnsk-strike-bus-ukraine/",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "rt-english.com"
-      }
-    ],
-    "title_original": "Three civilians killed in Ukrainian strike on minibus in Russia – regional head At least eight others were wounded in the attack in Lugansk, Leonid Pasechnik has said",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "title_en": "Three civilians killed in Ukrainian strike on minibus in Russia – regional head At least eight others were wounded in the attack in Lugansk, Leonid Pasechnik has said",
-    "title_zh": "Three civilians killed in Ukrainian strike on minibus in Russia – regional head At least eight others were wounded in the attack in Lugansk, Leonid Pasechnik has said",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Russia; China-related interests = Sino-Russian relations, energy, Far East, cross-border trade, military cooperation, Arctic, Central Asia, personnel and labor; China-related entities/projects = Power of Siberia, Yamal LNG China exposure, China-Russia border trade"
-  },
-  {
-    "id": "19716d214400b1b038bd",
-    "title": "Nepali Army begins process to repatriate bodies of four peacekeepers killed in Israeli strike",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "人员安全",
-    "risk_category": "personnel_security",
-    "risk_category_en": "Personnel Security",
-    "risk_categories": [
-      "personnel_security",
-      "labor_social"
-    ],
-    "matched_risk_terms": [
-      "killed",
-      "strike"
-    ],
-    "severity": "high",
-    "priority_score": 75,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 65,
-    "exposure_score": 95,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T05:17:25.740615+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
-    "source_count": 1,
-    "evidence_count": 2,
-    "news_count": 2,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Nepal"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nepal; 中国关联利益=中尼关系, 西藏边境, 基础设施, 水电, 中印竞争; 中国关联实体/项目=Trans-Himalayan connectivity",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 2,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 75,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 65,
-        "source_count": 1,
-        "evidence_count": 2
-      }
-    ],
-    "evidence": [
-      {
-        "id": "854a8b28742d9fd1cff0",
-        "origin_type": "news",
-        "source": "The Kathmandu Post",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Nepali Army begins process to repatriate bodies of four peacekeepers killed in Israeli strike",
-        "url": "https://kathmandupost.com/national/2026/12/18/nepali-army-begins-process-to-repatriate-bodies-of-four-peacekeepers-killed-in-israeli-strike",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "kathmandupost.com"
-      },
-      {
-        "id": "babb4ceffd3a9821688c",
-        "origin_type": "news",
-        "source": "The Kathmandu Post",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "UN investigates Israeli strike that killed four Nepali peacekeepers",
-        "url": "https://kathmandupost.com/national/2026/12/18/un-investigates-israeli-strike-that-killed-four-nepali-peacekeepers",
-        "published_at": null,
-        "collected_at": "2026-12-18T05:17:25.740615+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "kathmandupost.com"
-      }
-    ],
-    "title_original": "Nepali Army begins process to repatriate bodies of four peacekeepers killed in Israeli strike",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nepal; 中国关联利益=中尼关系, 西藏边境, 基础设施, 水电, 中印竞争; 中国关联实体/项目=Trans-Himalayan connectivity",
-    "title_en": "Nepali Army begins process to repatriate bodies of four peacekeepers killed in Israeli strike",
-    "title_zh": "Nepali Army begins process to repatriate bodies of four peacekeepers killed in Israeli strike",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Nepal; 中国关联利益=中尼关系, 西藏边境, 基础设施, 水电, 中印竞争; 中国关联实体/项目=Trans-Himalayan connectivity",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related area = Nepal; China-related interests = China-Nepal relations, Tibet border, infrastructure, hydropower, Sino-Indian competition; China-related entities/projects = Trans-Himalayan connectivity"
-  },
-  {
-    "id": "19990a36f573e39a5131",
-    "title": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "人员安全",
-    "risk_category": "personnel_security",
-    "risk_category_en": "Personnel Security",
-    "risk_categories": [
-      "personnel_security"
-    ],
-    "matched_risk_terms": [
-      "killed"
-    ],
-    "severity": "high",
-    "priority_score": 75,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 65,
-    "exposure_score": 95,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Turkey"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "why_now_zh": "人员安全信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
-    "why_now_en": "Personnel Security signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 75,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 65,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "b471efafa97ec9a402eb",
-        "origin_type": "news",
-        "source": "Anadolu Agency",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
-        "url": "https://www.aa.com.tr/en/eurasia/russia-condemns-israeli-attack-that-killed-4-un-peacekeepers-in-syria/4163545",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "aa.com.tr"
-      }
-    ],
-    "title_original": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "title_en": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
-    "title_zh": "Russia condemns Israeli attack that killed 4 UN peacekeepers in Syria",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Turkey; 中国关联利益=中间走廊, 中东, 中亚, 贸易, 新能源, 维吾尔议题; 中国关联实体/项目=Middle Corridor, Chinese EV investment | 事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Turkey."
-  },
-  {
-    "id": "0c4c13bd75ef2772e7a9",
-    "title": "中国教育部部署研考安全工作：严防利用AI大模型实施作弊",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "民生治理",
-    "risk_category": "livelihood_governance",
-    "risk_category_en": "Livelihood & Governance",
-    "risk_categories": [
-      "livelihood_governance",
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "教育",
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 73,
-    "confidence_score": 52,
-    "importance_score": 44,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 81,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Singapore"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "民生治理信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Livelihood & Governance signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "eb90a97401b04621dbf3",
-        "origin_type": "news",
-        "source": "联合早报 Lianhe Zaobao · 中国",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "中国教育部部署研考安全工作：严防利用AI大模型实施作弊",
-        "url": "https://www.zaobao.com.sg/news/china/story20261218-10174883",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "zaobao"
-      }
-    ],
-    "title_original": "中国教育部部署研考安全工作：严防利用AI大模型实施作弊",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "中国教育部部署研考安全工作：严防利用AI大模型实施作弊",
-    "title_en": "中国教育部部署研考安全工作：严防利用AI大模型实施作弊",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "950b2172e399f2a0e849",
-    "title": "US Congress votes overwhelmingly to ban Chinese cars",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "ban"
-    ],
-    "severity": "low",
-    "priority_score": 73,
-    "confidence_score": 52,
-    "importance_score": 44,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 89,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Germany"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "32f6c639f4eae0339182",
-        "origin_type": "news",
-        "source": "Deutsche Welle",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "US Congress votes overwhelmingly to ban Chinese cars",
-        "url": "https://www.dw.com/en/us-congress-bans-chinese-cars/a-80260621",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "dw"
-      }
-    ],
-    "title_original": "US Congress votes overwhelmingly to ban Chinese cars",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "US Congress votes overwhelmingly to ban Chinese cars",
-    "title_zh": "US Congress votes overwhelmingly to ban Chinese cars",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "67643b0958476af0d10e",
-    "title": "Farm bill omits China farmland ban as Rick Scott, Cruz voice concerns",
+    "id": "c3e662081e4094588674",
+    "title": "US set to ban Chinese cars Opponents say the bill runs counter to free-market principles and will limit American innovation and competitiveness",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -916,8 +652,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -925,7 +661,7 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "United States"
+      "Russia"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
@@ -941,8 +677,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
         "lifecycle": "emerging",
         "priority_score": 73,
         "confidence_score": 39,
@@ -954,411 +690,31 @@
     ],
     "evidence": [
       {
-        "id": "f9a68c992345fb7e4489",
+        "id": "91cf98bd0e708fa3fa74",
         "origin_type": "news",
-        "source": "Fox News",
+        "source": "RT",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "Farm bill omits China farmland ban as Rick Scott, Cruz voice concerns",
-        "url": "https://www.foxnews.com/politics/republicans-erupt-after-farm-bill-leaves-out-ban-chinese-farmland-purchases",
+        "title": "US set to ban Chinese cars Opponents say the bill runs counter to free-market principles and will limit American innovation and competitiveness",
+        "url": "https://rt-english.com/news/650313-us-china-car-ban/",
         "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
         "relation": "direct",
         "confidence": 94,
-        "publisher_family": "foxnews.com"
+        "publisher_family": "rt-english.com"
       }
     ],
-    "title_original": "Farm bill omits China farmland ban as Rick Scott, Cruz voice concerns",
+    "title_original": "US set to ban Chinese cars Opponents say the bill runs counter to free-market principles and will limit American innovation and competitiveness",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Farm bill omits China farmland ban as Rick Scott, Cruz voice concerns",
-    "title_zh": "Farm bill omits China farmland ban as Rick Scott, Cruz voice concerns",
+    "title_en": "US set to ban Chinese cars Opponents say the bill runs counter to free-market principles and will limit American innovation and competitiveness",
+    "title_zh": "US set to ban Chinese cars Opponents say the bill runs counter to free-market principles and will limit American innovation and competitiveness",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
     "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
-    "id": "25e1f93b9563a23f7498",
-    "title": "Fate of export control bills unclear after NDAA failure The Chip Security Act, MATCH Act, and AI Overwatch Act got a boost of momentum following the Nvidia chip-smuggling scandal, but won’t become law yet.",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls",
-      "trade_regulatory",
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "chip",
-      "export control",
-      "AI"
-    ],
-    "severity": "high",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 65,
-    "china_relevance_score": 58,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 86,
-    "freshness_score": 100,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "United States"
-    ],
-    "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "1bcd6881b59d20b33108",
-        "origin_type": "news",
-        "source": "Semafor",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Fate of export control bills unclear after NDAA failure The Chip Security Act, MATCH Act, and AI Overwatch Act got a boost of momentum following the Nvidia chip-smuggling scandal, but won’t become law yet.",
-        "url": "https://www.semafor.com/article/12/18/2026/fate-of-export-control-bills-unclear-after-ndaa-failure",
-        "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "potential",
-        "confidence": 62,
-        "publisher_family": "semafor.com"
-      }
-    ],
-    "title_original": "Fate of export control bills unclear after NDAA failure The Chip Security Act, MATCH Act, and AI Overwatch Act got a boost of momentum following the Nvidia chip-smuggling scandal, but won’t become law yet.",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
-    "title_en": "Fate of export control bills unclear after NDAA failure The Chip Security Act, MATCH Act, and AI Overwatch Act got a boost of momentum following the Nvidia chip-smuggling scandal, but won’t become law yet.",
-    "title_zh": "Fate of export control bills unclear after NDAA failure The Chip Security Act, MATCH Act, and AI Overwatch Act got a boost of momentum following the Nvidia chip-smuggling scandal, but won’t become law yet.",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=United States; 中国关联利益=中美关系, 贸易与关税, 科技与出口管制, 半导体, 人工智能, 金融制裁, 军事与印太, 台海; 中国关联实体/项目=Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile",
-    "reason_en": "Occurred in a country/region where China's important interests are exposed, and it is a major political, economic, industrial or security change; event-related region = United States; China-related interests = Sino-US relations, trade and tariffs, technology and export controls, semiconductors, artificial intelligence, financial sanctions, military and Indo-Pacific, Taiwan Strait; China-related entities/projects = Huawei, ZTE, SMIC, ByteDance, TikTok, DJI, CATL, BYD, China Telecom, China Mobile"
-  },
-  {
-    "id": "4f44dd6b8abd1d6abcee",
-    "title": "Chinese researcher using AI to chip away at encryption which underpins the web",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls",
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "chip",
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 73,
-    "confidence_score": 52,
-    "importance_score": 42,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 91,
-    "freshness_score": 84,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T06:45:27+00:00",
-    "last_seen": "2026-12-18T06:45:27+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Hong Kong"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T06:45:27+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "e9561db9664dc6d364ac",
-        "origin_type": "news",
-        "source": "香港自由新闻 HKFP",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Chinese researcher using AI to chip away at encryption which underpins the web",
-        "url": "https://hongkongfp.com/2026/12/18/chinese-researcher-chips-away-using-ai-to-chip-away-encryption-which-underpins-the-web/",
-        "published_at": "2026-12-18T06:45:27+00:00",
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "hongkongfp.com"
-      }
-    ],
-    "title_original": "Chinese researcher using AI to chip away at encryption which underpins the web",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Chinese researcher using AI to chip away at encryption which underpins the web",
-    "title_zh": "Chinese researcher using AI to chip away at encryption which underpins the web",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "c7b5e89a3796e0cac6c5",
-    "title": "更新：卢特尼克参院听证 聚焦芯片出口管制",
-    "language": "zh",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "科技限制",
-    "risk_category": "tech_controls",
-    "risk_category_en": "Technology Controls",
-    "risk_categories": [
-      "tech_controls",
-      "trade_regulatory"
-    ],
-    "matched_risk_terms": [
-      "芯片",
-      "出口管制"
-    ],
-    "severity": "high",
-    "priority_score": 73,
-    "confidence_score": 39,
-    "importance_score": 52,
-    "china_relevance_score": 100,
-    "novelty_score": 82,
-    "momentum_score": 12,
-    "exposure_score": 91,
-    "freshness_score": 14,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-17T13:53:55+00:00",
-    "last_seen": "2026-12-17T13:53:55+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Global"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "科技限制信号；近期首次进入事件池；新颖度82 / 动量12。",
-    "why_now_en": "Technology Controls signal; newly entered the event pool; novelty 82 / momentum 12.",
-    "previous_event_matched": true,
-    "previous_match_score": 0.84,
-    "change": {
-      "new_sources": 0,
-      "new_evidence": 0,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-17T14:22:16.939567+00:00",
-        "last_seen": "2026-12-17T13:53:55+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 86,
-        "confidence_score": 39,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      },
-      {
-        "observed_at": "2026-12-18T05:17:28.243853+00:00",
-        "last_seen": "2026-12-17T13:53:55+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 74,
-        "confidence_score": 39,
-        "novelty_score": 82,
-        "momentum_score": 12,
-        "source_count": 1,
-        "evidence_count": 1
-      },
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-17T13:53:55+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 73,
-        "confidence_score": 39,
-        "novelty_score": 82,
-        "momentum_score": 12,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "44b981e21c170bfa0ee9",
-        "origin_type": "news",
-        "source": "大纪元 Epoch Times · 即时",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "更新：卢特尼克参院听证 聚焦芯片出口管制",
-        "url": "https://feed.epochtimes.com/gb/26/12/17/n14909260.htm",
-        "published_at": "2026-12-17T13:53:55+00:00",
-        "collected_at": "2026-12-17T14:22:15.350696+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "epochtimes"
-      }
-    ],
-    "title_original": "更新：卢特尼克参院听证 聚焦芯片出口管制",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_zh": "更新：卢特尼克参院听证 聚焦芯片出口管制",
-    "title_en": "更新：卢特尼克参院听证 聚焦芯片出口管制",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "467a008069ad4865b5ea",
-    "title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-    "language": "en",
-    "status": "报道中",
-    "evidence_status": "报道中",
-    "lifecycle": "emerging",
-    "category": "经贸监管",
-    "risk_category": "trade_regulatory",
-    "risk_category_en": "Trade & Regulatory",
-    "risk_categories": [
-      "trade_regulatory",
-      "technology_youth"
-    ],
-    "matched_risk_terms": [
-      "ban",
-      "AI"
-    ],
-    "severity": "low",
-    "priority_score": 72,
-    "confidence_score": 52,
-    "importance_score": 41,
-    "china_relevance_score": 100,
-    "novelty_score": 100,
-    "momentum_score": 55,
-    "exposure_score": 89,
-    "freshness_score": 80,
-    "corroboration_score": 20,
-    "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T05:50:04+00:00",
-    "last_seen": "2026-12-18T05:50:04+00:00",
-    "source_count": 1,
-    "evidence_count": 1,
-    "news_count": 1,
-    "social_count": 0,
-    "official_evidence": false,
-    "platforms": [],
-    "countries": [
-      "Hong Kong"
-    ],
-    "entities": [],
-    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
-    "previous_event_matched": false,
-    "previous_match_score": 0,
-    "change": {
-      "new_sources": 1,
-      "new_evidence": 1,
-      "severity_change": 0,
-      "official_added": false
-    },
-    "history": [
-      {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T05:50:04+00:00",
-        "lifecycle": "emerging",
-        "priority_score": 72,
-        "confidence_score": 52,
-        "novelty_score": 100,
-        "momentum_score": 55,
-        "source_count": 1,
-        "evidence_count": 1
-      }
-    ],
-    "evidence": [
-      {
-        "id": "ca561c3b46c641fe1ace",
-        "origin_type": "news",
-        "source": "香港自由新闻 HKFP",
-        "source_kind": "news",
-        "platform": null,
-        "author": null,
-        "title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-        "url": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
-        "published_at": "2026-12-18T05:50:04+00:00",
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
-        "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "hongkongfp.com"
-      }
-    ],
-    "title_original": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-    "title_zh": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
-  },
-  {
-    "id": "a3c0d2de8d6750f6fbd0",
-    "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+    "id": "6769de57deb89e7b485c",
+    "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -1370,8 +726,8 @@
     "matched_risk_terms": [],
     "severity": "high",
     "priority_score": 71,
-    "confidence_score": 39,
-    "importance_score": 65,
+    "confidence_score": 52,
+    "importance_score": 69,
     "china_relevance_score": 58,
     "novelty_score": 100,
     "momentum_score": 65,
@@ -1379,8 +735,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -1388,10 +744,10 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Sri Lanka"
+      "Europe"
     ],
     "entities": [],
-    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Sri Lanka; 中国关联利益=印度洋, 港口, 债务, 基础设施, 中印竞争; 中国关联实体/项目=Hambantota Port, Colombo Port City, China Merchants Port | 事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
     "why_now_zh": "安全/冲突信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量65。",
     "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 65.",
     "previous_event_matched": false,
@@ -1404,11 +760,11 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
         "lifecycle": "emerging",
         "priority_score": 71,
-        "confidence_score": 39,
+        "confidence_score": 52,
         "novelty_score": 100,
         "momentum_score": 65,
         "source_count": 1,
@@ -1417,31 +773,31 @@
     ],
     "evidence": [
       {
-        "id": "579ed41e04ede7a89b28",
+        "id": "a2aaf69f8580b7f0920e",
         "origin_type": "news",
-        "source": "Daily Mirror Sri Lanka",
+        "source": "Euronews",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-        "url": "https://www.dailymirror.lk/international/India-coalmine-explosion-kills-42-as-toxic-gases-impede-rescue-mission/107-357621",
+        "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
+        "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
         "published_at": null,
-        "collected_at": "2026-12-18T10:36:51.156077+00:00",
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
         "relation": "potential",
         "confidence": 62,
-        "publisher_family": "dailymirror.lk"
+        "publisher_family": "euronews.com"
       }
     ],
-    "title_original": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Sri Lanka; 中国关联利益=印度洋, 港口, 债务, 基础设施, 中印竞争; 中国关联实体/项目=Hambantota Port, Colombo Port City, China Merchants Port | 事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
-    "title_en": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-    "title_zh": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
-    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Sri Lanka; 中国关联利益=印度洋, 港口, 债务, 基础设施, 中印竞争; 中国关联实体/项目=Hambantota Port, Colombo Port City, China Merchants Port | 事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
-    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Sri Lanka."
+    "title_original": "Death toll at explosion-hit coal mine in eastern India rises to 42",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
+    "title_en": "Death toll at explosion-hit coal mine in eastern India rises to 42",
+    "title_zh": "Death toll at explosion-hit coal mine in eastern India rises to 42",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=European Union; 中国关联利益=中欧关系, 电动汽车, 电池, 反补贴调查, 投资审查, 关键原材料, 供应链, 出口管制; 中国关联实体/项目=BYD, CATL, SAIC, Geely, Huawei, ZTE, COSCO | 事件关联地区=India; 中国关联利益=中印边境, 印太, 供应链, 投资限制, 电信, 制造业, 南亚, 金砖合作; 中国关联实体/项目=Xiaomi India, Vivo India, Oppo India, BYD India, Huawei",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Europe."
   },
   {
-    "id": "bd7c35f28f8a35ca6117",
-    "title": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+    "id": "8a8b058ed70d3f65ce39",
+    "title": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun",
     "language": "en",
     "status": "报道中",
     "evidence_status": "报道中",
@@ -1466,8 +822,8 @@
     "freshness_score": 100,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
-    "first_seen": "2026-12-18T10:36:51.156077+00:00",
-    "last_seen": "2026-12-18T10:36:51.156077+00:00",
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
     "source_count": 1,
     "evidence_count": 1,
     "news_count": 1,
@@ -1475,7 +831,7 @@
     "official_evidence": false,
     "platforms": [],
     "countries": [
-      "Thailand"
+      "Vietnam"
     ],
     "entities": [],
     "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
@@ -1491,8 +847,8 @@
     },
     "history": [
       {
-        "observed_at": "2026-12-18T10:36:53.721088+00:00",
-        "last_seen": "2026-12-18T10:36:51.156077+00:00",
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
         "lifecycle": "emerging",
         "priority_score": 71,
         "confidence_score": 39,
@@ -1504,27 +860,382 @@
     ],
     "evidence": [
       {
-        "id": "1ce2ee62f7f5b9434ac8",
+        "id": "82173c5213fff4e60ff1",
         "origin_type": "news",
-        "source": "Bangkok Post",
+        "source": "VnExpress International",
         "source_kind": "news",
         "platform": null,
         "author": null,
-        "title": "China stocks lose their lustre as AI euphoria gives way to hard reality",
-        "url": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
+        "title": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun",
+        "url": "https://e.vnexpress.net/news/tech/personalities/chinese-doctoral-student-claims-to-have-completely-solved-ai-framework-pioneered-by-yann-lecun-5157324.html",
+        "published_at": null,
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "e.vnexpress.net"
+      }
+    ],
+    "title_original": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun",
+    "title_zh": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "5d57ed743142ba7a0723",
+    "title": "涉高校腐败 湖南政协前高官张灼华被开除公职",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技与青年",
+    "risk_category": "technology_youth",
+    "risk_category_en": "Technology & Youth",
+    "risk_categories": [
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "高校"
+    ],
+    "severity": "low",
+    "priority_score": 71,
+    "confidence_score": 39,
+    "importance_score": 40,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 67,
+    "freshness_score": 98,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:27:59+00:00",
+    "last_seen": "2026-12-18T13:27:59+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "China"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:27:59+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "65e359d7daaffcc38320",
+        "origin_type": "news",
+        "source": "大纪元 Epoch Times · 大陆",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "涉高校腐败 湖南政协前高官张灼华被开除公职",
+        "url": "https://www.epochtimes.com/gb/26/12/18/n14909817.htm",
+        "published_at": "2026-12-18T13:27:59+00:00",
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "epochtimes"
+      }
+    ],
+    "title_original": "涉高校腐败 湖南政协前高官张灼华被开除公职",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_zh": "涉高校腐败 湖南政协前高官张灼华被开除公职",
+    "title_en": "涉高校腐败 湖南政协前高官张灼华被开除公职",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "a2395d7858658232b38b",
+    "title": "Winter warriors: China’s AI-guided robots, drones battle ice as power demand hits records",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "科技与青年",
+    "risk_category": "technology_youth",
+    "risk_category_en": "Technology & Youth",
+    "risk_categories": [
+      "technology_youth"
+    ],
+    "matched_risk_terms": [
+      "AI"
+    ],
+    "severity": "low",
+    "priority_score": 71,
+    "confidence_score": 52,
+    "importance_score": 44,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 67,
+    "freshness_score": 96,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:00:11+00:00",
+    "last_seen": "2026-12-18T13:00:11+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Hong Kong"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "科技与青年信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Technology & Youth signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:00:11+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 52,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "f9b4448180ccd4d058c6",
+        "origin_type": "news",
+        "source": "South China Morning Post (SCMP)",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Winter warriors: China’s AI-guided robots, drones battle ice as power demand hits records",
+        "url": "https://www.scmp.com/economy/china-economy/article/3378564/winter-warriors-chinas-ai-guided-robots-drones-battle-ice-power-demand-hits-records",
+        "published_at": "2026-12-18T13:00:11+00:00",
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "scmp"
+      }
+    ],
+    "title_original": "Winter warriors: China’s AI-guided robots, drones battle ice as power demand hits records",
+    "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "title_en": "Winter warriors: China’s AI-guided robots, drones battle ice as power demand hits records",
+    "title_zh": "Winter warriors: China’s AI-guided robots, drones battle ice as power demand hits records",
+    "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
+  },
+  {
+    "id": "e3515ee295e2521be106",
+    "title": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
+    "language": "zh",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "劳资社会",
+    "risk_category": "labor_social",
+    "risk_category_en": "Labor & Social Unrest",
+    "risk_categories": [
+      "labor_social"
+    ],
+    "matched_risk_terms": [
+      "抗议"
+    ],
+    "severity": "medium",
+    "priority_score": 71,
+    "confidence_score": 39,
+    "importance_score": 50,
+    "china_relevance_score": 100,
+    "novelty_score": 95,
+    "momentum_score": 12,
+    "exposure_score": 77,
+    "freshness_score": 86,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T10:36:51.156077+00:00",
+    "last_seen": "2026-12-18T10:36:51.156077+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "China"
+    ],
+    "entities": [],
+    "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "why_now_zh": "劳资社会信号；近期首次进入事件池；新颖度95 / 动量12。",
+    "why_now_en": "Labor & Social Unrest signal; newly entered the event pool; novelty 95 / momentum 12.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
+    "change": {
+      "new_sources": 0,
+      "new_evidence": 0,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T10:36:53.721088+00:00",
+        "last_seen": "2026-12-18T10:36:51.156077+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 78,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T10:36:51.156077+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 71,
+        "confidence_score": 39,
+        "novelty_score": 95,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "21662bfdf7f2364651e7",
+        "origin_type": "news",
+        "source": "中国日报中文 China Daily Chinese",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
+        "url": "https://cn.chinadaily.com.cn/a/202612/18/WS6b24e877e4b0e14252fd24bd.html",
         "published_at": null,
         "collected_at": "2026-12-18T10:36:51.156077+00:00",
         "relation": "direct",
-        "confidence": 94,
-        "publisher_family": "bangkokpost.com"
+        "confidence": 88,
+        "publisher_family": "chinadaily"
       }
     ],
-    "title_original": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+    "title_original": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
+    "reason_original": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "title_zh": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
+    "title_en": "莎拉表示，“自己既未向参议员游说寻求支持，也不曾屈从于政客的意志。”她也没有鼓动民众抗议或拒绝接受裁决。",
+    "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
+    "reason_en": "The event occurred in Mainland China/Hong Kong/Taiwan and was a major change at the political, diplomatic, economic, industrial, security or social levels"
+  },
+  {
+    "id": "d60036398ce10722ad6d",
+    "title": "US accuses China of misquoting Trump criticism of Taiwan",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "台海/印太",
+    "risk_category": "other",
+    "risk_category_en": "",
+    "risk_categories": [],
+    "matched_risk_terms": [],
+    "severity": "low",
+    "priority_score": 70,
+    "confidence_score": 39,
+    "importance_score": 40,
+    "china_relevance_score": 100,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 60,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "United Kingdom"
+    ],
+    "entities": [],
+    "reason": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
+    "why_now_zh": "台海/印太信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "China-related anomaly; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 70,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "0079d7ecb7e01de936a7",
+        "origin_type": "news",
+        "source": "The Telegraph",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "US accuses China of misquoting Trump criticism of Taiwan",
+        "url": "https://www.telegraph.co.uk/world-news/2026/12/18/us-accuses-china-of-misquoting-trump-criticism-of-taiwan/",
+        "published_at": null,
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "direct",
+        "confidence": 94,
+        "publisher_family": "telegraph.co.uk"
+      }
+    ],
+    "title_original": "US accuses China of misquoting Trump criticism of Taiwan",
     "reason_original": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "title_en": "China stocks lose their lustre as AI euphoria gives way to hard reality",
-    "title_zh": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+    "title_en": "US accuses China of misquoting Trump criticism of Taiwan",
+    "title_zh": "US accuses China of misquoting Trump criticism of Taiwan",
     "reason_zh": "内容直接出现中国、中国机构/企业/人员、台湾台海或其他直接涉华实体",
-    "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: Thailand."
+    "reason_en": "The content directly appears in China, Chinese institutions/enterprises/personnel, Taiwan, or other entities directly related to China."
   },
   {
     "id": "7b47a60aec074b8ae647",
@@ -1543,14 +1254,14 @@
       "调查"
     ],
     "severity": "medium",
-    "priority_score": 71,
+    "priority_score": 69,
     "confidence_score": 39,
-    "importance_score": 49,
+    "importance_score": 47,
     "china_relevance_score": 100,
-    "novelty_score": 95,
+    "novelty_score": 82,
     "momentum_score": 12,
     "exposure_score": 89,
-    "freshness_score": 78,
+    "freshness_score": 64,
     "corroboration_score": 20,
     "evidence_diversity_score": 34,
     "first_seen": "2026-12-18T05:17:25.740615+00:00",
@@ -1566,8 +1277,8 @@
     ],
     "entities": [],
     "reason": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
-    "why_now_zh": "经贸监管信号；近期首次进入事件池；新颖度95 / 动量12。",
-    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; novelty 95 / momentum 12.",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新颖度82 / 动量12。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; novelty 82 / momentum 12.",
     "previous_event_matched": true,
     "previous_match_score": 0.84,
     "change": {
@@ -1598,6 +1309,17 @@
         "momentum_score": 12,
         "source_count": 1,
         "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T05:17:25.740615+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 69,
+        "confidence_score": 39,
+        "novelty_score": 82,
+        "momentum_score": 12,
+        "source_count": 1,
+        "evidence_count": 1
       }
     ],
     "evidence": [
@@ -1623,5 +1345,277 @@
     "title_en": "当地时间17日晚，据以色列方面消息，以色列国防军当天公布对16日炮击叙利亚南部联合国维和部队设施事件的最新调查结果。",
     "reason_zh": "事件发生于中国大陆/香港/台湾，且属于政治、外交、经济、产业、安全或社会层面的重大变化",
     "reason_en": "Direct China-related signal involving China, Chinese entities, personnel, Taiwan, or other explicit China-linked subjects. Area: China."
+  },
+  {
+    "id": "285c1eb57ec18ca084bc",
+    "title": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
+    "language": "ru",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "escalating",
+    "category": "人员安全",
+    "risk_category": "personnel_security",
+    "risk_category_en": "Personnel Security",
+    "risk_categories": [
+      "personnel_security"
+    ],
+    "matched_risk_terms": [
+      "killed"
+    ],
+    "severity": "high",
+    "priority_score": 68,
+    "confidence_score": 39,
+    "importance_score": 63,
+    "china_relevance_score": 58,
+    "novelty_score": 95,
+    "momentum_score": 28,
+    "exposure_score": 95,
+    "freshness_score": 86,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T10:36:51.156077+00:00",
+    "last_seen": "2026-12-18T10:36:51.156077+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Russia"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
+    "why_now_zh": "人员安全信号；正在升级或扩散；新颖度95 / 动量28。",
+    "why_now_en": "Personnel Security signal; is escalating or spreading; novelty 95 / momentum 28.",
+    "previous_event_matched": true,
+    "previous_match_score": 0.84,
+    "change": {
+      "new_sources": 0,
+      "new_evidence": 0,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T10:36:53.721088+00:00",
+        "last_seen": "2026-12-18T10:36:51.156077+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 75,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 65,
+        "source_count": 1,
+        "evidence_count": 1
+      },
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T10:36:51.156077+00:00",
+        "lifecycle": "escalating",
+        "priority_score": 68,
+        "confidence_score": 39,
+        "novelty_score": 95,
+        "momentum_score": 28,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "4357eda87a9cd6ecf921",
+        "origin_type": "news",
+        "source": "TASS",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
+        "url": "https://tass.com/emergencies/2237555",
+        "published_at": null,
+        "collected_at": "2026-12-18T10:36:51.156077+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "tass.com"
+      }
+    ],
+    "title_original": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
+    "title_en": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
+    "title_zh": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Russia; 中国关联利益=中俄关系, 能源, 远东, 跨境贸易, 军事合作, 北极, 中亚, 人员与劳务; 中国关联实体/项目=Power of Siberia, Yamal LNG China exposure, China-Russia border trade",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Russia."
+  },
+  {
+    "id": "aa1bbc07d1496ea069dd",
+    "title": "Here's how Trump’s 50 per cent tariff threat will hit the Canadian auto industry",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "tariff"
+    ],
+    "severity": "medium",
+    "priority_score": 67,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 84,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "Canada"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Canada; 中国关联利益=中加关系, 关键矿产, 投资审查, 科技, 北极, 农产品; 中国关联实体/项目=Chinese mining investment reviews, Huawei",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 67,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "f812178199ebf41aa20f",
+        "origin_type": "news",
+        "source": "National Post",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Here's how Trump’s 50 per cent tariff threat will hit the Canadian auto industry",
+        "url": "https://nationalpost.com/news/heres-how-trumps-50-per-cent-tariff-threat-will-hit-the-canadian-auto-industry/",
+        "published_at": null,
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "nationalpost.com"
+      }
+    ],
+    "title_original": "Here's how Trump’s 50 per cent tariff threat will hit the Canadian auto industry",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Canada; 中国关联利益=中加关系, 关键矿产, 投资审查, 科技, 北极, 农产品; 中国关联实体/项目=Chinese mining investment reviews, Huawei",
+    "title_en": "Here's how Trump’s 50 per cent tariff threat will hit the Canadian auto industry",
+    "title_zh": "Here's how Trump’s 50 per cent tariff threat will hit the Canadian auto industry",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=Canada; 中国关联利益=中加关系, 关键矿产, 投资审查, 科技, 北极, 农产品; 中国关联实体/项目=Chinese mining investment reviews, Huawei",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: Canada."
+  },
+  {
+    "id": "f789863c07527656f0c0",
+    "title": "Nersa greenlights nearly 9% Eskom tariff hikes",
+    "language": "en",
+    "status": "报道中",
+    "evidence_status": "报道中",
+    "lifecycle": "emerging",
+    "category": "经贸监管",
+    "risk_category": "trade_regulatory",
+    "risk_category_en": "Trade & Regulatory",
+    "risk_categories": [
+      "trade_regulatory"
+    ],
+    "matched_risk_terms": [
+      "tariff"
+    ],
+    "severity": "medium",
+    "priority_score": 67,
+    "confidence_score": 39,
+    "importance_score": 52,
+    "china_relevance_score": 58,
+    "novelty_score": 100,
+    "momentum_score": 55,
+    "exposure_score": 84,
+    "freshness_score": 100,
+    "corroboration_score": 20,
+    "evidence_diversity_score": 34,
+    "first_seen": "2026-12-18T13:52:31.662008+00:00",
+    "last_seen": "2026-12-18T13:52:31.662008+00:00",
+    "source_count": 1,
+    "evidence_count": 1,
+    "news_count": 1,
+    "social_count": 0,
+    "official_evidence": false,
+    "platforms": [],
+    "countries": [
+      "South Africa"
+    ],
+    "entities": [],
+    "reason": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Africa; 中国关联利益=金砖, 矿产, 汽车, 电力, 中非关系; 中国关联实体/项目=Chinese auto and energy investment",
+    "why_now_zh": "经贸监管信号；近期首次进入事件池；新增1条独立信息链；新颖度100 / 动量55。",
+    "why_now_en": "Trade & Regulatory signal; newly entered the event pool; 1 new independent source chain(s); novelty 100 / momentum 55.",
+    "previous_event_matched": false,
+    "previous_match_score": 0,
+    "change": {
+      "new_sources": 1,
+      "new_evidence": 1,
+      "severity_change": 0,
+      "official_added": false
+    },
+    "history": [
+      {
+        "observed_at": "2026-12-18T13:52:34.190521+00:00",
+        "last_seen": "2026-12-18T13:52:31.662008+00:00",
+        "lifecycle": "emerging",
+        "priority_score": 67,
+        "confidence_score": 39,
+        "novelty_score": 100,
+        "momentum_score": 55,
+        "source_count": 1,
+        "evidence_count": 1
+      }
+    ],
+    "evidence": [
+      {
+        "id": "0fab45bbe510364e5526",
+        "origin_type": "news",
+        "source": "News24",
+        "source_kind": "news",
+        "platform": null,
+        "author": null,
+        "title": "Nersa greenlights nearly 9% Eskom tariff hikes",
+        "url": "https://www.news24.com/business/economy/nersa-greenlights-nearly-9-eskom-tariff-hikes-20261218/",
+        "published_at": null,
+        "collected_at": "2026-12-18T13:52:31.662008+00:00",
+        "relation": "potential",
+        "confidence": 62,
+        "publisher_family": "news24.com"
+      }
+    ],
+    "title_original": "Nersa greenlights nearly 9% Eskom tariff hikes",
+    "reason_original": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Africa; 中国关联利益=金砖, 矿产, 汽车, 电力, 中非关系; 中国关联实体/项目=Chinese auto and energy investment",
+    "title_en": "Nersa greenlights nearly 9% Eskom tariff hikes",
+    "title_zh": "Nersa greenlights nearly 9% Eskom tariff hikes",
+    "reason_zh": "发生在存在中国重要利益暴露的国家/地区，且属于重大政治、经济、产业或安全变化；事件关联地区=South Africa; 中国关联利益=金砖, 矿产, 汽车, 电力, 中非关系; 中国关联实体/项目=Chinese auto and energy investment",
+    "reason_en": "Potential China-related signal: a material political, economic, industrial, or security change in an area with identified Chinese interests. Area: South Africa."
   }
 ]
